@@ -66,26 +66,40 @@ def html_to_text(html: str) -> str:
     return "\n".join(ln for ln in lines if ln)
 
 
+def _reader(src: Path):
+    """Return (names, read_bytes) for a zip archive or an unpacked directory."""
+    if src.is_dir():
+        names = [str(p.relative_to(src)) for p in sorted(src.rglob("*")) if p.is_file()]
+        return names, (lambda n: (src / n).read_bytes())
+    z = zipfile.ZipFile(src)
+    return z.namelist(), z.read
+
+
 def extract(zip_path: Path, out_jsonl: Path, *, min_chars: int = 20) -> dict:
-    """Write ``out_jsonl`` (gzip) with one line per page and return stats."""
+    """Write ``out_jsonl`` (gzip) with one line per page and return stats. Accepts a zip or a directory."""
     pages: dict[int, str] = {}
-    with zipfile.ZipFile(zip_path) as z:
-        names = z.namelist()
-        page_files = [(int(PAGE_RE.search(n).group(1)), n) for n in names if PAGE_RE.search(n)]
-        if page_files:
-            for num, name in sorted(page_files):
-                text = html_to_text(decode(z.read(name)))
-                if len(text) >= min_chars:
-                    pages[num] = text
-        else:
-            # no per-page files: take every HTML document in order, one JSONL line each
-            docs = sorted(n for n in names if n.lower().endswith((".html", ".htm")))
-            idx = 0
-            for name in docs:
-                text = html_to_text(decode(z.read(name)))
-                if len(text) >= min_chars:
-                    idx += 1
-                    pages[idx] = text
+    names, read = _reader(zip_path)
+    page_files = [(int(PAGE_RE.search(n.replace("\\", "/")).group(1)), n) for n in names if PAGE_RE.search(n.replace("\\", "/"))]
+    if page_files:
+        for num, name in sorted(page_files):
+            try:
+                text = html_to_text(decode(read(name)))
+            except Exception:
+                continue
+            if len(text) >= min_chars:
+                pages[num] = text
+    else:
+        # no per-page files: take every HTML document in order, one JSONL line each
+        docs = sorted(n for n in names if n.lower().endswith((".html", ".htm")))
+        idx = 0
+        for name in docs:
+            try:
+                text = html_to_text(decode(read(name)))
+            except Exception:
+                continue
+            if len(text) >= min_chars:
+                idx += 1
+                pages[idx] = text
     out_jsonl.parent.mkdir(parents=True, exist_ok=True)
     chars = 0
     with gzip.open(out_jsonl, "wt", encoding="utf-8", compresslevel=9) as g:

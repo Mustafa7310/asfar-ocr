@@ -4,6 +4,7 @@ from __future__ import annotations
 import gzip
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -55,6 +56,32 @@ def prepare_input(job: dict, work: Path) -> Path:
     else:
         download(job["url"], target)
     return target
+
+
+def unpack_archive(path: Path, work: Path, kind: str) -> Path | None:
+    """Unpack a zip/rar/7z archive into ``work/<name>/``; returns the directory or None."""
+    dest = work / (path.stem + ".x")
+    shutil.rmtree(dest, ignore_errors=True)
+    dest.mkdir(parents=True, exist_ok=True)
+    if kind == "zip":
+        import zipfile
+
+        with zipfile.ZipFile(path) as z:
+            z.extractall(dest)
+        return dest
+    sevenzip = os.environ.get("SEVENZIP")
+    if not sevenzip:
+        for name in ("7zz", "7z", "7za", "7zr"):
+            sevenzip = shutil.which(name)
+            if sevenzip:
+                break
+    if not sevenzip:
+        return None
+    proc = subprocess.run([sevenzip, "x", "-y", f"-o{dest}", str(path)], capture_output=True, text=True)
+    if proc.returncode != 0:
+        log(f"  7z failed: {proc.stderr[-300:]}")
+        return None
+    return dest
 
 
 def _zip_pdfs(path: Path, work: Path, limit: int = 8) -> list[Path]:
@@ -142,14 +169,41 @@ def _even_pages(total: int, k: int) -> list[int]:
     return sorted({max(1, min(total, round(step * i + step / 2))) for i in range(k)})
 
 
-def _run_waraqa(pdf: Path, outdir: Path, pages: list[int] | None, workers: int) -> float:
-    """Run the Waraqa book converter; returns wall seconds."""
+def _natural_key(path: Path):
+    return [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", str(path))]
+
+
+IMAGE_SUFFIXES = {".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff", ".webp"}
+
+
+def collect_images(source: Path, work: Path, book_id: str) -> list[Path]:
+    """Page images inside an unpacked archive or a zip, extracted and in natural order."""
+    if source.is_dir():
+        return sorted((p for p in source.rglob("*") if p.suffix.lower() in IMAGE_SUFFIXES), key=_natural_key)
+    import zipfile
+
+    dest = work / f"{book_id}.imgs"
+    dest.mkdir(parents=True, exist_ok=True)
+    out: list[Path] = []
+    with zipfile.ZipFile(source) as z:
+        for i, name in enumerate(n for n in z.namelist() if Path(n).suffix.lower() in IMAGE_SUFFIXES):
+            target = dest / f"{i:05d}{Path(name).suffix.lower()}"
+            with z.open(name) as src, open(target, "wb") as f:
+                shutil.copyfileobj(src, f, 1 << 20)
+            out.append(target)
+    return sorted(out, key=_natural_key)
+
+
+def _run_waraqa(inputs: list[Path], outdir: Path, pages: list[int] | None, workers: int, image_mode: bool = False) -> float:
+    """Run the Waraqa book converter over a PDF or a list of page images; returns wall seconds."""
     outdir.mkdir(parents=True, exist_ok=True)
     cmd = [
         sys.executable, "-c", "import sys; from waraqa.cli import main; sys.exit(main())",
-        str(pdf), "-o", str(outdir), "--workers", str(workers), "--page-breaks",
+        *[str(p) for p in inputs], "-o", str(outdir), "--workers", str(workers), "--page-breaks",
     ]
-    if pages:
+    if image_mode:
+        cmd.append("--page")
+    if pages and not image_mode:
         cmd += ["--pages", ",".join(str(p) for p in pages)]
     env = dict(os.environ)
     env.setdefault("PYTHONUNBUFFERED", "1")
@@ -188,20 +242,38 @@ def process_book(
         "mode": None,
         "sample_pages": sample_pages,
     }
+    image_inputs: list[Path] | None = None
     raw = prepare_input(job, work)
     kind = detect_kind(raw)
     stats["input_kind"] = kind
     stats["input_bytes"] = raw.stat().st_size
-    if kind == "zip":
-        inner = _zip_pdfs(raw, work)
+    if kind in ("zip", "rar", "7z"):
+        inner = _zip_pdfs(raw, work) if kind == "zip" else []
         stats["zip_pdf_members"] = len(inner)
         if not inner:
             # No PDF inside: the library's HTML books carry one page-NNN.html per page — take their text.
             from .html_book import extract as extract_html
 
             target = out / f"{book_id}.jsonl.gz"
+            source = raw
+            if kind != "zip":
+                unpacked = unpack_archive(raw, work, kind)
+                stats["unpacked"] = bool(unpacked)
+                if unpacked is None:
+                    stats["mode"] = f"skipped_{kind}"
+                    stats["note"] = "archive needs an unpacker (7z not available)"
+                    (out / f"{book_id}.stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
+                    log(f"  {book_id}: skipped ({kind}, no unpacker)")
+                    return stats
+                source = unpacked
+                pdfs = sorted(source.rglob("*.pdf"))
+                stats["archive_pdf_members"] = len(pdfs)
+                if pdfs:
+                    raw = pdfs[0]
+                    kind = "pdf"
+                    stats["note"] = f"OCR of the first PDF inside the {kind} archive ({len(pdfs)} found)"
             try:
-                hst = extract_html(raw, target)
+                hst = extract_html(source, target)
             except Exception as exc:  # a broken archive must not kill the shard
                 hst = {"pages_written": 0, "error": str(exc)[:300]}
             stats.update(hst)
@@ -217,28 +289,39 @@ def process_book(
                     raw.unlink(missing_ok=True)
                 log(f"  {book_id}: html_text {stats['pages_written']}p {stats['output_bytes']/1e3:.0f}KB")
                 return stats
-            stats["mode"] = "html_ready"
-            stats["note"] = "archive holds no PDF and no readable HTML pages: no OCR needed"
-            (out / f"{book_id}.stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
-            log(f"  {book_id}: html_ready (zip, no PDF)")
-            return stats
-        raw = inner[0]
-        stats["note"] = f"OCR of the first PDF inside the archive ({len(inner)} found)"
+            imgs = collect_images(source, work, book_id)
+            if len(imgs) >= 3:
+                stats["image_pages"] = len(imgs)
+                image_inputs = imgs
+                stats["note"] = f"archive of page images: OCR of {len(imgs)} images"
+            else:
+                stats["mode"] = "html_ready"
+                stats["note"] = "archive holds no PDF, no readable HTML and fewer than 3 page images"
+                (out / f"{book_id}.stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
+                log(f"  {book_id}: html_ready (no text inside)")
+                return stats
+        if inner:
+            raw = inner[0]
+            stats["note"] = f"OCR of the first PDF inside the archive ({len(inner)} found)"
     elif kind != "pdf":
         stats["mode"] = f"skipped_{kind}"
         stats["note"] = "not a PDF (needs unpacking/another reader)"
         (out / f"{book_id}.stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
         log(f"  {book_id}: skipped ({kind})")
         return stats
-    pdf = raw if raw.suffix == ".pdf" else raw.rename(raw.with_suffix(".pdf"))
+    if image_inputs:
+        pdf = raw
+        total = len(image_inputs)
+    else:
+        pdf = raw if raw.suffix == ".pdf" else raw.rename(raw.with_suffix(".pdf"))
+        total = pdf_page_count(pdf)
     stats["pdf_bytes"] = pdf.stat().st_size
-    total = pdf_page_count(pdf)
     stats["pages_total"] = total
     pages = _even_pages(total, sample_pages) if sample_pages else None
     stats["pages_requested"] = len(pages) if pages else total
 
     use_layer = False
-    if not force_ocr:
+    if not force_ocr and not image_inputs:
         ok, why = text_layer_ok(pdf)
         stats["text_layer"] = why
         use_layer = ok
@@ -252,7 +335,10 @@ def process_book(
         stats["mode"] = "waraqa"
         tmp = work / f"{book_id}.wq"
         shutil.rmtree(tmp, ignore_errors=True)
-        stats["ocr_seconds"] = round(_run_waraqa(pdf, tmp, pages, workers), 2)
+        inputs = image_inputs or [pdf]
+        if image_inputs and pages:  # sampling an image book = choose those images, not a page range
+            inputs = [image_inputs[p - 1] for p in pages if 0 < p <= len(image_inputs)]
+        stats["ocr_seconds"] = round(_run_waraqa(inputs, tmp, pages, workers, image_mode=bool(image_inputs)), 2)
         got = {}
         jsonl = tmp / "book.jsonl"
         if not jsonl.exists():
@@ -265,6 +351,11 @@ def process_book(
                 rec = json.loads(line)
                 got[int(rec["page"])] = rec.get("text") or ""
         shutil.rmtree(tmp, ignore_errors=True)
+
+    if image_inputs and pages and got:
+        # sampling an image book: keep the book's own image numbers, not 1..K
+        remap = {i + 1: orig for i, orig in enumerate(pages[: len(got)])}
+        got = {remap.get(k, k): v for k, v in got.items()}
 
     out.mkdir(parents=True, exist_ok=True)
     target = out / f"{book_id}.jsonl.gz"
