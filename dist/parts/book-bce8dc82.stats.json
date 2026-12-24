@@ -1,0 +1,15 @@
+{
+ "id": "book-bce8dc82",
+ "title": "ابن مريم (أجزاء مقسومة)",
+ "catalog_id": null,
+ "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/books-parts/ebnmaryam-vb.part01",
+ "library": null,
+ "started_at": "2026-12-24T15:07:02Z",
+ "workers": 1,
+ "mode": "html_ready",
+ "sample_pages": 2,
+ "input_kind": "zip",
+ "input_bytes": 75649513,
+ "zip_pdf_members": 0,
+ "note": "archive holds no PDF (HTML/text book): no OCR needed"
+}
