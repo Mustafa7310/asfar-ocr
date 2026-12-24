@@ -1,0 +1,96 @@
+{
+ "releases": 19,
+ "books_processed": 230,
+ "books_with_text": 210,
+ "books_skipped": 13,
+ "planned_books": 1079,
+ "pages_written": 105871,
+ "planned_pages": 192183,
+ "coverage_pct": 55.09,
+ "chars": 181658040,
+ "mean_seconds_per_page": 2.21,
+ "modes": {
+  "waraqa": 217,
+  "skipped_rar": 10,
+  "skipped_unknown": 3
+ },
+ "per_shard": {
+  "ocr-v1-s01": {
+   "books": 2,
+   "pages": 3503
+  },
+  "ocr-v1-s02": {
+   "books": 6,
+   "pages": 4797
+  },
+  "ocr-v1-s03": {
+   "books": 28,
+   "pages": 8955
+  },
+  "ocr-v1-s04": {
+   "books": 5,
+   "pages": 3537
+  },
+  "ocr-v1-s05": {
+   "books": 6,
+   "pages": 4527
+  },
+  "ocr-v1-s06": {
+   "books": 6,
+   "pages": 3966
+  },
+  "ocr-v1-s07": {
+   "books": 4,
+   "pages": 2800
+  },
+  "ocr-v1-s08": {
+   "books": 8,
+   "pages": 4765
+  },
+  "ocr-v1-s09": {
+   "books": 6,
+   "pages": 4360
+  },
+  "ocr-v1-s10": {
+   "books": 8,
+   "pages": 4853
+  },
+  "ocr-v1-s11": {
+   "books": 23,
+   "pages": 9601
+  },
+  "ocr-v1-s12": {
+   "books": 9,
+   "pages": 4275
+  },
+  "ocr-v1-s13": {
+   "books": 9,
+   "pages": 4787
+  },
+  "ocr-v1-s14": {
+   "books": 51,
+   "pages": 10164
+  },
+  "ocr-v1-s15": {
+   "books": 8,
+   "pages": 5478
+  },
+  "ocr-v1-s16": {
+   "books": 6,
+   "pages": 4445
+  },
+  "ocr-v1-s17": {
+   "books": 12,
+   "pages": 6828
+  },
+  "ocr-v1-s18": {
+   "books": 19,
+   "pages": 8159
+  },
+  "ocr-v1-s19": {
+   "books": 14,
+   "pages": 6071
+  }
+ },
+ "remaining_books": 869
+}
