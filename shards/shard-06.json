@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "shard": 6,
+ "books": [
+  {
+   "catalog_id": "الكتاب-الشريف-العهدين-القديم-والجديدpdf",
+   "title": "الكتاب_الشريف_العهدين_القديم_والجديد",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 1253,
+   "size_mb": 71.61,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/الكتاب-الشريف-العهدين-القديم-والجديد.pdf",
+   "id": "pdf-7f77f5bb",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "إزائية-الأناجيل-الأربعة-صبحي-حموي-اليسوعيpdf",
+   "title": "إزائية_الأناجيل_الأربعة_صبحي_حموي_اليسوعي",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 415,
+   "size_mb": 35.99,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/إزائية-الأناجيل-الأربعة-صبحي-حموي-اليسوعي.pdf",
+   "id": "pdf-f3f60ce3",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "إي_بي_ساندوز،_مار_جريت_دافيس،_دراسة_الأناجيل_الإزائية،_دار_رسالتنا",
+   "title": "إي_بي_ساندوز،_مار_جريت_دافيس،_دراسة_الأناجيل_الإزائية،_دار_رسالتنا",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 65,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-04.rar",
+   "id": "book-024a652d",
+   "kind": "archive"
+  }
+ ],
+ "pages": 1733,
+ "max_pages": null
+}

@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "shard": 15,
+ "books": [
+  {
+   "catalog_id": "الأناجيل-الأربعة-لابن-العسالpdf",
+   "title": "الأناجيل_الأربعة_لابن_العسال",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 724,
+   "size_mb": 25.17,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/الأناجيل-الأربعة-لابن-العسال.pdf",
+   "id": "pdf-78ca3bc7",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "مصحف-المعلم-قالونpdf",
+   "title": "مصحف المعلم-قالون",
+   "library": "المصاحف المطبوعة",
+   "format": "pdf",
+   "pages": 605,
+   "size_mb": 192.94,
+   "url": "https://archive.org/download/qalooon-tones/tones.pdf",
+   "id": "pdf-8062c7f9",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "Codex-Vaticanus-NT-color-1968pdf",
+   "title": "Codex-Vaticanus-NT-color-1968",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "format": "pdf",
+   "pages": 304,
+   "size_mb": 171.49,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/Codex-Vaticanus-NT-color-1968.pdf",
+   "id": "Codex-Vaticanus-NT-color-1968pdf-b8bbf257",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "ارشادات",
+   "title": "ارشادات",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 184,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-05.rar",
+   "id": "book-07b45943",
+   "kind": "archive"
+  }
+ ],
+ "pages": 1817,
+ "max_pages": null
+}

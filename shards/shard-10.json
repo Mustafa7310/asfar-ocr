@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "shard": 10,
+ "books": [
+  {
+   "catalog_id": "Codex-Bazae-NT-BWpdf",
+   "title": "Codex-Bazae-NT-BW",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "format": "pdf",
+   "pages": 873,
+   "size_mb": 267.82,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/Codex-Bazae-NT-BW.pdf",
+   "id": "Codex-Bazae-NT-BWpdf-517682f3",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "الأناجيل-الأربعة-قبطي-عربيpdf",
+   "title": "الأناجيل-الأربعة-قبطي-عربي",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 474,
+   "size_mb": 35.71,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/الأناجيل-الأربعة-قبطي-عربي.pdf",
+   "id": "pdf-60c7bdbf",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "الثالوث-2",
+   "title": "الثالوث-2",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 282,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-17.rar",
+   "id": "book-ee5d8995",
+   "kind": "archive"
+  },
+  {
+   "catalog_id": "الأسفار-اليونانية",
+   "title": "الأسفار اليونانية",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 205,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-03.rar",
+   "id": "book-f1409359",
+   "kind": "archive"
+  }
+ ],
+ "pages": 1834,
+ "max_pages": null
+}

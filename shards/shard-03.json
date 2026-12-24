@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "shard": 3,
+ "books": [
+  {
+   "catalog_id": "العربية-المشتركة-العهدين-القديم-والجديدpdf",
+   "title": "العربية_المشتركة_العهدين_القديم_والجديد",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 1862,
+   "size_mb": 54.97,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/العربية-المشتركة-العهدين-القديم-والجديد.pdf",
+   "id": "pdf-92bd9a20",
+   "kind": "pdf_ocr"
+  }
+ ],
+ "pages": 1862,
+ "max_pages": null
+}

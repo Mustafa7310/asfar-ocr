@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "shard": 14,
+ "books": [
+  {
+   "catalog_id": "Codex-Bazae-NT-Coloredpdf",
+   "title": "Codex-Bazae-NT-Colored",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "format": "pdf",
+   "pages": 745,
+   "size_mb": 500.31,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/Codex-Bazae-NT-Colored.pdf",
+   "id": "Codex-Bazae-NT-Coloredpdf-4bd4df8b",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "مصحف-المدينة-ورشpdf",
+   "title": "مصحف المدينة-ورش",
+   "library": "المصاحف المطبوعة",
+   "format": "pdf",
+   "pages": 577,
+   "size_mb": 145.45,
+   "url": "https://archive.org/download/mushaf_madinah_tercetak/",
+   "id": "pdf-d6c45b33",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "Codex-Vaticanus-NT-CSNTM-1pdf",
+   "title": "Codex-Vaticanus-NT-CSNTM (1)",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "format": "pdf",
+   "pages": 308,
+   "size_mb": 176.73,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/Codex-Vaticanus-NT-CSNTM.pdf",
+   "id": "Codex-Vaticanus-NT-CSNTM-1pdf-abe846ef",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "ملف_اثبات_الشرك_و_التعدد_في_الثالوث",
+   "title": "ملف_اثبات_الشرك_و_التعدد_في_الثالوث",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 200,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-12.rar",
+   "id": "book-e3f5a508",
+   "kind": "archive"
+  }
+ ],
+ "pages": 1830,
+ "max_pages": null
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "shard": 5,
+ "books": [
+  {
+   "catalog_id": "الآباء-الدومنكان-العهدينpdf",
+   "title": "الآباء_الدومنكان_العهدين",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 1307,
+   "size_mb": 167.81,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/الآباء-الدومنكان-العهدين.pdf",
+   "id": "pdf-a5e6042f",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "Codex-Sinaiticus-CSNTMpdf",
+   "title": "Codex Sinaiticus CSNTM",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "format": "pdf",
+   "pages": 329,
+   "size_mb": 346.52,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/Codex-Sinaiticus-NT-CSNTM.pdf",
+   "id": "Codex-Sinaiticus-CSNTMpdf-78c52299",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "Chester-Beatty-P46-LQpdf",
+   "title": "Chester_Beatty_P46_LQ",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "format": "pdf",
+   "pages": 172,
+   "size_mb": 21.81,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/Chester-Beatty-P46-LQ.pdf",
+   "id": "Chester-Beatty-P46-LQpdf-67e32922",
+   "kind": "pdf_ocr"
+  }
+ ],
+ "pages": 1808,
+ "max_pages": null
+}

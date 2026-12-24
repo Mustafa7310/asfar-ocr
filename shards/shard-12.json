@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "shard": 12,
+ "books": [
+  {
+   "catalog_id": "الفاندايك-العهدين-القديم-والجديدpdf",
+   "title": "الفاندايك_العهدين_القديم_والجديد",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 829,
+   "size_mb": 21.98,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/الفاندايك-العهدين-القديم-والجديد.pdf",
+   "id": "pdf-f9230f86",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "مصحف-المدينة-الدوريpdf",
+   "title": "مصحف المدينة-الدوري",
+   "library": "المصاحف المطبوعة",
+   "format": "pdf",
+   "pages": 545,
+   "size_mb": 63.9,
+   "url": "https://archive.org/download/mushaf_madinah_tercetak/",
+   "id": "pdf-a6ed4c73",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "قانون-المخطوطات",
+   "title": "قانون المخطوطات",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 273,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-09.rar",
+   "id": "book-e0b8f98c",
+   "kind": "archive"
+  },
+  {
+   "catalog_id": "130-اقتباس-منوع",
+   "title": "130 اقتباس منوع",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 126,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-10.rar",
+   "id": "book-d64c9e56",
+   "kind": "archive"
+  }
+ ],
+ "pages": 1773,
+ "max_pages": null
+}

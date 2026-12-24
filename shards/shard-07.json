@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "shard": 7,
+ "books": [
+  {
+   "catalog_id": "العهد-الجديد-يوناني-عربي-بين-السطورpdf",
+   "title": "العهد_الجديد_يوناني_عربي_بين_السطور",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 1230,
+   "size_mb": 40.16,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/العهد-الجديد-يوناني-عربي-بين-السطور.pdf",
+   "id": "pdf-38582951",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "العهد-الجديد-مطرانية-بورسعيد-الطبعة-الأولىpdf",
+   "title": "العهد_الجديد_مطرانية_بورسعيد_الطبعة_الأولى",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 434,
+   "size_mb": 40.11,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/العهد-الجديد-مطرانية-بورسعيد-الطبعة-الأولى.pdf",
+   "id": "pdf-96a00334",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "انتشار-المسيحية-بالسيف",
+   "title": "انتشار المسيحية بالسيف",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 73,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-06.rar",
+   "id": "book-08f2606a",
+   "kind": "archive"
+  }
+ ],
+ "pages": 1737,
+ "max_pages": null
+}

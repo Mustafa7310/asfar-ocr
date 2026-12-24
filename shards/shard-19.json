@@ -1,0 +1,63 @@
+{
+ "schema": 1,
+ "shard": 19,
+ "books": [
+  {
+   "catalog_id": "مصحف-المدينة-الصغير-الأخضرpdf",
+   "title": "مصحف المدينة الصغير الأخضر",
+   "library": "المصاحف المطبوعة",
+   "format": "pdf",
+   "pages": 626,
+   "size_mb": 361.15,
+   "url": "https://download.alquranweb.com/printed-quran/masahif-almadinah-mojamma/almadinah-sagir-akhdhar.pdf",
+   "id": "pdf-00e21c46",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "مصحف-المدينة-السوسيpdf",
+   "title": "مصحف المدينة-السوسي",
+   "library": "المصاحف المطبوعة",
+   "format": "pdf",
+   "pages": 625,
+   "size_mb": 385.9,
+   "url": "https://archive.org/download/mushaf_madinah_tercetak/",
+   "id": "pdf-338d1465",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "اباء-ما-قبل-وبعد-نيقية",
+   "title": "اباء ما قبل وبعد نيقية",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 423,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-19.rar",
+   "id": "book-4feb5175",
+   "kind": "archive"
+  },
+  {
+   "catalog_id": "عبادة-الصليب",
+   "title": "عبادة الصليب",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 35,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-21.rar",
+   "id": "book-f0084eca",
+   "kind": "archive"
+  },
+  {
+   "catalog_id": "تحريف_الكنيسة_المصرية_للكتاب_المقدس",
+   "title": "تحريف_الكنيسة_المصرية_للكتاب_المقدس",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 31,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-20.rar",
+   "id": "book-41d84f53",
+   "kind": "archive"
+  }
+ ],
+ "pages": 1740,
+ "max_pages": null
+}

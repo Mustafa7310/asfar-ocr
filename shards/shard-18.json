@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "shard": 18,
+ "books": [
+  {
+   "catalog_id": "Codex-Vaticanus-OTpdf",
+   "title": "Codex-Vaticanus-OT",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "format": "pdf",
+   "pages": 630,
+   "size_mb": 1347.19,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/Codex-Vaticanus-OT.pdf",
+   "id": "Codex-Vaticanus-OTpdf-3ff400a9",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "مصحف-المدينة-شعبةpdf",
+   "title": "مصحف المدينة-شعبة",
+   "library": "المصاحف المطبوعة",
+   "format": "pdf",
+   "pages": 624,
+   "size_mb": 67.2,
+   "url": "https://archive.org/download/mushaf_madinah_tercetak/",
+   "id": "pdf-a52c6afe",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "Codex-Washingtonensis-NT-CSNTMpdf",
+   "title": "Codex-Washingtonensis-NT-CSNTM",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "format": "pdf",
+   "pages": 388,
+   "size_mb": 541.1,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/Codex-Washingtonensis-NT-CSNTM.pdf",
+   "id": "Codex-Washingtonensis-NT-CSNTMpdf-c2d38457",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "Chester-Beatty-P66pdf",
+   "title": "Chester_Beatty_P66",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "format": "pdf",
+   "pages": 154,
+   "size_mb": 36.22,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/Chester-Beatty-P66.pdf",
+   "id": "Chester-Beatty-P66pdf-349dfeb8",
+   "kind": "pdf_ocr"
+  }
+ ],
+ "pages": 1796,
+ "max_pages": null
+}

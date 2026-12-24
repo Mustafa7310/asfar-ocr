@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "shard": 16,
+ "books": [
+  {
+   "catalog_id": "فاندايك-العهد-الجديد-مع-حواش-وشواهد-جمعية-الكراريس-البريطانيةpdf",
+   "title": "فاندايك_العهد_الجديد_مع_حواش_وشواهد_جمعية_الكراريس_البريطانية",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 699,
+   "size_mb": 30.32,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/فاندايك-العهد-الجديد-مع-حواش-وشواهد-جمعية-الكراريس-البريطانية.pdf",
+   "id": "pdf-e65e3920",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "مصحف-ورش-نافعطريق-الأصبهانيpdf",
+   "title": "مصحف ورش-نافع...طريق الأصبهاني",
+   "library": "المصاحف المطبوعة",
+   "format": "pdf",
+   "pages": 605,
+   "size_mb": 8.4,
+   "url": "https://files.quranpedia.net/attachments/documents/BOOK_27176_1.pdf",
+   "id": "pdf-15ffe286",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "قوانين-الكتاب-المقدس",
+   "title": "قوانين الكتاب المقدس",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 335,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-18.rar",
+   "id": "book-68e9f5fe",
+   "kind": "archive"
+  },
+  {
+   "catalog_id": "اتهامات-متبادلة-بالتحريف",
+   "title": "اتهامات متبادلة بالتحريف",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 165,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-01.rar",
+   "id": "book-084c6afd",
+   "kind": "archive"
+  }
+ ],
+ "pages": 1804,
+ "max_pages": null
+}

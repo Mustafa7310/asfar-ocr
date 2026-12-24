@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "shard": 4,
+ "books": [
+  {
+   "catalog_id": "العهد-القديم-عبري-عربي-بين-السطورpdf",
+   "title": "العهد_القديم_عبري_عربي_بين_السطور",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 1385,
+   "size_mb": 93.93,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/العهد-القديم-عبري-عربي-بين-السطور.pdf",
+   "id": "pdf-f406e673",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "العهد-الجديد-القمص-قزمان-البراموسيpdf",
+   "title": "العهد_الجديد_القمص_قزمان_البراموسي",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 263,
+   "size_mb": 20.92,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/العهد-الجديد-القمص-قزمان-البراموسي.pdf",
+   "id": "pdf-2c0527d7",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "النصوص_المحرفة_الترجمة_العربية_المشتركة_للعهد_الجديد",
+   "title": "النصوص_المحرفة_الترجمة_العربية_المشتركة_للعهد_الجديد",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 98,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-11.rar",
+   "id": "book-2ca6f278",
+   "kind": "archive"
+  }
+ ],
+ "pages": 1746,
+ "max_pages": null
+}

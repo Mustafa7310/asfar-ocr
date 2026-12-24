@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "shard": 8,
+ "books": [
+  {
+   "catalog_id": "الترجمة-البولسية-جورج-فاخوري-البولسيpdf",
+   "title": "الترجمة_البولسية_جورج_فاخوري_البولسي",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 1116,
+   "size_mb": 24.66,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/الترجمة-البولسية-جورج-فاخوري-البولسي.pdf",
+   "id": "pdf-ad8503fa",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "Codex-Ephræmi-Tischendorfpdf",
+   "title": "Codex-Ephræmi-Tischendorf",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "format": "pdf",
+   "pages": 439,
+   "size_mb": 127.06,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/Codex-Ephræmi-Tischendorf.pdf",
+   "id": "Codex-Ephr-mi-Tischendorfpdf-350c1848",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "قانون-اليهود",
+   "title": "قانون اليهود",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 215,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-08.rar",
+   "id": "book-2359b4ad",
+   "kind": "archive"
+  }
+ ],
+ "pages": 1770,
+ "max_pages": null
+}

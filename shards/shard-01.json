@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "shard": 1,
+ "books": [
+  {
+   "catalog_id": "اليسوعية-العهدين-القديم-والجديدpdf",
+   "title": "اليسوعية_العهدين_القديم_والجديد",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 2944,
+   "size_mb": 40.04,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/اليسوعية-العهدين-القديم-والجديد.pdf",
+   "id": "pdf-f5e322d8",
+   "kind": "pdf_ocr"
+  }
+ ],
+ "pages": 2944,
+ "max_pages": null
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "shard": 9,
+ "books": [
+  {
+   "catalog_id": "بصائر-هيثم-طلعت-نسخة-بديلةpdf",
+   "title": "بصائر-هيثم-طلعت-نسخة-بديلة",
+   "library": "هيثم طلعت",
+   "format": "pdf",
+   "pages": 1041,
+   "size_mb": 44.88,
+   "url": "https://archive.org/download/ar-basaer_202312/ar-basaer%20%D8%A8%D8%B5%D8%A7%D8%A6%D8%B1.pdf",
+   "id": "pdf-92064e5d",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "أبوكريفا-العهد-الجديد-2",
+   "title": "أبوكريفا العهد الجديد-2",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 468,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-15.rar",
+   "id": "book-c7a32648",
+   "kind": "archive"
+  },
+  {
+   "catalog_id": "قوانين-الكنائس-الحالية",
+   "title": "قوانين الكنائس الحالية",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 224,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-07.rar",
+   "id": "book-d929966c",
+   "kind": "archive"
+  }
+ ],
+ "pages": 1733,
+ "max_pages": null
+}

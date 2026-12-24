@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "shard": 13,
+ "books": [
+  {
+   "catalog_id": "العهد-الجديد-قبطي-عربي-دار-الكتاب-المقدسpdf",
+   "title": "العهد_الجديد_قبطي_عربي_دار_الكتاب_المقدس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 770,
+   "size_mb": 24.65,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/العهد-الجديد-قبطي-عربي-دار-الكتاب-المقدس.pdf",
+   "id": "pdf-74d3c9b1",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "قوانين-العهد-الجديد",
+   "title": "قوانين العهد الجديد",
+   "library": "اقتباساتي",
+   "format": "rar",
+   "pages": 572,
+   "size_mb": 0,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/file-16.rar",
+   "id": "book-cd3f18fc",
+   "kind": "archive"
+  },
+  {
+   "catalog_id": "المخطوطةpdf",
+   "title": "المخطوطة",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "format": "pdf",
+   "pages": 294,
+   "size_mb": 376.65,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/Codex-Alexandrinus-NT-CSNTM.pdf",
+   "id": "pdf-3aeb0cbb",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "Chester-Beatty-P46-HQpdf",
+   "title": "Chester-Beatty-P46-HQ",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "format": "pdf",
+   "pages": 171,
+   "size_mb": 118.18,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/Chester-Beatty-P46-HQ.pdf",
+   "id": "Chester-Beatty-P46-HQpdf-86d9428c",
+   "kind": "pdf_ocr"
+  }
+ ],
+ "pages": 1807,
+ "max_pages": null
+}

@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "shard": 11,
+ "books": [
+  {
+   "catalog_id": "الكاثوليكية-العهد-القديمpdf",
+   "title": "الكاثوليكية_العهد_القديم",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 862,
+   "size_mb": 70.59,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/الكاثوليكية-العهد-القديم.pdf",
+   "id": "pdf-a7b0fe39",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "إنك-على-الحق-المبينpdf",
+   "title": "إنك على الحق المبين",
+   "library": "كتب متنوعة",
+   "format": "pdf",
+   "pages": 541,
+   "size_mb": 23.01,
+   "url": "https://muslim-library.com/books/ar_innaka_ala_alhaq_almubeen.pdf",
+   "id": "pdf-46a71a91",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "Bodmer-P74pdf",
+   "title": "Bodmer_P74",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "format": "pdf",
+   "pages": 236,
+   "size_mb": 36.57,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/Bodmer-P74.pdf",
+   "id": "Bodmer-P74pdf-0ff5b528",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "NT-Papyruspdf",
+   "title": "NT-Papyrus",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "format": "pdf",
+   "pages": 169,
+   "size_mb": 27.12,
+   "url": "https://alta3b.com/wp-content/uploads/2019/03/NT-Papyrus.pdf",
+   "id": "NT-Papyruspdf-dc4731ac",
+   "kind": "pdf_ocr"
+  }
+ ],
+ "pages": 1808,
+ "max_pages": null
+}
