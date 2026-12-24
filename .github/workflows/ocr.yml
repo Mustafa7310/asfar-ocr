@@ -54,6 +54,8 @@ jobs:
           elif [ "${{ inputs.manifest }}" != "manifest/manifest.json" ]; then
             cp "${{ inputs.manifest }}" manifest/manifest.json
           fi
+      - name: Unit test the input kinds
+        run: python tests/test_modes.py
       - name: Split into shards
         id: plan
         run: |
@@ -139,8 +141,11 @@ jobs:
             gh release download "$t" -p '*.stats.json' -D dist --clobber || true
           done
           if ls dist/*.stats.json >/dev/null 2>&1; then
-            python -m ocr report --dist dist --out dist/index.json
-            gh release upload "$TAG" dist/index.json --clobber
+            python -m ocr report --dist dist --out dist/index.json || true
+            # the base tag has no release of its own (one release per shard), so create it here
+            gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" \
+              --title "OCR index ($TAG)" --notes "index.json: every book id -> pages, chars, seconds per page" || true
+            gh release upload "$TAG" dist/index.json --clobber || true
           else
             echo "no stats yet"
           fi

@@ -18,6 +18,8 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Unit test the input kinds (pdf / html / epub / empty archive)
+        run: python tests/test_modes.py
       - name: Three books, six pages each
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
