@@ -94,6 +94,16 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+      - name: 7-Zip (needed for the rar archives)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq 7zip >/dev/null 2>&1 || true
+          if ! command -v 7zz >/dev/null && ! command -v 7z >/dev/null; then
+            curl -fsSL -o /tmp/7z.tar.xz https://www.7-zip.org/a/7z2501-linux-x64.tar.xz
+            sudo tar -xf /tmp/7z.tar.xz -C /usr/local/bin 7zz
+            sudo chmod +x /usr/local/bin/7zz
+          fi
+          (command -v 7zz || command -v 7z || echo "no 7z") 
       - name: Cache Waraqa models
         uses: actions/cache@v4
         with:
