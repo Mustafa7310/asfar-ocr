@@ -67,40 +67,63 @@ def _size(text: str) -> int | None:
     return None
 
 
-def extract(text: str) -> list[dict]:
-    """One record per file: URL (or byte-parts), filename, size and sha256 when the text carries them."""
-    blocks: list[str] = []
-    for chunk in re.split(r"\n\s*\n|\r\n\s*\r\n", text):
-        if URL_RE.search(chunk):
-            blocks.append(chunk)
-    if not blocks:  # one line per link, no blank lines
-        blocks = [ln for ln in text.splitlines() if URL_RE.search(ln)]
+def _meta(line: str) -> dict:
+    """Filename / size / sha256 carried by one line of the dump."""
+    out: dict = {}
+    m = DOC_RE.search(line)
+    if m:
+        out["name"] = m.group(1)
+    size = _size(line)
+    if size:
+        out["bytes"] = size
+    sha = SHA_RE.search(line)
+    if sha:
+        out["sha256"] = sha.group(0).lower()
+    return out
 
+
+def extract(text: str) -> list[dict]:
+    """One record per file, with the name/size/sha256 announced near its link.
+
+    Handles the shapes muse/chat dumps come in: a label line above the link, everything on one line,
+    blank-line separated blocks, and byte-parts of one file (several links in a row, or one per line).
+    A label's filename wins over the name inside the URL.
+    """
     records: list[dict] = []
-    for block in blocks:
-        urls = [u.rstrip(".,;:)»") for u in URL_RE.findall(block)]
+    pending: dict = {}
+    open_parts: dict[str, dict] = {}
+    for line in text.splitlines():
+        urls = [u.rstrip(".,;:)»") for u in URL_RE.findall(line)]
         if not urls:
+            if line.strip():
+                pending.update(_meta(line))
+            else:
+                pending = {}
+                open_parts = {}
             continue
-        name_m = DOC_RE.search(block)
-        name = name_m.group(1) if name_m else None
-        size = _size(block)
-        sha_m = SHA_RE.search(block)
-        sha = sha_m.group(0).lower() if sha_m else None
-        parts: dict[str, list[tuple[int, str]]] = {}
-        single: list[str] = []
+        inline = _meta(line)
+        name = pending.get("name") or inline.get("name")
+        size = pending.get("bytes") or inline.get("bytes")
+        sha = pending.get("sha256") or inline.get("sha256")
         for u in urls:
             base = urllib.parse.unquote(Path(urllib.parse.urlparse(u).path).name)
             m = PART_RE.match(base)
             if m:
-                parts.setdefault(m.group(1), []).append((int(m.group(2)), u))
+                stem = m.group(1)
+                rec = open_parts.get(stem)
+                if rec is None:
+                    rec = {"name": name or stem, "parts_raw": [], "bytes": size, "sha256": sha}
+                    records.append(rec)
+                    open_parts[stem] = rec
+                rec["parts_raw"].append((int(m.group(2)), u))
             else:
-                single.append(u)
-        for stem, ps in parts.items():
-            ps.sort()
-            records.append({"name": name or stem, "parts": [u for _, u in ps], "bytes": size, "sha256": sha})
-        for u in single:
-            base = urllib.parse.unquote(Path(urllib.parse.urlparse(u).path).name)
-            records.append({"name": name or base, "url": u, "bytes": size, "sha256": sha})
+                records.append({"name": name or base, "url": u, "bytes": size, "sha256": sha})
+        pending = {}
+    for rec in records:
+        if "parts_raw" in rec:
+            parts = sorted(rec.pop("parts_raw"))
+            rec["parts"] = [u for _, u in parts]
+            rec["url"] = rec["parts"][0]
     return records
 
 
@@ -192,11 +215,18 @@ def main(argv=None) -> int:
         for f in failed:
             print("  rejected:", f["name"], "—", f["reason"], flush=True)
 
-    books = []
+    books, used = [], set()
     for rec in unique:
         title = rec.get("name") or "book"
+        bid = slug(title)
+        if bid in used:
+            n = 2
+            while f"{bid}-{n}" in used:
+                n += 1
+            bid = f"{bid}-{n}"
+        used.add(bid)
         job = {
-            "id": slug(title),
+            "id": bid,
             "title": title,
             "format": Path(title).suffix.lower().lstrip(".") or "pdf",
             "bytes": rec.get("bytes"),
