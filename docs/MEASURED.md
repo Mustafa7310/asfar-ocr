@@ -22,13 +22,25 @@ Embedded text layers are not used: every page is OCR'd (owner's decision). For t
 the rest are scans with no layer). So on this part of the library the text-layer fast path saves
 nothing; it stays on for the digital PDFs that arrive later.
 
+## On GitHub Actions (real run: smoke, 24 Dec 17:16 UTC)
+
+`ubuntu-latest`, 4 vCPU, `--workers 4`, 6 pages per book, published to release `ocr-smoke-s00`:
+
+| Book | s/page | chars/page |
+|---|---|---|
+| book-05e1688d | **1.61** | 2,542 |
+| book-8c32c0aa | **2.82** | 1,285 |
+| book-8d2d9cb7 | **1.66** | 856 |
+
+So a runner is roughly **2× faster per page than the 1-vCPU box** used for the table above: expect
+**1.6–2.8 s/page** in production, not 3.0.
+
 ## Capacity math
 
-- Printed Arabic: **≈ 3.0 s/page** on one core; with `--workers 4` on a 4-vCPU runner the wall
-  clock per page stays ≈ 3 s.
-- 5 h 30 min budget = 19,800 s ⇒ **≈ 6,600 pages per job** (≈ 2,500 for manuscript-heavy books).
-- Available now: 34,646 pages ⇒ **6 jobs**, one wave, ~5.5 h at most.
-- Whole library: 230,714 pages ⇒ **≈ 35 job-runs** ⇒ **2 waves of 20 jobs** (~11 h wall clock).
+- One core: **≈ 3.0 s/page**. A 4-vCPU runner with `--workers 4`: **1.6–2.8 s/page** (measured).
+- 5 h 30 min budget = 19,800 s ⇒ **≈ 8,000–11,000 pages per job** (≈ 3,000 for manuscript-heavy books).
+- Available now: 39,044 pages (43 PDFs + 145 archives) ⇒ **one wave of 20**, ≈ 3 h for the biggest shard.
+- Whole library: 230,714 pages ⇒ **≈ 22–26 job-runs** ⇒ **one wave of 20 plus a short second one** (~8–10 h wall clock).
 - This corrects the census estimate of 34,560 pages per 6 h job: that figure multiplied the
   per-page time by the core count instead of dividing by it.
 
