@@ -46,6 +46,9 @@ python -m ocr report --dist dist --out dist/index.json
 # checks size and sha256, drops mismatches with a reason, groups .part01/.part02 into one book
 python scripts/muse_batch.py --text /tmp/batch-01.json --out manifest/batch-01.json --verify
 
+# quality: word recall vs an embedded text layer, or agreement between two readings (200/300 dpi)
+python scripts/quality_report.py --book "id=url" --pages 4 --out docs/quality.md
+
 # quality check: word recall of one book against its own embedded text layer
 python -m ocr quality --pdf book.pdf --jsonl dist/<id>.jsonl.gz --pages 8
 ```
