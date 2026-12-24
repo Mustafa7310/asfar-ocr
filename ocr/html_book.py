@@ -12,7 +12,8 @@ import zipfile
 from html.parser import HTMLParser
 from pathlib import Path
 
-PAGE_RE = re.compile(r"page[-_]?(\d+)\.html?$", re.I)
+PAGE_RE = re.compile(r"page[-_]?(\d+)\.(?:x?html?)$", re.I)
+DOC_SUFFIXES = (".html", ".htm", ".xhtml")
 CHARSET_RE = re.compile(rb"charset\s*=\s*[\"']?\s*([\w\-]+)", re.I)
 SKIP = {"script", "style", "head"}
 
@@ -66,6 +67,32 @@ def html_to_text(html: str) -> str:
     return "\n".join(ln for ln in lines if ln)
 
 
+def _spine_order(names: list[str], read) -> list[str] | None:
+    """EPUB reading order from META-INF/container.xml -> OPF spine; None when this is not an EPUB."""
+    if "META-INF/container.xml" not in names:
+        return None
+    import xml.etree.ElementTree as ET
+
+    try:
+        container = ET.fromstring(read("META-INF/container.xml"))
+        rootfile = container.find(".//{*}rootfile")
+        opf_path = rootfile.get("full-path")
+        opf = ET.fromstring(read(opf_path))
+    except Exception:
+        return None
+    base = opf_path.rsplit("/", 1)[0] + "/" if "/" in opf_path else ""
+    manifest = {}
+    for item in opf.findall(".//{*}manifest/{*}item"):
+        manifest[item.get("id")] = base + item.get("href")
+    order = []
+    for ref in opf.findall(".//{*}spine/{*}itemref"):
+        href = manifest.get(ref.get("idref"))
+        if href:
+            order.append(href)
+    order = [h for h in order if h in names]
+    return order or None
+
+
 def _reader(src: Path):
     """Return (names, read_bytes) for a zip archive or an unpacked directory."""
     if src.is_dir():
@@ -90,7 +117,7 @@ def extract(zip_path: Path, out_jsonl: Path, *, min_chars: int = 20) -> dict:
                 pages[num] = text
     else:
         # no per-page files: take every HTML document in order, one JSONL line each
-        docs = sorted(n for n in names if n.lower().endswith((".html", ".htm")))
+        docs = _spine_order(names, read) or sorted(n for n in names if n.lower().endswith(DOC_SUFFIXES))
         idx = 0
         for name in docs:
             try:

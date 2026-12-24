@@ -49,8 +49,16 @@ def from_catalog(catalog: dict) -> dict:
             rec["kind"] = "archive"
             rec["pages"] = b.get("pages") or 0
             jobs.append(rec)
-        elif fmt in ("doc", "docx", "epub"):
+        elif fmt == "epub":
+            rec["id"] = slug(b.get("id") or b.get("title") or link)
+            rec["kind"] = "epub_text"
+            jobs.append(rec)
+        elif fmt in ("doc", "docx"):
             skipped.setdefault("text_extract_no_ocr", []).append(b.get("id"))
+        elif fmt == "exe":
+            skipped.setdefault("windows_executable_no_text", []).append(b.get("id"))
+        elif fmt == "chm":
+            skipped.setdefault("compiled_help_needs_extract", []).append(b.get("id"))
         else:
             skipped.setdefault(f"needs_unpack_{fmt or 'unknown'}", []).append(b.get("id"))
     return {

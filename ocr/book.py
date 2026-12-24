@@ -278,8 +278,9 @@ def process_book(
                 hst = {"pages_written": 0, "error": str(exc)[:300]}
             stats.update(hst)
             if hst.get("pages_written"):
-                stats["mode"] = "html_text"
-                stats["note"] = "text taken from the book's own HTML page files (no OCR)"
+                stats["mode"] = "epub_text" if is_epub else "html_text"
+                stats["note"] = ("text taken from the EPUB spine (no OCR)" if is_epub
+                                 else "text taken from the book's own HTML page files (no OCR)")
                 stats["seconds_per_page"] = 0.0
                 stats["empty_pages"] = 0
                 stats["finished_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
