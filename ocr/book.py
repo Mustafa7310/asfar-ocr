@@ -1,0 +1,277 @@
+"""Process one book: download -> (text layer | Waraqa OCR) -> per-page JSONL.gz + stats."""
+from __future__ import annotations
+
+import gzip
+import json
+import os
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+from .util import ARABIC_RE, arabic_share, download, log, norm_ar, url_filename
+
+MAGIC = {b"%PDF": "pdf", b"PK\x03\x04": "zip", b"Rar!": "rar", b"7z\xbc\xaf": "7z"}
+
+MIN_ARABIC_CHARS = 40          # a page below this is "empty" for search
+TEXT_LAYER_MIN_SHARE = 0.45    # arabic letters / all letters, to trust an embedded text layer
+TEXT_LAYER_MIN_PAGES = 0.60    # share of pages that must pass, else the PDF is treated as scanned
+FRAGMENT_MAX_SHORT = 0.22      # share of 1-2 char tokens above which a layer is treated as fragmented
+
+
+def _pdfium():
+    import pypdfium2 as pdfium
+    return pdfium
+
+
+def detect_kind(path: Path) -> str:
+    with open(path, "rb") as f:
+        head = f.read(8)
+    for magic, kind in MAGIC.items():
+        if head.startswith(magic):
+            return kind
+    return "unknown"
+
+
+def prepare_input(job: dict, work: Path) -> Path:
+    """Download the book (one URL or several ``parts`` that are byte-splits of one file) into ``work``."""
+    book_id = job["id"]
+    parts = job.get("parts") or []
+    target = work / f"{book_id}.bin"
+    if target.exists() and target.stat().st_size > 1024:
+        return target
+    if parts:
+        chunks = []
+        for i, url in enumerate(parts, 1):
+            part = work / f"{book_id}.part{i:02d}"
+            download(url, part)
+            chunks.append(part)
+        with open(target, "wb") as out:
+            for part in chunks:
+                with open(part, "rb") as f:
+                    shutil.copyfileobj(f, out, 1 << 20)
+                part.unlink(missing_ok=True)
+    else:
+        download(job["url"], target)
+    return target
+
+
+def _zip_pdfs(path: Path, work: Path, limit: int = 8) -> list[Path]:
+    """PDF members inside a zip, extracted to ``work`` (empty when the archive holds no PDF)."""
+    import zipfile
+
+    out: list[Path] = []
+    with zipfile.ZipFile(path) as z:
+        members = [m for m in z.infolist() if m.filename.lower().endswith(".pdf") and m.file_size > 2048]
+        for m in members[:limit]:
+            dest = work / f"member-{len(out):02d}.pdf"
+            with z.open(m) as src, open(dest, "wb") as dst:
+                shutil.copyfileobj(src, dst, 1 << 20)
+            out.append(dest)
+    return out
+
+
+def pdf_page_count(pdf: Path) -> int:
+    pdfium = _pdfium()
+    doc = pdfium.PdfDocument(str(pdf))
+    try:
+        return len(doc)
+    finally:
+        doc.close()
+
+
+def extract_text_layer(pdf: Path, pages: list[int] | None = None) -> dict[int, str]:
+    """Embedded text layer per 1-based page (empty string when the page has none)."""
+    pdfium = _pdfium()
+    doc = pdfium.PdfDocument(str(pdf))
+    out: dict[int, str] = {}
+    try:
+        n = len(doc)
+        for i in (pages or range(1, n + 1)):
+            page = doc[i - 1]
+            try:
+                tp = page.get_textpage()
+                out[i] = tp.get_text_range() or ""
+            finally:
+                page.close()
+    finally:
+        doc.close()
+    return out
+
+
+def text_layer_ok(pdf: Path, sample: int = 12) -> tuple[bool, dict]:
+    """Decide whether the PDF's own text layer is good enough to use instead of OCR."""
+    total = pdf_page_count(pdf)
+    if total == 0:
+        return False, {"reason": "no pages"}
+    step = max(1, total // sample)
+    pages = sorted({p for p in range(1, total + 1, step)} | {total})
+    got = extract_text_layer(pdf, pages)
+    good = 0
+    chars = 0
+    for p in pages:
+        t = got.get(p, "")
+        chars += len(ARABIC_RE.findall(t))
+        if _layer_page_ok(t):
+            good += 1
+    share = good / max(1, len(pages))
+    return share >= TEXT_LAYER_MIN_PAGES, {
+        "sampled_pages": len(pages),
+        "good_pages": good,
+        "share": round(share, 3),
+        "arabic_chars_sampled": chars,
+    }
+
+
+def _layer_page_ok(text: str) -> bool:
+    """A page's embedded text is usable only if it is real words, not diacritics split into their own runs."""
+    if len(ARABIC_RE.findall(text)) < MIN_ARABIC_CHARS or arabic_share(text) < TEXT_LAYER_MIN_SHARE:
+        return False
+    tokens = [t for t in text.split() if any(ch.isalnum() for ch in t)]
+    if len(tokens) < 15:
+        return False
+    short = sum(1 for t in tokens if len(t) <= 2)
+    return (short / len(tokens)) <= FRAGMENT_MAX_SHORT
+
+
+def _even_pages(total: int, k: int) -> list[int]:
+    if k >= total:
+        return list(range(1, total + 1))
+    step = total / k
+    return sorted({max(1, min(total, round(step * i + step / 2))) for i in range(k)})
+
+
+def _run_waraqa(pdf: Path, outdir: Path, pages: list[int] | None, workers: int) -> float:
+    """Run the Waraqa book converter; returns wall seconds."""
+    outdir.mkdir(parents=True, exist_ok=True)
+    cmd = [
+        sys.executable, "-c", "import sys; from waraqa.cli import main; sys.exit(main())",
+        str(pdf), "-o", str(outdir), "--workers", str(workers), "--page-breaks",
+    ]
+    if pages:
+        cmd += ["--pages", ",".join(str(p) for p in pages)]
+    env = dict(os.environ)
+    env.setdefault("PYTHONUNBUFFERED", "1")
+    env.setdefault("OMP_NUM_THREADS", "1")  # each worker process stays single-threaded
+    t0 = time.time()
+    proc = subprocess.run(cmd, env=env, capture_output=True, text=True)
+    dt = time.time() - t0
+    if proc.returncode != 0:
+        raise RuntimeError(f"waraqa failed rc={proc.returncode}: {proc.stderr[-2000:]}")
+    return dt
+
+
+def process_book(
+    job: dict,
+    *,
+    work: Path,
+    out: Path,
+    workers: int = 4,
+    force_ocr: bool = False,
+    sample_pages: int | None = None,
+    keep_pdf: bool = False,
+) -> dict:
+    """Produce ``out/<id>.jsonl.gz`` (one JSON object per page: {"p": n, "t": text}) and return stats."""
+    book_id = job["id"]
+    t_start = time.time()
+    work.mkdir(parents=True, exist_ok=True)
+    pdf = work / f"{book_id}.pdf"
+    stats: dict = {
+        "id": book_id,
+        "title": job.get("title"),
+        "catalog_id": job.get("catalog_id"),
+        "url": job.get("url"),
+        "library": job.get("library"),
+        "started_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "workers": workers,
+        "mode": None,
+        "sample_pages": sample_pages,
+    }
+    raw = prepare_input(job, work)
+    kind = detect_kind(raw)
+    stats["input_kind"] = kind
+    stats["input_bytes"] = raw.stat().st_size
+    if kind == "zip":
+        inner = _zip_pdfs(raw, work)
+        stats["zip_pdf_members"] = len(inner)
+        if not inner:
+            stats["mode"] = "html_ready"
+            stats["note"] = "archive holds no PDF (HTML/text book): no OCR needed"
+            (out / f"{book_id}.stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
+            log(f"  {book_id}: html_ready (zip, no PDF)")
+            return stats
+        raw = inner[0]
+        stats["note"] = f"OCR of the first PDF inside the archive ({len(inner)} found)"
+    elif kind != "pdf":
+        stats["mode"] = f"skipped_{kind}"
+        stats["note"] = "not a PDF (needs unpacking/another reader)"
+        (out / f"{book_id}.stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
+        log(f"  {book_id}: skipped ({kind})")
+        return stats
+    pdf = raw if raw.suffix == ".pdf" else raw.rename(raw.with_suffix(".pdf"))
+    stats["pdf_bytes"] = pdf.stat().st_size
+    total = pdf_page_count(pdf)
+    stats["pages_total"] = total
+    pages = _even_pages(total, sample_pages) if sample_pages else None
+    stats["pages_requested"] = len(pages) if pages else total
+
+    use_layer = False
+    if not force_ocr:
+        ok, why = text_layer_ok(pdf)
+        stats["text_layer"] = why
+        use_layer = ok
+
+    if use_layer:
+        stats["mode"] = "text_layer"
+        t0 = time.time()
+        got = extract_text_layer(pdf, pages)
+        stats["ocr_seconds"] = round(time.time() - t0, 2)
+    else:
+        stats["mode"] = "waraqa"
+        tmp = work / f"{book_id}.wq"
+        shutil.rmtree(tmp, ignore_errors=True)
+        stats["ocr_seconds"] = round(_run_waraqa(pdf, tmp, pages, workers), 2)
+        got = {}
+        jsonl = tmp / "book.jsonl"
+        if not jsonl.exists():
+            raise RuntimeError("waraqa produced no book.jsonl")
+        with open(jsonl, encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                rec = json.loads(line)
+                got[int(rec["page"])] = rec.get("text") or ""
+        shutil.rmtree(tmp, ignore_errors=True)
+
+    out.mkdir(parents=True, exist_ok=True)
+    target = out / f"{book_id}.jsonl.gz"
+    chars = 0
+    empty = 0
+    with gzip.open(target, "wt", encoding="utf-8", compresslevel=9) as g:
+        for p in sorted(got):
+            text = got[p].strip()
+            chars += len(text)
+            if len(ARABIC_RE.findall(text)) < MIN_ARABIC_CHARS:
+                empty += 1
+            g.write(json.dumps({"p": p, "t": text}, ensure_ascii=False) + "\n")
+
+    stats.update(
+        pages_written=len(got),
+        chars=chars,
+        chars_per_page=round(chars / max(1, len(got)), 1),
+        empty_pages=empty,
+        output_bytes=target.stat().st_size,
+        total_seconds=round(time.time() - t_start, 2),
+        seconds_per_page=round(stats["ocr_seconds"] / max(1, len(got)), 3),
+        finished_at=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+    )
+    if not keep_pdf:
+        pdf.unlink(missing_ok=True)
+        if raw != pdf and raw.exists():
+            raw.unlink(missing_ok=True)
+    (out / f"{book_id}.stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
+    log(f"  {book_id}: {stats['mode']} {stats['pages_written']}p "
+        f"{stats['seconds_per_page']}s/p {stats['output_bytes']/1e3:.0f}KB")
+    return stats
