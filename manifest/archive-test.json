@@ -3,9 +3,9 @@
  "source": "links",
  "books": [
   {
-   "id": "HTML-book-001-zip-829ca960",
-   "title": "كتاب HTML مضغوط (book-001.zip)",
-   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/books-split/book-001.zip",
+   "id": "rar-fe4fce99",
+   "title": "ملف rar من تليجرام",
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/default.rar",
    "parts": null,
    "format": "pdf",
    "pages": 0,
@@ -14,9 +14,9 @@
    "kind": "pdf_ocr"
   },
   {
-   "id": "rar-fe4fce99",
-   "title": "ملف rar من تليجرام",
-   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/telegram-large-files/default.rar",
+   "id": "HTML-980c8cc9",
+   "title": "كتاب HTML مضغوط",
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/books-split/book-002.zip",
    "parts": null,
    "format": "pdf",
    "pages": 0,
