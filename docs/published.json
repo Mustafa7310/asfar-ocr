@@ -1,71 +1,75 @@
 {
- "releases": 19,
- "books_processed": 230,
- "books_with_text": 210,
+ "releases": 20,
+ "books_processed": 400,
+ "books_with_text": 376,
  "books_skipped": 13,
  "planned_books": 1079,
- "pages_written": 105871,
+ "pages_written": 149160,
  "planned_pages": 192183,
- "coverage_pct": 55.09,
- "chars": 181658040,
- "mean_seconds_per_page": 2.21,
+ "coverage_pct": 77.61,
+ "chars": 252901729,
+ "mean_seconds_per_page": 2.217,
  "modes": {
-  "waraqa": 217,
+  "waraqa": 387,
   "skipped_rar": 10,
   "skipped_unknown": 3
  },
  "per_shard": {
+  "ocr-v1-s00": {
+   "books": 14,
+   "pages": 7894
+  },
   "ocr-v1-s01": {
-   "books": 2,
-   "pages": 3503
+   "books": 6,
+   "pages": 5285
   },
   "ocr-v1-s02": {
-   "books": 6,
-   "pages": 4797
+   "books": 13,
+   "pages": 6887
   },
   "ocr-v1-s03": {
-   "books": 28,
-   "pages": 8955
+   "books": 49,
+   "pages": 10734
   },
   "ocr-v1-s04": {
-   "books": 5,
-   "pages": 3537
+   "books": 11,
+   "pages": 5985
   },
   "ocr-v1-s05": {
-   "books": 6,
-   "pages": 4527
+   "books": 19,
+   "pages": 8247
   },
   "ocr-v1-s06": {
-   "books": 6,
-   "pages": 3966
+   "books": 11,
+   "pages": 5986
   },
   "ocr-v1-s07": {
-   "books": 4,
-   "pages": 2800
+   "books": 8,
+   "pages": 4789
   },
   "ocr-v1-s08": {
-   "books": 8,
-   "pages": 4765
+   "books": 16,
+   "pages": 7225
   },
   "ocr-v1-s09": {
-   "books": 6,
-   "pages": 4360
+   "books": 12,
+   "pages": 6446
   },
   "ocr-v1-s10": {
-   "books": 8,
-   "pages": 4853
+   "books": 15,
+   "pages": 6938
   },
   "ocr-v1-s11": {
-   "books": 23,
-   "pages": 9601
+   "books": 52,
+   "pages": 11315
   },
   "ocr-v1-s12": {
-   "books": 9,
-   "pages": 4275
+   "books": 13,
+   "pages": 5824
   },
   "ocr-v1-s13": {
-   "books": 9,
-   "pages": 4787
+   "books": 17,
+   "pages": 7077
   },
   "ocr-v1-s14": {
    "books": 51,
@@ -76,21 +80,21 @@
    "pages": 5478
   },
   "ocr-v1-s16": {
-   "books": 6,
-   "pages": 4445
+   "books": 9,
+   "pages": 5776
   },
   "ocr-v1-s17": {
-   "books": 12,
-   "pages": 6828
+   "books": 22,
+   "pages": 9134
   },
   "ocr-v1-s18": {
-   "books": 19,
-   "pages": 8159
+   "books": 36,
+   "pages": 10676
   },
   "ocr-v1-s19": {
-   "books": 14,
-   "pages": 6071
+   "books": 18,
+   "pages": 7300
   }
  },
- "remaining_books": 869
+ "remaining_books": 703
 }

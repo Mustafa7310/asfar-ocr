@@ -50,13 +50,28 @@ So a runner is roughly **2× faster per page than the 1-vCPU box** used for the 
 `two_readings` = agreement between two independent readings (200 dpi and 300 dpi) — a lower bound,
 not accuracy. Mushaf sample text came out readable and in the right order with letter-level errors.
 
+
+## Text layers are not ground truth (found 24 Dec, on published output)
+
+Book `pdf-12a55367` (1000 pp) scored 0.31 "recall" against its own embedded text layer. Inspecting
+the page: **the layer is itself an old, bad OCR pass** ("ممان ئقتل يأمر المقك"), while our output is
+clean ("كانَ يُقتل ِأَمر الملِك…"). So that 0.31 measures agreement with a worse source, not our error.
+
+`scripts/quality_report.py` now tests the layer first (short-token share ≤ 20 %); an unreliable layer
+is rejected and the book is scored by two independent readings instead. Same book after the fix:
+**agreement 0.758** over 3 pages.
+
+Consequence: the earlier 0.52 for بصائر was measured against a fragmented layer too — treat it as a
+floor, not an accuracy figure. The comparable numbers are the two-reading agreements:
+printed 0.64–0.76, mushaf 0.67–0.73, columns 0.92, Greek manuscript unusable.
+
 ## Capacity math
 
 - One core: **≈ 3.0 s/page**. A 4-vCPU runner with `--workers 4`: **1.6–2.8 s/page** (measured).
 - 5 h 30 min budget = 19,800 s ⇒ **≈ 8,000–11,000 pages per job** (≈ 3,000 for manuscript-heavy books).
 - Available now: 39,044 pages (43 PDFs + 145 archives) ⇒ **one wave of 20**, ≈ 3 h for the biggest shard.
-- Whole library: **153,169 pages / 1,019 books** (current manifest, ≈ 7,658 pages per shard) ⇒ **≈ 14–19 job-runs** ⇒ **one wave of 20** (~4–5 h wall clock).
-  The earlier 230,714 came from the old catalogue: 51 mushafs, 60 manuscript scans and printed Bible editions the owner dropped, and 48 duplicate entries of the same file.
+- Whole library: **153,583 pages / 1,020 books** (current manifest, ≈ 7,679 pages per shard) ⇒ **≈ 14–19 job-runs** ⇒ **one wave of 20** (~4–5 h wall clock).
+  The earlier 230,714 came from the old catalogue: 51 mushafs, 59 manuscript scans and printed Bible editions the owner dropped, and 48 duplicate entries of the same file.
 - This corrects the census estimate of 34,560 pages per 6 h job: that figure multiplied the
   per-page time by the core count instead of dividing by it.
 
