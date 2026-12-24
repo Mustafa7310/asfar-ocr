@@ -1,0 +1,13 @@
+{
+ "shard": 0,
+ "finished_at": "2026-12-24T16:10:17Z",
+ "elapsed_seconds": 18.1,
+ "books_done": [
+  "pdf-7a506322"
+ ],
+ "books_skipped": [],
+ "books_too_big": [],
+ "errors": [],
+ "pages_done": 4,
+ "chars": 4111
+}
