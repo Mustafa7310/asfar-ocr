@@ -9,11 +9,634 @@
    "format": "pdf",
    "pages": 2053,
    "size_mb": 23.63,
-   "url": "https://alta3b.com/wp-content/uploads/2019/03/الكتاب-المقدس-ترجمة-العالم-الجديد-شهود-يهوه-طبعة-جديدة-منقحة.pdf",
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/16620f3b81f5a26c.pdf",
    "id": "pdf-56248a9e",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "موسوعة-محاسن-الاسلام-رد-على-شبهات-اللئام-4pdf",
+   "title": "موسوعة_محاسن_الاسلام_رد_على_شبهات_اللئام_4",
+   "library": "موسوعة محاسن الإسلام ورد شبهات اللئام",
+   "format": "pdf",
+   "pages": 656,
+   "size_mb": 12.34,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/63a06b0815e053d0.pdf",
+   "id": "4pdf-c6e078eb",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "موسوعة-محاسن-الاسلام-رد-على-شبهات-اللئام-8pdf",
+   "title": "موسوعة_محاسن_الاسلام_رد_على_شبهات_اللئام_8",
+   "library": "موسوعة محاسن الإسلام ورد شبهات اللئام",
+   "format": "pdf",
+   "pages": 591,
+   "size_mb": 11.1,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/e00e763d7fd4a4b7.pdf",
+   "id": "8pdf-9f3b53b4",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "مناظرة-بين-الإسلام-والنصرانيةpdf",
+   "title": "مناظرة بين الإسلام والنصرانية",
+   "library": "أحمد عبد الوهاب",
+   "format": "pdf",
+   "pages": 527,
+   "size_mb": 7.44,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/fd03124e8ab50e24.pdf",
+   "id": "pdf-bbd9fb35",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "العائدون-إلى-الفطرة-pdf",
+   "title": "العائدون إلى الفطرة",
+   "library": "كتب متنوعة",
+   "format": "pdf",
+   "pages": 473,
+   "size_mb": 14.08,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/da520b02235a4cf5.pdf",
+   "id": "pdf-26d64ff5",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "العهد-الجديد-مطرانية-بورسعيد-الطبعة-الثانيةpdf",
+   "title": "العهد_الجديد_مطرانية_بورسعيد_الطبعة_الثانية",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 416,
+   "size_mb": 9.95,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/41f0e42ab9f19d92.pdf",
+   "id": "pdf-f7ef1c4b",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "معالم-اساسية-ضاعت-من-المسيحيةpdf",
+   "title": "معالم اساسية ضاعت من المسيحية",
+   "library": "جمال الدين الشرقاوي",
+   "format": "pdf",
+   "pages": 382,
+   "size_mb": 2.28,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/20f27b217adb97e0.pdf",
+   "id": "pdf-ce373d0a",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "زواج-النبي-صلى-الله-عليه-و-سلم-و-درء-الشبهات-حولهpdf",
+   "title": "زواج النبي صلى الله عليه و سلم و درء الشبهات",
+   "library": "زهدي جمال الدين محمد",
+   "format": "pdf",
+   "pages": 353,
+   "size_mb": 2.94,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v3/21178c7be63da437.pdf",
+   "id": "pdf-8469873e",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "في-الدعوة-إلى-الإسلام-بين-غير-المسلمينpdf",
+   "title": "في الدعوة إلى الإسلام بين غير المسلمين",
+   "library": "محمد عزت الطهطاوي",
+   "format": "pdf",
+   "pages": 331,
+   "size_mb": 14.49,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/622d499b5f646e6c.pdf",
+   "id": "pdf-70ebe546",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "السبعينية-سفر-الخروج-يوناني-عربي-إبيفانيوس-المقاريpdf",
+   "title": "السبعينية_سفر_الخروج_يوناني_عربي_إبيفانيوس_المقاري",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "format": "pdf",
+   "pages": 305,
+   "size_mb": 4.38,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/dc35407af2bbea0d.pdf",
+   "id": "pdf-427f8584",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "ترجمة-ـ-هيروشيماpdf",
+   "title": "ترجمة ـ هيروشيما",
+   "library": "عبد الله بن صالح العجيري",
+   "format": "pdf",
+   "pages": 290,
+   "size_mb": 2.61,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/b8357139ac4ab36e.pdf",
+   "id": "pdf-17428edc",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "إنجيل-الديداكي---أحمد-حجازي-السقاpdf",
+   "title": "إنجيل الديداكي - أحمد حجازي السقا",
+   "library": "أحمد حجازي السقا",
+   "format": "pdf",
+   "pages": 269,
+   "size_mb": 7.99,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/f880ac3e9618acab.pdf",
+   "id": "pdf-9e1ad2d4",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "هل-العهد-الجديد-كلمة-الله؟pdf",
+   "title": "هل العهد الجديد كلمة الله؟",
+   "library": "منقذ السقار",
+   "format": "pdf",
+   "pages": 253,
+   "size_mb": 3.78,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/6db806af01c526fb.pdf",
+   "id": "pdf-bc89769f",
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "هل-العهد-الجديد-كلمة-الله؟pdf",
+    "هل-العهد-الجديد-كلمة-الله؟pdf"
+   ],
+   "libraries": [
+    "منقذ السقار",
+    "كتب في نقد المسيحية للمبتدئين"
+   ]
+  },
+  {
+   "catalog_id": "عايز-أتعلم-مقارنة-الأديان-محمود-داودpdf",
+   "title": "عايز_أتعلم_مقارنة_الأديان_محمود_داود",
+   "library": "كتب في نقد المسيحية للمبتدئين",
+   "format": "pdf",
+   "pages": 246,
+   "size_mb": 3.15,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/d80c178d789aa651.pdf",
+   "id": "pdf-9974eb99",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "هل-العهد-القديم-كلمة-الله؟pdf",
+   "title": "هل العهد القديم كلمة الله؟",
+   "library": "منقذ السقار",
+   "format": "pdf",
+   "pages": 224,
+   "size_mb": 3.26,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/a73b53718d7c42dd.pdf",
+   "id": "pdf-e2a742b1",
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "هل-العهد-القديم-كلمة-الله؟pdf",
+    "هل-العهد-القديم-كلمة-الله؟pdf"
+   ],
+   "libraries": [
+    "منقذ السقار",
+    "كتب في نقد المسيحية للمبتدئين"
+   ]
+  },
+  {
+   "catalog_id": "بشرى-موسى-بمحمد-صلى-الله-عليه-وسلم-لا-بيسوع-ـ-د-سامي-عامريpdf",
+   "title": "بشرى_موسى_بمحمد_صلى_الله_عليه_وسلم_لا_بيسوع_ـ_د_سامي_عامري",
+   "library": "البشارات بالنبي ﷺ في الكتب المقدسة",
+   "format": "pdf",
+   "pages": 219,
+   "size_mb": 5.46,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2d2c9b4652cb0053.pdf",
+   "id": "pdf-7dd053fd",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "موسوعة-الرد-على-الافتراءات-والشبهات18pdf",
+   "title": "موسوعة_الرد_على_الافتراءات_والشبهات18",
+   "library": "موسوعة بيان الإسلام الرد على الافتراءات والشبهات",
+   "format": "pdf",
+   "pages": 197,
+   "size_mb": 4.93,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/9deb554b1384a66f.pdf",
+   "id": "18pdf-80e2ac29",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "مصر-من-الوثنية-إلى-التوحيد-أبو-اسلام-أحمد-عبد-الله-pdf",
+   "title": "مصر_من_الوثنية_إلى_التوحيد_أبو_اسلام_أحمد_عبد_الله_",
+   "library": "أبو إسلام أحمد عبد الله",
+   "format": "pdf",
+   "pages": 192,
+   "size_mb": 1.49,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/b3cb31346c411237.pdf",
+   "id": "pdf-e917613a",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "قرأت-القرآن-فعرفت-الإيمان-د-وديع-فتحيpdf",
+   "title": "قرأت_القرآن_فعرفت_الإيمان_د_وديع_فتحي",
+   "library": "وديع فتحي",
+   "format": "pdf",
+   "pages": 169,
+   "size_mb": 8.59,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2788f8568fd605c1.pdf",
+   "id": "pdf-6a5e2a44",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "أهل-الكهف-في-القرآن-وكتب-المسيحيينpdf",
+   "title": "أهل_الكهف_في_القرآن_وكتب_المسيحيين",
+   "library": "أحمد حجازي السقا",
+   "format": "pdf",
+   "pages": 160,
+   "size_mb": 16.21,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/c706cf899f4bbba2.pdf",
+   "id": "pdf-99151fb4",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "يسوع-النصراني-الجنيمسيح-بولسpdf",
+   "title": "يسوع النصراني الجني...مسيح بولس",
+   "library": "جمال الدين الشرقاوي",
+   "format": "pdf",
+   "pages": 151,
+   "size_mb": 4.58,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/dbb7f3a726fb5d14.pdf",
+   "id": "pdf-4758bf69",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "سنوات-ما-قبل-إسلامي-د-وديع-فتحيpdf",
+   "title": "سنوات ما قبل إسلامي د وديع فتحي",
+   "library": "وديع فتحي",
+   "format": "pdf",
+   "pages": 145,
+   "size_mb": 5.65,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2ad159e2c8fc60ec.pdf",
+   "id": "pdf-dbec2581",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "المناظرة-الكبرى-بين-الشيخ-احمد-ديدات-والقس-انيس-شروشpdf",
+   "title": "المناظرة الكبرى بين الشيخ احمد ديدات والقس انيس شروش",
+   "library": "أحمد ديدات",
+   "format": "pdf",
+   "pages": 119,
+   "size_mb": 2.27,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/3daaeccf949af09d.pdf",
+   "id": "pdf-715a4ec4",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "انجيل-المعمدان-انجيل-النبي-يحيى-عليه-السلامpdf",
+   "title": "انجيل_المعمدان_انجيل_النبي_يحيى_عليه_السلام",
+   "library": "أحمد حجازي السقا",
+   "format": "pdf",
+   "pages": 114,
+   "size_mb": 1.88,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/e1302c2ff44040d0.pdf",
+   "id": "pdf-7f0620b2",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "حوار-مع-صديقي-أخريستوس-أنستي-معايير-التفريق-بين-الملاك-والشيطانpdf",
+   "title": "حوار مع صديقي أخريستوس أنستي معايير التفريق بين الملاك والشيطان",
+   "library": "منقذ السقار",
+   "format": "pdf",
+   "pages": 102,
+   "size_mb": 1.43,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/86bfac9c42c6123a.pdf",
+   "id": "pdf-13850f29",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "الإسلام-التاريخي-ج1-أحمد-الشاميpdf",
+   "title": "الإسلام التاريخي ج1 أحمد الشامي",
+   "library": "أحمد الشامي",
+   "format": "pdf",
+   "pages": 98,
+   "size_mb": 4.66,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/c81ca03bc2a916f5.pdf",
+   "id": "1----pdf-4ecb2376",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "الجريدة-النقدية-الإصدار-الثالث-ــ-3pdf",
+   "title": "الجريدة_النقدية_الإصدار_الثالث_ــ_3",
+   "library": "حسام أبو البخاري",
+   "format": "pdf",
+   "pages": 90,
+   "size_mb": 1.26,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2aff32f15418b53e.pdf",
+   "id": "3pdf-3e08318a",
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "الجريدة-النقدية-الإصدار-الثالث-ــ-3pdf",
+    "الجريدة-النقدية-الإصدار-الثالث-ــ-3pdf"
+   ],
+   "libraries": [
+    "حسام أبو البخاري",
+    "أيمن تركي"
+   ]
+  },
+  {
+   "catalog_id": "الإسلام-والإلحاد-وجهاً-لوجه-سؤال-وجواب-هيثم-طلعتpdf",
+   "title": "الإسلام_والإلحاد_وجهاً_لوجه_سؤال_وجواب_هيثم_طلعت",
+   "library": "هيثم طلعت",
+   "format": "pdf",
+   "pages": 80,
+   "size_mb": 2.15,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/ba016f728dd76bb2.pdf",
+   "id": "pdf-abf177c4",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "المدخل-إلي-دراسات-الحديث-النبويpdf",
+   "title": "المدخل إلي دراسات الحديث النبوي",
+   "library": "كتب للرد على الشبهات حول السنة والسيرة النبوية",
+   "format": "pdf",
+   "pages": 68,
+   "size_mb": 0.98,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/e8b35b805101d93f.pdf",
+   "id": "pdf-225d4f2c",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "سبع-بشارات-توراتية-بنبينا-محمد-صلى-الله-عليه-وسلم-ـ-إبراهيم-بن-عبدpdf",
+   "title": "سبع_بشارات_توراتية_بنبينا_محمد_صلى_الله_عليه_وسلم_ـ_إبراهيم_بن_عبد",
+   "library": "البشارات بالنبي ﷺ في الكتب المقدسة",
+   "format": "pdf",
+   "pages": 64,
+   "size_mb": 0.66,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/4eaf2ca9d4a76f88.pdf",
+   "id": "pdf-e6907057",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "up-c73d6bbea7",
+   "title": "عذراً .. الجلسة سرية",
+   "library": "زهدي جمال الدين محمد",
+   "format": "pdf",
+   "pages": 0,
+   "size_mb": 2.55,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2d79a42002006ada.pdf",
+   "id": "up-c73d6bbea7-ee15178b",
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "up-c73d6bbea7",
+    "up-2d79a42002"
+   ],
+   "libraries": [
+    "زهدي جمال الدين محمد",
+    "زهدي جمال الدين محمد"
+   ]
+  },
+  {
+   "catalog_id": "عدد-الاختلافات-في-نص-العهد-الجديد-اليونانيpdf",
+   "title": "عدد_الاختلافات_في_نص_العهد_الجديد_اليوناني",
+   "library": "إصدارات وترجمات حراس العقيدة",
+   "format": "pdf",
+   "pages": 52,
+   "size_mb": 1.0,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/0f0fc98224fe1b57.pdf",
+   "id": "pdf-0ccb376e",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "التعليق-على-كتاب-خطأ-التاريخ-الميلاديpdf",
+   "title": "التعليق_على_كتاب_خطأ_التاريخ_الميلادي",
+   "library": "أبو عمار الأثري",
+   "format": "pdf",
+   "pages": 51,
+   "size_mb": 0.32,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/dfde44310dc9c42c.pdf",
+   "id": "pdf-7fd424a0",
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "التعليق-على-كتاب-خطأ-التاريخ-الميلاديpdf",
+    "التعليق-على-كتاب-خطأ-التاريخ-الميلاديdocx"
+   ],
+   "libraries": [
+    "أبو عمار الأثري",
+    "أبو عمار الأثري"
+   ]
+  },
+  {
+   "catalog_id": "ملزمة-التثليثpdf",
+   "title": "ملزمة التثليث",
+   "library": "محمود داود",
+   "format": "pdf",
+   "pages": 38,
+   "size_mb": 1.16,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2b5c4806d5888356.pdf",
+   "id": "pdf-823436ac",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "من-الذي-حرف-الكتاب-المقدس؟pdf",
+   "title": "من الذي حرف الكتاب المقدس؟",
+   "library": "أبو عمار الأثري",
+   "format": "pdf",
+   "pages": 33,
+   "size_mb": 1.87,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/39546500761cef48.pdf",
+   "id": "pdf-d5f5ad53",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "الخلاف-التاريخي-حول-تحديد-قانون-العهد-الجديدpdf",
+   "title": "الخلاف_التاريخي_حول_تحديد_قانون_العهد_الجديد",
+   "library": "التاعب (أبو المنتصر شاهين)",
+   "format": "pdf",
+   "pages": 24,
+   "size_mb": 0.35,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/1886e8af077d94b5.pdf",
+   "id": "pdf-9001dfae",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "الأسباب-القرآنية-لتكفير-أتباع-الديانة-المسيحيةpdf",
+   "title": "الأسباب_القرآنية_لتكفير_أتباع_الديانة_المسيحية",
+   "library": "التاعب (أبو المنتصر شاهين)",
+   "format": "pdf",
+   "pages": 23,
+   "size_mb": 0.34,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/5242cdf54902cc05.pdf",
+   "id": "pdf-b48b8e36",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "الميديا-وتأثيرها-على-الإيمان-والعقيدة-الأنبا-بيشويpdf",
+   "title": "الميديا_وتأثيرها_على_الإيمان_والعقيدة_الأنبا_بيشوي",
+   "library": "التاعب (أبو المنتصر شاهين)",
+   "format": "pdf",
+   "pages": 17,
+   "size_mb": 4.54,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/353be2a794ebd7a2.pdf",
+   "id": "pdf-1cfb97ea",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "ظهورات-العذراءpdf",
+   "title": "ظهورات العذراء بين الحقيقة والافتراء(أ/ ياسر جبر)1",
+   "library": "ياسر جبر",
+   "format": "pdf",
+   "pages": 16,
+   "size_mb": 0.08,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/4e4246c5a3ce06fd.pdf",
+   "id": "pdf-522c74ae",
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "ظهورات-العذراءpdf",
+    "up-438037530a",
+    "up-4e4246c5a3"
+   ],
+   "libraries": [
+    "ياسر جبر",
+    "ياسر جبر",
+    "ياسر جبر"
+   ]
+  },
+  {
+   "catalog_id": "مسحة-زيت-الميرون-حقيقة-مؤلمة-الشرح-بالصور-من-المراجع-المسيحيةpdf",
+   "title": "مسحة_زيت_الميرون_حقيقة_مؤلمة_الشرح_بالصور_من_المراجع_المسيحية",
+   "library": "معاذ عليان",
+   "format": "pdf",
+   "pages": 12,
+   "size_mb": 1.98,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/652c81d0dab72e97.pdf",
+   "id": "pdf-7fab4275",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "لقاء-مع-يسوع-ج1pdf",
+   "title": "لقاء مع يسوع ج1",
+   "library": "أبو عمار الأثري",
+   "format": "pdf",
+   "pages": 10,
+   "size_mb": 0.64,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/150105cf17cf5c24.pdf",
+   "id": "1pdf-fc4f0f78",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "٣٧-نصيحة-للمُنصرين-في-الجزائر-أبو-اسلام-أحمد-عبد-الله-pdf",
+   "title": "٣٧_نصيحة_للمُنصرين_في_الجزائر_أبو_اسلام_أحمد_عبد_الله_",
+   "library": "أبو إسلام أحمد عبد الله",
+   "format": "pdf",
+   "pages": 8,
+   "size_mb": 0.2,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/7d76d3a8c258f7a8.pdf",
+   "id": "pdf-22b87d91",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "شهادة-سويتونيوس-pdf",
+   "title": "شهادة سويتونيوس",
+   "library": "أيمن تركي",
+   "format": "pdf",
+   "pages": 6,
+   "size_mb": 0.24,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/e4b15ae6c77fd870.pdf",
+   "id": "pdf-c9557868",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "دلائل-تحريف-الكتاب-المقدس---من-الذي-حرف-الكتاب-؟---الدكتور-شريف-سالم",
+   "title": "دلائل تحريف الكتاب المقدس - من الذي حرف الكتاب ؟ - الدكتور شريف سالم",
+   "library": "مكتبة لمحاورة النصارى والرد على شبهاتهم",
+   "format": "epub",
+   "pages": 0,
+   "size_mb": 0.32,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-epub/book-098.epub",
+   "id": "book-2daa8094",
+   "kind": "epub_text"
+  },
+  {
+   "catalog_id": "تحريف-أقوال-يسوع",
+   "title": "تحريف أقوال يسوع",
+   "library": "مكتبة لمحاورة النصارى والرد على شبهاتهم",
+   "format": "epub",
+   "pages": 0,
+   "size_mb": 1.72,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-epub/book-089.epub",
+   "id": "book-5746ce6b",
+   "kind": "epub_text"
+  },
+  {
+   "catalog_id": "الإنجيل-قادني-للإسلام",
+   "title": "الإنجيل قادني للإسلام",
+   "library": "مكتبة لمحاورة النصارى والرد على شبهاتهم",
+   "format": "epub",
+   "pages": 0,
+   "size_mb": 0.11,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-epub/book-060.epub",
+   "id": "book-78db4a28",
+   "kind": "epub_text"
+  },
+  {
+   "catalog_id": "0رد-السهام-عن-الأنبياء-الأعلام",
+   "title": "رد السهام عن الأنبياء الأعلام",
+   "library": "مكتبة لمحاورة النصارى والرد على شبهاتهم",
+   "format": "epub",
+   "pages": 0,
+   "size_mb": 1.42,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-epub/book-022.epub",
+   "id": "book-c10da33f",
+   "kind": "epub_text"
+  },
+  {
+   "catalog_id": "الإنجيل-والصليب",
+   "title": "الإنجيل والصليب",
+   "library": "مكتبة لمحاورة النصارى والرد على شبهاتهم",
+   "format": "epub",
+   "pages": 0,
+   "size_mb": 0.43,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-epub/book-061.epub",
+   "id": "book-dc0700c0",
+   "kind": "epub_text"
+  },
+  {
+   "catalog_id": "الإلحاد-يسمم-الشعوبpdf",
+   "title": "الإلحاد يسمم الشعوب",
+   "library": "هيثم طلعت",
+   "format": "pdf",
+   "pages": 5,
+   "size_mb": 0.11,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/7438ca87c6b9b2e4.pdf",
+   "id": "pdf-04ec881a",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "هل-ينتظر-المسلمون-العلاج-من-الكفارpdf",
+   "title": "هل ينتظر المسلمون العلاج من_الكفار",
+   "library": "هشام عزمي",
+   "format": "pdf",
+   "pages": 4,
+   "size_mb": 0.43,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/ef701151b7a54e8f.pdf",
+   "id": "pdf-aa41c215",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "الجواب-عن-سؤال-من-خلق-الله؟pdf",
+   "title": "الجواب عن سؤال  من خلق الله؟",
+   "library": "هشام عزمي",
+   "format": "pdf",
+   "pages": 3,
+   "size_mb": 0.07,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/a8150554a195ba28.pdf",
+   "id": "pdf-3f011c86",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "عن-تيار-الإلحاد-الجديدpdf",
+   "title": "عن تيار الإلحاد الجديد",
+   "library": "هشام عزمي",
+   "format": "pdf",
+   "pages": 2,
+   "size_mb": 0.06,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/8b4355a084ea9ec6.pdf",
+   "id": "pdf-3d21d3df",
+   "kind": "pdf_ocr"
+  },
+  {
+   "catalog_id": "حوارات-خاصةpdf",
+   "title": "حوارات خاصة",
+   "library": "هشام عزمي",
+   "format": "pdf",
+   "pages": 2,
+   "size_mb": 0.04,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/bf0301f872eb627a.pdf",
+   "id": "pdf-f330a64c",
    "kind": "pdf_ocr"
   }
  ],
- "pages": 2053,
+ "pages": 9643,
+ "cost": 9728,
  "max_pages": null
 }
