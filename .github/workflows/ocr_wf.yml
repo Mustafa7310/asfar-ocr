@@ -1,0 +1,155 @@
+name: ocr
+
+# Batch Arabic OCR of the Asfar library with Waraqa (Apache-2.0).
+# Free on public repos: ubuntu-latest = 4 vCPU / 16 GB, 6 h per job, no card, no secrets
+# beyond the automatic GITHUB_TOKEN. Output goes to a Release, never to artifacts.
+
+on:
+  workflow_dispatch:
+    inputs:
+      manifest:
+        description: "Manifest path in the repo (or https URL)"
+        default: "manifest/manifest.json"
+      shards:
+        description: "How many parallel jobs"
+        default: "20"
+      max_pages:
+        description: "Optional cap on pages per shard"
+        default: ""
+      workers:
+        description: "Waraqa worker processes per job"
+        default: "4"
+      time_budget:
+        description: "Seconds of OCR per job (keep under 5h45m)"
+        default: "19800"
+      use_text_layer:
+        description: "1 = trust a clean embedded text layer instead of OCR (default: OCR every page)"
+        default: ""
+      sample_pages:
+        description: "Testing only: OCR K pages per book"
+        default: ""
+      release_tag:
+        description: "Release tag to publish into"
+        default: "ocr-v1"
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Fetch manifest
+        run: |
+          mkdir -p manifest
+          if [[ "${{ inputs.manifest }}" == http* ]]; then
+            curl -fsSL "${{ inputs.manifest }}" -o manifest/manifest.json
+          elif [ "${{ inputs.manifest }}" != "manifest/manifest.json" ]; then
+            cp "${{ inputs.manifest }}" manifest/manifest.json
+          fi
+      - name: Install deps for the unit test
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Unit test the input kinds
+        run: python tests/test_modes.py
+      - name: Split into shards
+        id: plan
+        run: |
+          EXTRA=""
+          if [ -n "${{ inputs.max_pages }}" ]; then EXTRA="--max-pages ${{ inputs.max_pages }}"; fi
+          python -m ocr shard --manifest manifest/manifest.json \
+            --shards "${{ inputs.shards }}" $EXTRA --outdir shards
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, pathlib
+          n = len(list(pathlib.Path("shards").glob("shard-*.json")))
+          print("matrix=" + json.dumps({"shard": list(range(n))}))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shards
+          path: shards/
+
+  ocr:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350          # hard stop under GitHub's 6 h ceiling
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Shard plan
+        uses: actions/download-artifact@v4
+        with:
+          name: shards
+          path: shards/
+      - name: Install Waraqa
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: 7-Zip (needed for the rar archives)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq 7zip >/dev/null 2>&1 || true
+          if ! command -v 7zz >/dev/null && ! command -v 7z >/dev/null; then
+            curl -fsSL -o /tmp/7z.tar.xz https://www.7-zip.org/a/7z2501-linux-x64.tar.xz
+            sudo tar -xf /tmp/7z.tar.xz -C /usr/local/bin 7zz
+            sudo chmod +x /usr/local/bin/7zz
+          fi
+          (command -v 7zz || command -v 7z || echo "no 7z") 
+      - name: Cache Waraqa models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: waraqa-models-v1
+      - name: OCR shard ${{ matrix.shard }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ inputs.release_tag }}
+          WORKERS: ${{ inputs.workers }}
+          TIME_BUDGET: ${{ inputs.time_budget }}
+          USE_TEXT_LAYER: ${{ inputs.use_text_layer }}
+          SAMPLE_PAGES: ${{ inputs.sample_pages }}
+        run: bash scripts/run_shard.sh "${{ matrix.shard }}"
+
+  index:
+    needs: ocr
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build index.json from published stats
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.release_tag }}
+        run: |
+          mkdir -p dist
+          # one release per shard (GitHub caps a release at 1000 assets)
+          for t in $(gh release list --limit 100 --json tagName -q '.[].tagName' | grep "^${TAG}-s" || true); do
+            gh release download "$t" -p '*.stats.json' -D dist --clobber || true
+          done
+          if ls dist/*.stats.json >/dev/null 2>&1; then
+            python -m ocr report --dist dist --out dist/index.json || true
+            # the base tag has no release of its own (one release per shard), so create it here
+            gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" \
+              --title "OCR index ($TAG)" --notes "index.json: every book id -> pages, chars, seconds per page" || true
+            gh release upload "$TAG" dist/index.json --clobber || true
+          else
+            echo "no stats yet"
+          fi
