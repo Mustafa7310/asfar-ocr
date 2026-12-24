@@ -1,0 +1,13 @@
+{
+ "shard": null,
+ "finished_at": "2026-12-24T15:44:20Z",
+ "elapsed_seconds": 0.5,
+ "books_done": [
+  "HTML-403f0016"
+ ],
+ "books_skipped": [],
+ "books_too_big": [],
+ "errors": [],
+ "pages_done": 44,
+ "chars": 449495
+}
