@@ -196,8 +196,29 @@ def process_book(
         inner = _zip_pdfs(raw, work)
         stats["zip_pdf_members"] = len(inner)
         if not inner:
+            # No PDF inside: the library's HTML books carry one page-NNN.html per page — take their text.
+            from .html_book import extract as extract_html
+
+            target = out / f"{book_id}.jsonl.gz"
+            try:
+                hst = extract_html(raw, target)
+            except Exception as exc:  # a broken archive must not kill the shard
+                hst = {"pages_written": 0, "error": str(exc)[:300]}
+            stats.update(hst)
+            if hst.get("pages_written"):
+                stats["mode"] = "html_text"
+                stats["note"] = "text taken from the book's own HTML page files (no OCR)"
+                stats["seconds_per_page"] = 0.0
+                stats["empty_pages"] = 0
+                stats["finished_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+                stats["total_seconds"] = round(time.time() - t_start, 2)
+                (out / f"{book_id}.stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
+                if not keep_pdf:
+                    raw.unlink(missing_ok=True)
+                log(f"  {book_id}: html_text {stats['pages_written']}p {stats['output_bytes']/1e3:.0f}KB")
+                return stats
             stats["mode"] = "html_ready"
-            stats["note"] = "archive holds no PDF (HTML/text book): no OCR needed"
+            stats["note"] = "archive holds no PDF and no readable HTML pages: no OCR needed"
             (out / f"{book_id}.stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
             log(f"  {book_id}: html_ready (zip, no PDF)")
             return stats

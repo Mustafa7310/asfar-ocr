@@ -106,7 +106,11 @@ def cmd_run(args) -> int:
             errors.append({"id": job["id"], "error": str(exc)[:500]})
             continue
         stats_rows.append(st)
-        done.append(job["id"])
+        if st.get("mode") == "html_ready":
+            # no text produced: keep it out of the done list so a later run with a text extractor retries it
+            skipped.append(job["id"])
+        else:
+            done.append(job["id"])
         if st.get("seconds_per_page") and st["mode"] == "waraqa":
             measured = [r["seconds_per_page"] for r in stats_rows if r["mode"] == "waraqa"]
             sec_per_page = max(1.0, sum(measured) / len(measured))
