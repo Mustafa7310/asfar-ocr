@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "source": "links",
+ "books": [
+  {
+   "id": "book-bce8dc82",
+   "title": "ابن مريم (أجزاء مقسومة)",
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/books-parts/ebnmaryam-vb.part01",
+   "parts": [
+    "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/books-parts/ebnmaryam-vb.part01",
+    "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/books-parts/ebnmaryam-vb.part02",
+    "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/books-parts/ebnmaryam-vb.part03",
+    "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/books-parts/ebnmaryam-vb.part04"
+   ],
+   "format": "pdf",
+   "pages": 0,
+   "size_mb": null,
+   "library": null,
+   "kind": "pdf_ocr"
+  }
+ ],
+ "counts": {
+  "ocr_jobs": 1,
+  "ocr_pages": 0
+ }
+}
