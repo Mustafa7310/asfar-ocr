@@ -9,6 +9,7 @@ import json
 import sys
 import urllib.request
 from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 API = "https://api.github.com/repos/{repo}/releases?per_page=100"
@@ -28,16 +29,19 @@ def main(argv=None) -> int:
     args = ap.parse_args(argv)
 
     rels = fetch(API.format(repo=args.repo))
-    stats = []
-    for rel in rels:
-        if not rel["tag_name"].startswith(args.tag):
-            continue
-        for a in rel["assets"]:
-            if a["name"].endswith(".stats.json"):
-                try:
-                    stats.append((rel["tag_name"], fetch(a["browser_download_url"])))
-                except Exception:
-                    pass
+    wanted = [(rel["tag_name"], a["browser_download_url"]) for rel in rels
+              if rel["tag_name"].startswith(args.tag)
+              for a in rel["assets"] if a["name"].endswith(".stats.json")]
+
+    def one(item):
+        tag, url = item
+        try:
+            return tag, fetch(url)
+        except Exception:
+            return None
+
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        stats = [r for r in pool.map(one, wanted) if r]
 
     manifest = json.loads(Path(args.manifest).read_text(encoding="utf-8"))
     total_pages = sum(b.get("pages") or 0 for b in manifest["books"])

@@ -78,16 +78,24 @@ def measure(pdf: Path, texts: dict[int, str], pages: int, work: Path) -> dict:
     step = max(1, len(available) // pages)
     wanted = available[::step][:pages] or available[:pages]
     layer = extract_text_layer(pdf, wanted)
-    has_layer = sum(1 for p in wanted if _layer_page_ok(layer.get(p, ""))) >= max(1, len(wanted) // 2)
+    good = [p for p in wanted if _layer_page_ok(layer.get(p, ""))]
+    # A layer that is itself a bad OCR pass is not ground truth: judge it before trusting it.
+    def layer_is_clean(p: int) -> bool:
+        toks = layer.get(p, "").split()
+        if len(toks) < 20:
+            return False
+        short = sum(1 for t in toks if len(t) <= 2) / len(toks)
+        return short <= 0.2
+
+    clean = [p for p in good if layer_is_clean(p)]
+    has_layer = len(clean) >= max(1, len(wanted) // 2)
     rows = []
     if has_layer:
-        for p in wanted:
+        for p in clean:
             truth = layer.get(p, "")
-            if not _layer_page_ok(truth):
-                continue
             rows.append({"page": p, "recall": round(word_recall(texts[p], truth), 3),
                          "cer": round(cer(texts[p], truth), 3), **noise(texts[p])})
-        return {"method": "text_layer", "pages": len(rows),
+        return {"method": "text_layer", "pages": len(rows), "layer_reliable": True,
                 "recall": round(sum(r["recall"] for r in rows) / len(rows), 3) if rows else None,
                 "cer": round(sum(r["cer"] for r in rows) / len(rows), 3) if rows else None,
                 "rows": rows}
