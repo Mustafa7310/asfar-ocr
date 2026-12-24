@@ -1,0 +1,32 @@
+name: smoke
+
+# Cheap end-to-end check: 3 books x 6 pages, one job, publishes to a scratch release.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Three books, six pages each
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ocr-smoke
+          WORKERS: "4"
+          TIME_BUDGET: "2400"
+          SAMPLE_PAGES: "6"
+
+        run: |
+          python -m ocr manifest --links data/smoke-links.json --out manifest/smoke.json
+          python -m ocr shard --manifest manifest/smoke.json --shards 1 --outdir shards
+          bash scripts/run_shard.sh 0
