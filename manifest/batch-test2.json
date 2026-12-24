@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "source": "muse-batch",
+ "generated_at": "2026-12-24T15:34:40Z",
+ "books": [],
+ "counts": {
+  "books": 0,
+  "bytes": 0,
+  "rejected": 2
+ },
+ "verify": {
+  "checked": 2,
+  "ok": 0,
+  "failed": [
+   {
+    "name": "alfadl.pdf",
+    "reason": "size 228031 != announced 4812003"
+   },
+   {
+    "name": "almaqal.pdf",
+    "reason": "size 64078 != announced 2100000"
+   }
+  ]
+ }
+}

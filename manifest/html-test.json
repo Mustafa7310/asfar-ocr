@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "source": "links",
+ "books": [
+  {
+   "id": "HTML-403f0016",
+   "title": "الوهية والتثليث (كتاب HTML)",
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/books-split/book-001.zip",
+   "parts": null,
+   "format": "pdf",
+   "pages": 0,
+   "size_mb": null,
+   "library": null,
+   "kind": "pdf_ocr"
+  }
+ ],
+ "counts": {
+  "ocr_jobs": 1,
+  "ocr_pages": 0
+ }
+}
