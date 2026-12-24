@@ -69,7 +69,7 @@ def cmd_run(args) -> int:
     t0 = time.time()
     budget = args.time_budget
     sec_per_page = args.sec_per_page or DEFAULT_SEC_PER_PAGE
-    stats_rows, errors, done, skipped = [], [], [], []
+    stats_rows, errors, done, skipped, too_big = [], [], [], [], []
     for job in shard["books"]:
         if job["id"] in done_ids or (out / f"{job['id']}.jsonl.gz").exists():
             done.append(job["id"])
@@ -79,6 +79,11 @@ def cmd_run(args) -> int:
             pages = min(pages or args.sample_pages, args.sample_pages)
         est = (pages or 300) * sec_per_page + 60
         elapsed = time.time() - t0
+        if est > budget:
+            # Never silently starve a book: a book bigger than a whole job budget is reported, not skipped.
+            too_big.append(job["id"])
+            log(f"  TOO BIG {job['id']}: est {est/3600:.1f} h > job budget {budget/3600:.1f} h — needs page-range splitting")
+            continue
         if elapsed + est > budget:
             skipped.append(job["id"])
             log(f"  skip {job['id']} (est {est/60:.0f} min, {((budget-elapsed)/60):.0f} min left)")
@@ -115,6 +120,7 @@ def cmd_run(args) -> int:
         "elapsed_seconds": round(time.time() - t0, 1),
         "books_done": done,
         "books_skipped": skipped,
+        "books_too_big": too_big,
         "errors": errors,
         "pages_done": sum(r.get("pages_written", 0) for r in stats_rows),
         "chars": sum(r.get("chars", 0) for r in stats_rows),
