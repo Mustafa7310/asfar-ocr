@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "source": "muse-batch",
+ "generated_at": "2026-12-24T15:26:06Z",
+ "books": [
+  {
+   "id": "book-001-zip-ccc07837",
+   "title": "book-001.zip",
+   "format": "zip",
+   "bytes": 794214,
+   "sha256": "47c7c0bde22685f6de4efe7fb8f32fd77a23c80a52827d32fc4496475e5d3318",
+   "verified": true,
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/books-split/book-001.zip"
+  },
+  {
+   "id": "ebnmaryam-vb-f75689c1",
+   "title": "ebnmaryam-vb",
+   "format": "pdf",
+   "bytes": 27649513,
+   "sha256": "437ecbd20502e4e1dd5e05c647f50370673dbd98bd7d06fcd525b660c841fa5d",
+   "verified": true,
+   "parts": [
+    "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/books-parts/ebnmaryam-vb.part03",
+    "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/books-parts/ebnmaryam-vb.part04"
+   ],
+   "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/books-parts/ebnmaryam-vb.part03"
+  }
+ ],
+ "counts": {
+  "books": 2,
+  "bytes": 28443727,
+  "rejected": 1
+ },
+ "verify": {
+  "checked": 3,
+  "ok": 2,
+  "failed": [
+   {
+    "name": "آخر.pdf",
+    "reason": "size 794214 != announced 12500000; sha256 mismatch"
+   }
+  ]
+ }
+}
