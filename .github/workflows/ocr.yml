@@ -51,7 +51,7 @@ jobs:
           mkdir -p manifest
           if [[ "${{ inputs.manifest }}" == http* ]]; then
             curl -fsSL "${{ inputs.manifest }}" -o manifest/manifest.json
-          else
+          elif [ "${{ inputs.manifest }}" != "manifest/manifest.json" ]; then
             cp "${{ inputs.manifest }}" manifest/manifest.json
           fi
       - name: Split into shards
