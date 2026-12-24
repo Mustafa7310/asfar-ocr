@@ -42,6 +42,10 @@ python -m ocr run --shard shards/shard-00.json --work work --out dist --workers 
 # 4. aggregate what a run produced
 python -m ocr report --dist dist --out dist/index.json
 
+# turn a dumped message file (muse batch) into a verified manifest: downloads every file,
+# checks size and sha256, drops mismatches with a reason, groups .part01/.part02 into one book
+python scripts/muse_batch.py --text /tmp/batch-01.json --out manifest/batch-01.json --verify
+
 # quality check: word recall of one book against its own embedded text layer
 python -m ocr quality --pdf book.pdf --jsonl dist/<id>.jsonl.gz --pages 8
 ```
