@@ -289,17 +289,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "مصحف-مصلحة-المساحةpdf",
-   "title": "مصحف مصلحة المساحة",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 856,
-   "size_mb": 254.34,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/7641927ce4ba3923.pdf",
-   "id": "pdf-92c93e8f",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "جهود-علماء-المسلمين-في-دراسة-الأديان-دراسة-تحليلية-نقدية-،-د-حازمpdf",
    "title": "جهود_علماء_المسلمين_في_دراسة_الأديان_دراسة_تحليلية_نقدية_،_د_حازم",
    "library": "كتب متنوعة",
@@ -377,17 +366,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "مصحف-التقسيم-الموضوعيpdf",
-   "title": "مصحف التقسيم الموضوعي",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 759,
-   "size_mb": 562.18,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/8d49794312f217ea.pdf",
-   "id": "pdf-1e8879bb",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "براهين-وجود-اللهpdf",
    "title": "براهين وجود الله",
    "library": "سامي عامري",
@@ -432,28 +410,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "مصحف-الحسني-المسبع-ورشpdf",
-   "title": "مصحف الحسني المسبع ورش",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 708,
-   "size_mb": 317.15,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/0ea20a17dceca086.pdf",
-   "id": "pdf-cff11d80",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-القراءاتpdf",
-   "title": "مصحف القراءات",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 705,
-   "size_mb": 346.55,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/a0a19ab4ad488bf8.pdf",
-   "id": "pdf-db3b4562",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "فاندايك-العهد-الجديد-مع-حواش-وشواهد-جمعية-الكراريس-البريطانيةpdf",
    "title": "فاندايك_العهد_الجديد_مع_حواش_وشواهد_جمعية_الكراريس_البريطانية",
    "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
@@ -476,28 +432,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "مصحف-الكويت-بخط-محمد-الحدادpdf",
-   "title": "مصحف الكويت بخط محمد الحداد",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 689,
-   "size_mb": 316.94,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/ae120c5b210efc2e.pdf",
-   "id": "pdf-2df83c00",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-المعلم-حفصpdf",
-   "title": "مصحف المعلم حفص",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 689,
-   "size_mb": 389.71,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/5550fbc34ee844e2.pdf",
-   "id": "pdf-a93d6faf",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "الاختلافات-الهامة-بين-السينائية-والعهد-الجديدpdf",
    "title": "الاختلافات_الهامة_بين_السينائية_والعهد_الجديد",
    "library": "أحمد الشامي",
@@ -506,28 +440,6 @@
    "size_mb": 48.13,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/09885ba27ebd0cf7.pdf",
    "id": "pdf-3c01bee7",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-التجويد-القديمpdf",
-   "title": "مصحف التجويد القديم",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 684,
-   "size_mb": 192.54,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/12005c458e7a901a.pdf",
-   "id": "pdf-6f7ac889",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-التجويد-والتحفيظpdf",
-   "title": "مصحف التجويد والتحفيظ",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 681,
-   "size_mb": 413.41,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/ea24fd9a5983bc34.pdf",
-   "id": "pdf-43ce4a05",
    "kind": "pdf_ocr"
   },
   {
@@ -553,17 +465,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "مصحف-التونسي-ورشpdf",
-   "title": "مصحف التونسي ورش",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 663,
-   "size_mb": 263.29,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/c81f82407e315ccb.pdf",
-   "id": "pdf-fdec309b",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "موسوعة-الرد-على-الملحدين-العرب-ـ-هيثم-طلعتpdf",
    "title": "موسوعة_الرد_على_الملحدين_العرب_ـ_هيثم_طلعت",
    "library": "هيثم طلعت",
@@ -572,17 +473,6 @@
    "size_mb": 7.4,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/0131fef1a4a07627.pdf",
    "id": "pdf-16f70e54",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-بيان-التجويدpdf",
-   "title": "مصحف بيان التجويد",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 659,
-   "size_mb": 351.81,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/e1d9e8c36f242f11.pdf",
-   "id": "pdf-1ef8f9f8",
    "kind": "pdf_ocr"
   },
   {
@@ -605,17 +495,6 @@
    "size_mb": 5.84,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/841180a6a51fb02c.pdf",
    "id": "1000--pdf-090f1318",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-معلم-التجويدpdf",
-   "title": "مصحف معلم التجويد",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 658,
-   "size_mb": 140.0,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/8825d0c72a5b096e.pdf",
-   "id": "pdf-81b9df5b",
    "kind": "pdf_ocr"
   },
   {
@@ -685,17 +564,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "مصحف-الواثق-بالله-شعبةpdf",
-   "title": "مصحف الواثق بالله شعبة",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 650,
-   "size_mb": 237.78,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/9321dcfd2c86c7b8.pdf",
-   "id": "pdf-3129e3e9",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "براهين-النبوةpdf",
    "title": "براهين النبوة",
    "library": "سامي عامري",
@@ -707,72 +575,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "مصحف-التوافقاتpdf",
-   "title": "مصحف التوافقات",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 641,
-   "size_mb": 308.6,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/46087fdbab9d04c1.pdf",
-   "id": "pdf-09083f04",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-المدينة-الكبير-الأزرقpdf",
-   "title": "مصحف المدينة الكبير الأزرق",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 641,
-   "size_mb": 160.68,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/172a6bae4e67c6b8.pdf",
-   "id": "pdf-7a506322",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-المدينة-الوسط-البنيpdf",
-   "title": "مصحف المدينة الوسط البني",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 641,
-   "size_mb": 200.34,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/1f1784403f22c6d3.pdf",
-   "id": "pdf-e3e2eedd",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-المدينة-ملون-الجديدpdf",
-   "title": "مصحف المدينة ملون الجديد",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 641,
-   "size_mb": 186.15,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/3777e7abbbecc9ea.pdf",
-   "id": "pdf-c1e57a5d",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-الكويت-بخط-عثمان-طهpdf",
-   "title": "مصحف الكويت بخط عثمان طه",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 640,
-   "size_mb": 218.17,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/f01d38b6158400fb.pdf",
-   "id": "pdf-368462c6",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-الواضح-في-التجويدpdf",
-   "title": "مصحف الواضح في التجويد",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 640,
-   "size_mb": 454.61,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2bee988de9ae3c44.pdf",
-   "id": "pdf-1189a003",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "موسوعة-محاسن-الاسلام-رد-على-شبهات-اللئام-1pdf",
    "title": "موسوعة_محاسن_الاسلام_رد_على_شبهات_اللئام_1",
    "library": "موسوعة محاسن الإسلام ورد شبهات اللئام",
@@ -781,39 +583,6 @@
    "size_mb": 12.57,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/d641a57571f0bea4.pdf",
    "id": "1pdf-b0ae3739",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-الواثق-بالله-حفصpdf",
-   "title": "مصحف الواثق بالله حفص",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 638,
-   "size_mb": 196.46,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/25e8b0732f320cb2.pdf",
-   "id": "pdf-9c20d9c9",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-بخط-حسين-الكدائيpdf",
-   "title": "مصحف بخط حسين الكدائي",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 638,
-   "size_mb": 313.64,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/0823898862fef46a.pdf",
-   "id": "pdf-ebddbe51",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-دار-الخيرpdf",
-   "title": "مصحف دار الخير",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 636,
-   "size_mb": 441.66,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/0cc271ce3b62462b.pdf",
-   "id": "pdf-6311ed1b",
    "kind": "pdf_ocr"
   },
   {
@@ -861,105 +630,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "مصحف-حفص-عاصمابن-عامرpdf",
-   "title": "مصحف حفص-عاصم...ابن عامر",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 630,
-   "size_mb": 207.61,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/491f6721557d1b5b.pdf",
-   "id": "pdf-afe2251a",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-المدينة-ملون-القديمpdf",
-   "title": "مصحف المدينة ملون القديم",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 627,
-   "size_mb": 122.99,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/fc95de172a6328da.pdf",
-   "id": "pdf-0b680d4f",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-قطرpdf",
-   "title": "مصحف قطر",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 627,
-   "size_mb": 239.84,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/9f31016ba283d405.pdf",
-   "id": "pdf-cd348ef3",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-التجويد-العشر-الكبرىpdf",
-   "title": "مصحف التجويد العشر الكبرى",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 626,
-   "size_mb": 255.41,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/2213a77309511eb9.pdf",
-   "id": "pdf-cfd7c5c9",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-الجماهيرية-قالونpdf",
-   "title": "مصحف الجماهيرية قالون",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 626,
-   "size_mb": 174.72,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/55cc9d8145dba8b8.pdf",
-   "id": "pdf-aaf2799b",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-المدينة-الصغير-الأخضرpdf",
-   "title": "مصحف المدينة الصغير الأخضر",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 626,
-   "size_mb": 361.15,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/ea049871873f36f6.pdf",
-   "id": "pdf-00e21c46",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-المدينة-السوسيpdf",
-   "title": "مصحف المدينة-السوسي",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 625,
-   "size_mb": 385.9,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/9b1b3184b62a0fb1.pdf",
-   "id": "pdf-338d1465",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-المدينة-الإصدار-القديمpdf",
-   "title": "مصحف المدينة الإصدار القديم",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 624,
-   "size_mb": 95.7,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/d1391f06c13df330.pdf",
-   "id": "pdf-7a164fde",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-المدينة-شعبةpdf",
-   "title": "مصحف المدينة-شعبة",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 624,
-   "size_mb": 67.2,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/729ac009ac939b2c.pdf",
-   "id": "pdf-a52c6afe",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "ينبوع-الغواية-الفكريةpdf",
    "title": "ينبوع الغواية الفكرية",
    "library": "عبد الله بن صالح العجيري",
@@ -968,17 +638,6 @@
    "size_mb": 11.44,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/614484aa564afb7b.pdf",
    "id": "pdf-4cc2045b",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-التجويد-العشر-الصغرىpdf",
-   "title": "مصحف التجويد العشر الصغرى",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 623,
-   "size_mb": 379.56,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/a0365d4a1125329b.pdf",
-   "id": "pdf-661ee613",
    "kind": "pdf_ocr"
   },
   {
@@ -1004,17 +663,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "مصحف-المدينة-خط-نسخ-تعليقpdf",
-   "title": "مصحف المدينة خط نسخ تعليق",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 621,
-   "size_mb": 172.46,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/8ee0400b7e8e51f8.pdf",
-   "id": "pdf-e0ca8059",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "موسوعة-محاسن-الاسلام-رد-على-شبهات-اللئام-12pdf",
    "title": "موسوعة_محاسن_الاسلام_رد_على_شبهات_اللئام_12",
    "library": "موسوعة محاسن الإسلام ورد شبهات اللئام",
@@ -1026,116 +674,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "مصحف-التفصيل-الموضوعيpdf",
-   "title": "مصحف التفصيل الموضوعي",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 617,
-   "size_mb": 485.05,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/97d9cf32a5656d0c.pdf",
-   "id": "pdf-d4ff6384",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-حفص-عاصميعقوبpdf",
-   "title": "مصحف حفص-عاصم...يعقوب",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 616,
-   "size_mb": 165.53,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/f9186b5cec66bc26.pdf",
-   "id": "pdf-55f7f86d",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-حفص-عاصمالسوسي-أبي-عمروpdf",
-   "title": "مصحف حفص-عاصم...السوسي-أبي عمرو",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 615,
-   "size_mb": 73.21,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/6f7e64b3a20633a4.pdf",
-   "id": "pdf-4ed6ec07",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-حفص-عاصمأبي-جعفرpdf",
-   "title": "مصحف حفص-عاصم...أبي جعفر",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 614,
-   "size_mb": 198.64,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/7c51990a50df9ddd.pdf",
-   "id": "pdf-8fce4009",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-حفص-عاصمالدوري-أبي-عمروpdf",
-   "title": "مصحف حفص-عاصم...الدوري-أبي عمرو",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 614,
-   "size_mb": 189.53,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/e540a55c6ea2a471.pdf",
-   "id": "pdf-b94bf6b2",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-حفص-عاصمخلفpdf",
-   "title": "مصحف حفص-عاصم...خلف",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 614,
-   "size_mb": 188.28,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/410b73de4e1bfc8a.pdf",
-   "id": "pdf-fcf6abe8",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-حفص-عاصمشعبة-عاصمpdf",
-   "title": "مصحف حفص-عاصم...شعبة-عاصم",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 614,
-   "size_mb": 204.35,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/0288c7433eeca3fb.pdf",
-   "id": "pdf-4b73ff56",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-حفص-عاصمقالون-نافعpdf",
-   "title": "مصحف حفص-عاصم...قالون-نافع",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 614,
-   "size_mb": 191.25,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/c0424723466ad1da.pdf",
-   "id": "pdf-8949f5ea",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-المعلم-ورشpdf",
-   "title": "مصحف المعلم ورش",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 610,
-   "size_mb": 86.78,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/b45f4dde0484c9e2.pdf",
-   "id": "pdf-7158569d",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-ورش-نافعطريق-الأزرقpdf",
-   "title": "مصحف ورش-نافع...طريق الأزرق",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 610,
-   "size_mb": 320.27,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/b88b34dd376d6f63.pdf",
-   "id": "pdf-b1c96951",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "موسوعة-محاسن-الاسلام-رد-على-شبهات-اللئام-11pdf",
    "title": "موسوعة_محاسن_الاسلام_رد_على_شبهات_اللئام_11",
    "library": "موسوعة محاسن الإسلام ورد شبهات اللئام",
@@ -1144,61 +682,6 @@
    "size_mb": 10.83,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/0ece0497ee0f0242.pdf",
    "id": "11pdf-2ddc915f",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-التجويد-قالونpdf",
-   "title": "مصحف التجويد قالون",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 607,
-   "size_mb": 124.22,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/c40fdb0b08f39ce4.pdf",
-   "id": "pdf-cd0cfb16",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-التجويد-ورشpdf",
-   "title": "مصحف التجويد ورش",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 607,
-   "size_mb": 352.03,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/6ab29fa54378a71e.pdf",
-   "id": "pdf-02976759",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-التجويد-الجديدpdf",
-   "title": "مصحف التجويد الجديد",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 605,
-   "size_mb": 78.52,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2a40c14adcbe360d.pdf",
-   "id": "pdf-69eae741",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-المعلم-قالونpdf",
-   "title": "مصحف المعلم-قالون",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 605,
-   "size_mb": 192.94,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/b26f0be0e5bf7d5e.pdf",
-   "id": "pdf-8062c7f9",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-ورش-نافعطريق-الأصبهانيpdf",
-   "title": "مصحف ورش-نافع...طريق الأصبهاني",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 605,
-   "size_mb": 8.4,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/047dd0e333ae061c.pdf",
-   "id": "pdf-15ffe286",
    "kind": "pdf_ocr"
   },
   {
@@ -1265,28 +748,6 @@
    "size_mb": 18.62,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/81dcd4bdaf9e6a9c.pdf",
    "id": "pdf-7aa1ddfe",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-المدينة-قالونpdf",
-   "title": "مصحف المدينة-قالون",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 577,
-   "size_mb": 366.41,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/298ec04a704b32d9.pdf",
-   "id": "pdf-1feb978d",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-المدينة-ورشpdf",
-   "title": "مصحف المدينة-ورش",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 577,
-   "size_mb": 145.45,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/d750918b8f872c44.pdf",
-   "id": "pdf-d6c45b33",
    "kind": "pdf_ocr"
   },
   {
@@ -1386,17 +847,6 @@
    "size_mb": 7.67,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/eab28d427c04fa53.pdf",
    "id": "pdf-df3fb9ef",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-المدينة-الدوريpdf",
-   "title": "مصحف المدينة-الدوري",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 545,
-   "size_mb": 63.9,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/26c7c763db0be45b.pdf",
-   "id": "pdf-a6ed4c73",
    "kind": "pdf_ocr"
   },
   {
@@ -1529,17 +979,6 @@
    "size_mb": 8.84,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2f4a50614b46c501.pdf",
    "id": "pdf-49c3b485",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مصحف-الشمرليpdf",
-   "title": "مصحف الشمرلي",
-   "library": "المصاحف المطبوعة",
-   "format": "pdf",
-   "pages": 523,
-   "size_mb": 123.28,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/89fc6fffa8c5dab4.pdf",
-   "id": "pdf-e1845ef9",
    "kind": "pdf_ocr"
   },
   {
@@ -12978,13 +12417,271 @@
    "up-4a1095d559"
   ]
  },
+ "excluded": [
+  {
+   "id": "مصحف-التجويد-الجديدpdf",
+   "title": "مصحف التجويد الجديد",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-التجويد-العشر-الصغرىpdf",
+   "title": "مصحف التجويد العشر الصغرى",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-التجويد-العشر-الكبرىpdf",
+   "title": "مصحف التجويد العشر الكبرى",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-التجويد-القديمpdf",
+   "title": "مصحف التجويد القديم",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-التجويد-قالونpdf",
+   "title": "مصحف التجويد قالون",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-التجويد-والتحفيظpdf",
+   "title": "مصحف التجويد والتحفيظ",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-التجويد-ورشpdf",
+   "title": "مصحف التجويد ورش",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-التفصيل-الموضوعيpdf",
+   "title": "مصحف التفصيل الموضوعي",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-التقسيم-الموضوعيpdf",
+   "title": "مصحف التقسيم الموضوعي",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-التوافقاتpdf",
+   "title": "مصحف التوافقات",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-التونسي-ورشpdf",
+   "title": "مصحف التونسي ورش",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-الجماهيرية-قالونpdf",
+   "title": "مصحف الجماهيرية قالون",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-الحسني-المسبع-ورشpdf",
+   "title": "مصحف الحسني المسبع ورش",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-الشمرليpdf",
+   "title": "مصحف الشمرلي",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-القراءاتpdf",
+   "title": "مصحف القراءات",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-الكويت-بخط-عثمان-طهpdf",
+   "title": "مصحف الكويت بخط عثمان طه",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-الكويت-بخط-محمد-الحدادpdf",
+   "title": "مصحف الكويت بخط محمد الحداد",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المدينة-الإصدار-القديمpdf",
+   "title": "مصحف المدينة الإصدار القديم",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المدينة-الصغير-الأخضرpdf",
+   "title": "مصحف المدينة الصغير الأخضر",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المدينة-الكبير-الأزرقpdf",
+   "title": "مصحف المدينة الكبير الأزرق",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المدينة-الوسط-البنيpdf",
+   "title": "مصحف المدينة الوسط البني",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المدينة-خط-نسخ-تعليقpdf",
+   "title": "مصحف المدينة خط نسخ تعليق",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المدينة-ملون-الجديدpdf",
+   "title": "مصحف المدينة ملون الجديد",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المدينة-ملون-القديمpdf",
+   "title": "مصحف المدينة ملون القديم",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المدينة-الدوريpdf",
+   "title": "مصحف المدينة-الدوري",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المدينة-السوسيpdf",
+   "title": "مصحف المدينة-السوسي",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المدينة-شعبةpdf",
+   "title": "مصحف المدينة-شعبة",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المدينة-قالونpdf",
+   "title": "مصحف المدينة-قالون",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المدينة-ورشpdf",
+   "title": "مصحف المدينة-ورش",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المعلم-حفصpdf",
+   "title": "مصحف المعلم حفص",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المعلم-ورشpdf",
+   "title": "مصحف المعلم ورش",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-المعلم-قالونpdf",
+   "title": "مصحف المعلم-قالون",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-الواثق-بالله-حفصpdf",
+   "title": "مصحف الواثق بالله حفص",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-الواثق-بالله-شعبةpdf",
+   "title": "مصحف الواثق بالله شعبة",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-الواضح-في-التجويدpdf",
+   "title": "مصحف الواضح في التجويد",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-بخط-حسين-الكدائيpdf",
+   "title": "مصحف بخط حسين الكدائي",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-بيان-التجويدpdf",
+   "title": "مصحف بيان التجويد",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-حفص-عاصمأبي-جعفرpdf",
+   "title": "مصحف حفص-عاصم...أبي جعفر",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-حفص-عاصمابن-عامرpdf",
+   "title": "مصحف حفص-عاصم...ابن عامر",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-حفص-عاصمالدوري-أبي-عمروpdf",
+   "title": "مصحف حفص-عاصم...الدوري-أبي عمرو",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-حفص-عاصمالسوسي-أبي-عمروpdf",
+   "title": "مصحف حفص-عاصم...السوسي-أبي عمرو",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-حفص-عاصمخلفpdf",
+   "title": "مصحف حفص-عاصم...خلف",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-حفص-عاصمشعبة-عاصمpdf",
+   "title": "مصحف حفص-عاصم...شعبة-عاصم",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-حفص-عاصمقالون-نافعpdf",
+   "title": "مصحف حفص-عاصم...قالون-نافع",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-حفص-عاصميعقوبpdf",
+   "title": "مصحف حفص-عاصم...يعقوب",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-دار-الخيرpdf",
+   "title": "مصحف دار الخير",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-قطرpdf",
+   "title": "مصحف قطر",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-مصلحة-المساحةpdf",
+   "title": "مصحف مصلحة المساحة",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-معلم-التجويدpdf",
+   "title": "مصحف معلم التجويد",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-ورش-نافعطريق-الأزرقpdf",
+   "title": "مصحف ورش-نافع...طريق الأزرق",
+   "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "مصحف-ورش-نافعطريق-الأصبهانيpdf",
+   "title": "مصحف ورش-نافع...طريق الأصبهاني",
+   "library": "المصاحف المطبوعة"
+  }
+ ],
  "counts": {
-  "ocr_jobs": 1178,
-  "ocr_pages": 230657,
+  "ocr_jobs": 1127,
+  "ocr_pages": 198232,
   "skipped": {
    "no_public_link": 4,
    "windows_executable_no_text": 4,
    "compiled_help_needs_extract": 1
-  }
+  },
+  "excluded": 51
  }
 }
