@@ -1102,6 +1102,17 @@
    "kind": "pdf_ocr"
   },
   {
+   "catalog_id": "التوراة-السامرية-مع-مقارنة-بالتوراة-العبرية-أحمد-حجازي-السقاpdf",
+   "title": "التوراة_السامرية_مع_مقارنة_بالتوراة_العبرية_أحمد_حجازي_السقا",
+   "library": "أحمد حجازي السقا",
+   "format": "pdf",
+   "pages": 414,
+   "size_mb": 13.6,
+   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/44420322aa2b182e.pdf",
+   "id": "pdf-c84afa8f",
+   "kind": "pdf_ocr"
+  },
+  {
    "catalog_id": "نقد-التوراة---أحمد-حجازي-السقاpdf",
    "title": "نقد التوراة - أحمد حجازي السقا",
    "library": "أحمد حجازي السقا",
@@ -11567,9 +11578,7 @@
  "skipped": {
   "no_public_link": [
    "؟pdf",
-   "Bart-D-Ehrman-Gordon-D-Fee-Michael-W-Holmes-The-Text-of-the-Fourthpdf",
-   "المخطوطة-مفهرسةpdf",
-   "جودة-عاليةpdf"
+   "Bart-D-Ehrman-Gordon-D-Fee-Michael-W-Holmes-The-Text-of-the-Fourthpdf"
   ],
   "windows_executable_no_text": [
    "up-6ddf76eb90",
@@ -11582,6 +11591,316 @@
   ]
  },
  "excluded": [
+  {
+   "id": "Bodmer-P72pdf",
+   "title": "Bodmer_P72",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Bodmer-P74pdf",
+   "title": "Bodmer_P74",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Chester-Beatty-P46-HQpdf",
+   "title": "Chester-Beatty-P46-HQ",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Chester-Beatty-P46-LQpdf",
+   "title": "Chester_Beatty_P46_LQ",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Chester-Beatty-P66pdf",
+   "title": "Chester_Beatty_P66",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Codex-Sinaiticus-CSNTMpdf",
+   "title": "Codex Sinaiticus CSNTM",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Codex-Bazae-NT-BWpdf",
+   "title": "Codex-Bazae-NT-BW",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Codex-Bazae-NT-Coloredpdf",
+   "title": "Codex-Bazae-NT-Colored",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Codex-Ephræmi-Tischendorfpdf",
+   "title": "Codex-Ephræmi-Tischendorf",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Codex-Vaticanus-NT-CSNTM-1pdf",
+   "title": "Codex-Vaticanus-NT-CSNTM (1)",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Codex-Vaticanus-NT-CSNTM-Index-1pdf",
+   "title": "Codex-Vaticanus-NT-CSNTM-Index (1)",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Codex-Vaticanus-NT-color-1968pdf",
+   "title": "Codex-Vaticanus-NT-color-1968",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Codex-Vaticanus-OTpdf",
+   "title": "Codex-Vaticanus-OT",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Codex-Washingtonensis-NT-CSNTMpdf",
+   "title": "Codex-Washingtonensis-NT-CSNTM",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Codex-Bazae-NT-BW-Indexpdf",
+   "title": "Codex_Bazae_NT_BW_Index",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Codex-Washingtonensis-NT-CSNTM-Indexpdf",
+   "title": "Codex_Washingtonensis_NT_CSNTM_Index",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "NT-Papyruspdf",
+   "title": "NT-Papyrus",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Osloensis-P62pdf",
+   "title": "Osloensis_P62",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "Vatican-P75pdf",
+   "title": "Vatican_P75",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "الفهرستpdf",
+   "title": "الفهرست",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "المخطوطةpdf",
+   "title": "المخطوطة",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "المخطوطة-ابيض-واسودpdf",
+   "title": "المخطوطة ابيض واسود",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "المخطوطة-مفهرسةpdf",
+   "title": "المخطوطة مفهرسة",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "جودة-عاليةpdf",
+   "title": "جودة عالية",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "فهرست-المخطوطةpdf",
+   "title": "فهرست المخطوطة",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "مفرغةpdf",
+   "title": "مفرغة",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "المخطوطة-السينائية-العهد-الجديد-ليك-1911-جزء1من2pdf",
+   "title": "المخطوطة-السينائية-العهد-الجديد-ليك-1911-جزء1من2",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "المخطوطة-السينائية-العهد-القديم-ليك-1921-جزء2من2pdf",
+   "title": "المخطوطة-السينائية-العهد-القديم-ليك-1921-جزء2من2",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "المخطوطة-السكندرية-كاملة-طبعة-المتحف-البريطاني-1883pdf",
+   "title": "المخطوطة-السكندرية-كاملة-طبعة-المتحف-البريطاني-1883",
+   "library": "أهم مخطوطات الكتاب المقدس"
+  },
+  {
+   "id": "01-الإنجيل-حسب-القديس-متى-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
+   "title": "01_الإنجيل_حسب_القديس_متى_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "02-الإنجيل-حسب-القديس-مرقس-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
+   "title": "02_الإنجيل_حسب_القديس_مرقس_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "03-الإنجيل-حسب-القديس-لوقا-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
+   "title": "03_الإنجيل_حسب_القديس_لوقا_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "04-الإنجيل-حسب-القديس-يوحنا-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
+   "title": "04_الإنجيل_حسب_القديس_يوحنا_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "إزائية-الأناجيل-الأربعةpdf",
+   "title": "إزائية-الأناجيل-الأربعة",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "إزائية-الأناجيل-الأربعة-صبحي-حموي-اليسوعيpdf",
+   "title": "إزائية_الأناجيل_الأربعة_صبحي_حموي_اليسوعي",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "الآباء-الدومنكان-العهدينpdf",
+   "title": "الآباء_الدومنكان_العهدين",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "الأسفار-القانونية-التي-حذفها-البروتستانت-من-الكتاب-المقدسpdf",
+   "title": "الأسفار_القانونية_التي_حذفها_البروتستانت_من_الكتاب_المقدس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "الأسفار-القانونية-الثانية-دار-الكتاب-المقدسpdf",
+   "title": "الأسفار_القانونية_الثانية_دار_الكتاب_المقدس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "الأناجيل-الأربعة-قبطي-عربيpdf",
+   "title": "الأناجيل-الأربعة-قبطي-عربي",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "الأناجيل-الأربعة-لابن-العسالpdf",
+   "title": "الأناجيل_الأربعة_لابن_العسال",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "الترجمة-البولسية-جورج-فاخوري-البولسيpdf",
+   "title": "الترجمة_البولسية_جورج_فاخوري_البولسي",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "الترجمة-العربية-المبسطةpdf",
+   "title": "الترجمة_العربية_المبسطة",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "التوراة-السامرية-مع-مقارنة-بالتوراة-العبرية-أحمد-حجازي-السقاpdf",
+   "title": "التوراة_السامرية_مع_مقارنة_بالتوراة_العبرية_أحمد_حجازي_السقا",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "السبعينية-سفر-التكوين-يوناني-عربي-إبيفانيوس-المقاريpdf",
+   "title": "السبعينية_سفر_التكوين_يوناني_عربي_إبيفانيوس_المقاري",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "السبعينية-سفر-الخروج-يوناني-عربي-إبيفانيوس-المقاريpdf",
+   "title": "السبعينية_سفر_الخروج_يوناني_عربي_إبيفانيوس_المقاري",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "العربية-المشتركة-العهدين-القديم-والجديدpdf",
+   "title": "العربية_المشتركة_العهدين_القديم_والجديد",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "العهد-الجديد-القمص-قزمان-البراموسيpdf",
+   "title": "العهد_الجديد_القمص_قزمان_البراموسي",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "العهد-الجديد-قبطي-عربي-دار-الكتاب-المقدسpdf",
+   "title": "العهد_الجديد_قبطي_عربي_دار_الكتاب_المقدس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "العهد-الجديد-مطرانية-بورسعيد-الطبعة-الأولىpdf",
+   "title": "العهد_الجديد_مطرانية_بورسعيد_الطبعة_الأولى",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "العهد-الجديد-مطرانية-بورسعيد-الطبعة-الثانيةpdf",
+   "title": "العهد_الجديد_مطرانية_بورسعيد_الطبعة_الثانية",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "العهد-الجديد-يوناني-عربي-بين-السطورpdf",
+   "title": "العهد_الجديد_يوناني_عربي_بين_السطور",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "العهد-القديم-عبري-عربي-بين-السطورpdf",
+   "title": "العهد_القديم_عبري_عربي_بين_السطور",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "العهد-القديم-لزماننا-الحاضرpdf",
+   "title": "العهد_القديم_لزماننا_الحاضر",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "الفاندايك-العهدين-القديم-والجديدpdf",
+   "title": "الفاندايك_العهدين_القديم_والجديد",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "الكاثوليكية-العهد-القديمpdf",
+   "title": "الكاثوليكية_العهد_القديم",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "الكتاب-الشريف-العهدين-القديم-والجديدpdf",
+   "title": "الكتاب_الشريف_العهدين_القديم_والجديد",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "الكتاب-المقدس-ترجمة-العالم-الجديد-شهود-يهوهpdf",
+   "title": "الكتاب_المقدس_ترجمة_العالم_الجديد_شهود_يهوه",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "الكتاب-المقدس-ترجمة-العالم-الجديد-شهود-يهوه-طبعة-جديدة-منقحةpdf",
+   "title": "الكتاب_المقدس_ترجمة_العالم_الجديد_شهود_يهوه_طبعة_جديدة_منقحة",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "اليسوعية-العهدين-القديم-والجديدpdf",
+   "title": "اليسوعية_العهدين_القديم_والجديد",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "ترجمة-كتاب-الحياةpdf",
+   "title": "ترجمة-كتاب-الحياة",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "فاندايك-العهد-الجديد-مع-حواش-وشواهد-جمعية-الكراريس-البريطانيةpdf",
+   "title": "فاندايك_العهد_الجديد_مع_حواش_وشواهد_جمعية_الكراريس_البريطانية",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
+  {
+   "id": "ملحق-العهد-الجديد-الفاندايكpdf",
+   "title": "ملحق_العهد_الجديد_الفاندايك",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس"
+  },
   {
    "id": "مصحف-التجويد-الجديدpdf",
    "title": "مصحف التجويد الجديد",
@@ -11836,385 +12155,13 @@
    "id": "مصحف-ورش-نافعطريق-الأصبهانيpdf",
    "title": "مصحف ورش-نافع...طريق الأصبهاني",
    "library": "المصاحف المطبوعة"
-  },
-  {
-   "id": "Bodmer-P72pdf",
-   "title": "Bodmer_P72",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Bodmer-P74pdf",
-   "title": "Bodmer_P74",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Chester-Beatty-P46-HQpdf",
-   "title": "Chester-Beatty-P46-HQ",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Chester-Beatty-P46-LQpdf",
-   "title": "Chester_Beatty_P46_LQ",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Chester-Beatty-P66pdf",
-   "title": "Chester_Beatty_P66",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Codex-Sinaiticus-CSNTMpdf",
-   "title": "Codex Sinaiticus CSNTM",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Codex-Bazae-NT-BWpdf",
-   "title": "Codex-Bazae-NT-BW",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Codex-Bazae-NT-Coloredpdf",
-   "title": "Codex-Bazae-NT-Colored",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Codex-Ephræmi-Tischendorfpdf",
-   "title": "Codex-Ephræmi-Tischendorf",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Codex-Vaticanus-NT-CSNTM-1pdf",
-   "title": "Codex-Vaticanus-NT-CSNTM (1)",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Codex-Vaticanus-NT-CSNTM-Index-1pdf",
-   "title": "Codex-Vaticanus-NT-CSNTM-Index (1)",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Codex-Vaticanus-NT-color-1968pdf",
-   "title": "Codex-Vaticanus-NT-color-1968",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Codex-Vaticanus-OTpdf",
-   "title": "Codex-Vaticanus-OT",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Codex-Washingtonensis-NT-CSNTMpdf",
-   "title": "Codex-Washingtonensis-NT-CSNTM",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Codex-Bazae-NT-BW-Indexpdf",
-   "title": "Codex_Bazae_NT_BW_Index",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Codex-Washingtonensis-NT-CSNTM-Indexpdf",
-   "title": "Codex_Washingtonensis_NT_CSNTM_Index",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "NT-Papyruspdf",
-   "title": "NT-Papyrus",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Osloensis-P62pdf",
-   "title": "Osloensis_P62",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "Vatican-P75pdf",
-   "title": "Vatican_P75",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "الفهرستpdf",
-   "title": "الفهرست",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "المخطوطةpdf",
-   "title": "المخطوطة",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "المخطوطة-ابيض-واسودpdf",
-   "title": "المخطوطة ابيض واسود",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "المخطوطة-مفهرسةpdf",
-   "title": "المخطوطة مفهرسة",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "جودة-عاليةpdf",
-   "title": "جودة عالية",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "فهرست-المخطوطةpdf",
-   "title": "فهرست المخطوطة",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "مفرغةpdf",
-   "title": "مفرغة",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "المخطوطة-السينائية-العهد-الجديد-ليك-1911-جزء1من2pdf",
-   "title": "المخطوطة-السينائية-العهد-الجديد-ليك-1911-جزء1من2",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "المخطوطة-السينائية-العهد-القديم-ليك-1921-جزء2من2pdf",
-   "title": "المخطوطة-السينائية-العهد-القديم-ليك-1921-جزء2من2",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "المخطوطة-السكندرية-كاملة-طبعة-المتحف-البريطاني-1883pdf",
-   "title": "المخطوطة-السكندرية-كاملة-طبعة-المتحف-البريطاني-1883",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "01-الإنجيل-حسب-القديس-متى-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
-   "title": "01_الإنجيل_حسب_القديس_متى_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "02-الإنجيل-حسب-القديس-مرقس-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
-   "title": "02_الإنجيل_حسب_القديس_مرقس_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "03-الإنجيل-حسب-القديس-لوقا-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
-   "title": "03_الإنجيل_حسب_القديس_لوقا_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "04-الإنجيل-حسب-القديس-يوحنا-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
-   "title": "04_الإنجيل_حسب_القديس_يوحنا_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "إزائية-الأناجيل-الأربعةpdf",
-   "title": "إزائية-الأناجيل-الأربعة",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "إزائية-الأناجيل-الأربعة-صبحي-حموي-اليسوعيpdf",
-   "title": "إزائية_الأناجيل_الأربعة_صبحي_حموي_اليسوعي",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "الآباء-الدومنكان-العهدينpdf",
-   "title": "الآباء_الدومنكان_العهدين",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "الأسفار-القانونية-التي-حذفها-البروتستانت-من-الكتاب-المقدسpdf",
-   "title": "الأسفار_القانونية_التي_حذفها_البروتستانت_من_الكتاب_المقدس",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "الأسفار-القانونية-الثانية-دار-الكتاب-المقدسpdf",
-   "title": "الأسفار_القانونية_الثانية_دار_الكتاب_المقدس",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "الأناجيل-الأربعة-قبطي-عربيpdf",
-   "title": "الأناجيل-الأربعة-قبطي-عربي",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "الأناجيل-الأربعة-لابن-العسالpdf",
-   "title": "الأناجيل_الأربعة_لابن_العسال",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "الترجمة-البولسية-جورج-فاخوري-البولسيpdf",
-   "title": "الترجمة_البولسية_جورج_فاخوري_البولسي",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "الترجمة-العربية-المبسطةpdf",
-   "title": "الترجمة_العربية_المبسطة",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "التوراة-السامرية-مع-مقارنة-بالتوراة-العبرية-أحمد-حجازي-السقاpdf",
-   "title": "التوراة_السامرية_مع_مقارنة_بالتوراة_العبرية_أحمد_حجازي_السقا",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "السبعينية-سفر-التكوين-يوناني-عربي-إبيفانيوس-المقاريpdf",
-   "title": "السبعينية_سفر_التكوين_يوناني_عربي_إبيفانيوس_المقاري",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "السبعينية-سفر-الخروج-يوناني-عربي-إبيفانيوس-المقاريpdf",
-   "title": "السبعينية_سفر_الخروج_يوناني_عربي_إبيفانيوس_المقاري",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "العربية-المشتركة-العهدين-القديم-والجديدpdf",
-   "title": "العربية_المشتركة_العهدين_القديم_والجديد",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "العهد-الجديد-القمص-قزمان-البراموسيpdf",
-   "title": "العهد_الجديد_القمص_قزمان_البراموسي",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "العهد-الجديد-قبطي-عربي-دار-الكتاب-المقدسpdf",
-   "title": "العهد_الجديد_قبطي_عربي_دار_الكتاب_المقدس",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "العهد-الجديد-مطرانية-بورسعيد-الطبعة-الأولىpdf",
-   "title": "العهد_الجديد_مطرانية_بورسعيد_الطبعة_الأولى",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "العهد-الجديد-مطرانية-بورسعيد-الطبعة-الثانيةpdf",
-   "title": "العهد_الجديد_مطرانية_بورسعيد_الطبعة_الثانية",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "العهد-الجديد-يوناني-عربي-بين-السطورpdf",
-   "title": "العهد_الجديد_يوناني_عربي_بين_السطور",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "العهد-القديم-عبري-عربي-بين-السطورpdf",
-   "title": "العهد_القديم_عبري_عربي_بين_السطور",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "العهد-القديم-لزماننا-الحاضرpdf",
-   "title": "العهد_القديم_لزماننا_الحاضر",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "الفاندايك-العهدين-القديم-والجديدpdf",
-   "title": "الفاندايك_العهدين_القديم_والجديد",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "الكاثوليكية-العهد-القديمpdf",
-   "title": "الكاثوليكية_العهد_القديم",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "الكتاب-الشريف-العهدين-القديم-والجديدpdf",
-   "title": "الكتاب_الشريف_العهدين_القديم_والجديد",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "الكتاب-المقدس-ترجمة-العالم-الجديد-شهود-يهوهpdf",
-   "title": "الكتاب_المقدس_ترجمة_العالم_الجديد_شهود_يهوه",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "الكتاب-المقدس-ترجمة-العالم-الجديد-شهود-يهوه-طبعة-جديدة-منقحةpdf",
-   "title": "الكتاب_المقدس_ترجمة_العالم_الجديد_شهود_يهوه_طبعة_جديدة_منقحة",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "اليسوعية-العهدين-القديم-والجديدpdf",
-   "title": "اليسوعية_العهدين_القديم_والجديد",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "ترجمة-كتاب-الحياةpdf",
-   "title": "ترجمة-كتاب-الحياة",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "فاندايك-العهد-الجديد-مع-حواش-وشواهد-جمعية-الكراريس-البريطانيةpdf",
-   "title": "فاندايك_العهد_الجديد_مع_حواش_وشواهد_جمعية_الكراريس_البريطانية",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
-  },
-  {
-   "id": "ملحق-العهد-الجديد-الفاندايكpdf",
-   "title": "ملحق_العهد_الجديد_الفاندايك",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "reason": "owner asked to drop manuscripts and bible editions from OCR"
   }
  ],
  "counts": {
-  "ocr_jobs": 1019,
-  "ocr_pages": 153169,
+  "ocr_jobs": 1020,
+  "ocr_pages": 153583,
   "skipped": {
-   "no_public_link": 4,
+   "no_public_link": 2,
    "windows_executable_no_text": 4,
    "compiled_help_needs_extract": 1
   },
