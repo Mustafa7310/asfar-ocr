@@ -3,50 +3,6 @@
  "source": "catalog",
  "books": [
   {
-   "catalog_id": "الكتاب-المقدس-ترجمة-العالم-الجديد-شهود-يهوهpdf",
-   "title": "الكتاب_المقدس_ترجمة_العالم_الجديد_شهود_يهوه",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 3722,
-   "size_mb": 38.71,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/3426e4de8675653b.pdf",
-   "id": "pdf-f34bcee5",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "اليسوعية-العهدين-القديم-والجديدpdf",
-   "title": "اليسوعية_العهدين_القديم_والجديد",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 2944,
-   "size_mb": 40.04,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/f4f6d59a0772fd50.pdf",
-   "id": "pdf-f5e322d8",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "الكتاب-المقدس-ترجمة-العالم-الجديد-شهود-يهوه-طبعة-جديدة-منقحةpdf",
-   "title": "الكتاب_المقدس_ترجمة_العالم_الجديد_شهود_يهوه_طبعة_جديدة_منقحة",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 2053,
-   "size_mb": 23.63,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/16620f3b81f5a26c.pdf",
-   "id": "pdf-56248a9e",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "العربية-المشتركة-العهدين-القديم-والجديدpdf",
-   "title": "العربية_المشتركة_العهدين_القديم_والجديد",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 1862,
-   "size_mb": 54.97,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/d789e50b4e70d550.pdf",
-   "id": "pdf-92bd9a20",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "مقاصد-التدمريةpdf",
    "title": "مقاصد التدمرية",
    "library": "عبد الله بن صالح العجيري",
@@ -58,17 +14,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "المخطوطة-السكندرية-كاملة-طبعة-المتحف-البريطاني-1883pdf",
-   "title": "المخطوطة-السكندرية-كاملة-طبعة-المتحف-البريطاني-1883",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 1595,
-   "size_mb": 3413.81,
-   "url": "https://archive.org/download/codex-alexandrinus/CodexAlexandrinus.pdf",
-   "id": "1883pdf-3793f60e",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "البهريز-في-الكلام-اللي-يغيظ-الدكتور-علاء-أبو-بكرpdf",
    "title": "البهريز_في_الكلام_اللي_يغيظ_الدكتور_علاء_أبو_بكر",
    "library": "علاء أبو بكر",
@@ -77,72 +22,6 @@
    "size_mb": 11.73,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/7eceaff3c64ad83f.pdf",
    "id": "pdf-b1040f57",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "العهد-القديم-عبري-عربي-بين-السطورpdf",
-   "title": "العهد_القديم_عبري_عربي_بين_السطور",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 1385,
-   "size_mb": 93.93,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/d681e2504ee836a4.pdf",
-   "id": "pdf-f406e673",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "الترجمة-العربية-المبسطةpdf",
-   "title": "الترجمة_العربية_المبسطة",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 1331,
-   "size_mb": 19.61,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/7d851e51a01a9ed0.pdf",
-   "id": "pdf-a5eae6af",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "الآباء-الدومنكان-العهدينpdf",
-   "title": "الآباء_الدومنكان_العهدين",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 1307,
-   "size_mb": 167.81,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/db4c67bdd7fdf26d.pdf",
-   "id": "pdf-a5e6042f",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "الكتاب-الشريف-العهدين-القديم-والجديدpdf",
-   "title": "الكتاب_الشريف_العهدين_القديم_والجديد",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 1253,
-   "size_mb": 71.61,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/6c7f0bd0d45ae8ed.pdf",
-   "id": "pdf-7f77f5bb",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "العهد-الجديد-يوناني-عربي-بين-السطورpdf",
-   "title": "العهد_الجديد_يوناني_عربي_بين_السطور",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 1230,
-   "size_mb": 40.16,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/d375709dcf5b2028.pdf",
-   "id": "pdf-38582951",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "الترجمة-البولسية-جورج-فاخوري-البولسيpdf",
-   "title": "الترجمة_البولسية_جورج_فاخوري_البولسي",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 1116,
-   "size_mb": 24.66,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/a5ddb852d6229e58.pdf",
-   "id": "pdf-ad8503fa",
    "kind": "pdf_ocr"
   },
   {
@@ -176,17 +55,6 @@
    ]
   },
   {
-   "catalog_id": "ترجمة-كتاب-الحياةpdf",
-   "title": "ترجمة-كتاب-الحياة",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 1054,
-   "size_mb": 14.39,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/a59ebaf49d3c6da8.pdf",
-   "id": "pdf-ac6318f0",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "بصائر-هيثم-طلعت-نسخة-بديلةpdf",
    "title": "بصائر-هيثم-طلعت-نسخة-بديلة",
    "library": "هيثم طلعت",
@@ -206,17 +74,6 @@
    "size_mb": 15.34,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/900bd6f5dc192729.pdf",
    "id": "1-2pdf-64411307",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "العهد-القديم-لزماننا-الحاضرpdf",
-   "title": "العهد_القديم_لزماننا_الحاضر",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 1000,
-   "size_mb": 18.14,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/c6e6a0274959e2dd.pdf",
-   "id": "pdf-12a55367",
    "kind": "pdf_ocr"
   },
   {
@@ -264,28 +121,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "Codex-Bazae-NT-BWpdf",
-   "title": "Codex-Bazae-NT-BW",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 873,
-   "size_mb": 267.82,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/35b6b9edc00c4ef3.pdf",
-   "id": "Codex-Bazae-NT-BWpdf-517682f3",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "الكاثوليكية-العهد-القديمpdf",
-   "title": "الكاثوليكية_العهد_القديم",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 862,
-   "size_mb": 70.59,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/e9c02d5c096f5e03.pdf",
-   "id": "pdf-a7b0fe39",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "المرأة-بين-إشراقات-الاسلام-وإفترءات-المنصرينpdf",
    "title": "المرأة بين إشراقات الاسلام وإفترءات المنصرين",
    "library": "سامي عامري",
@@ -305,17 +140,6 @@
    "size_mb": 17.32,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/53a3bae0479b5aa3.pdf",
    "id": "pdf-9b56671a",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "الفاندايك-العهدين-القديم-والجديدpdf",
-   "title": "الفاندايك_العهدين_القديم_والجديد",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 829,
-   "size_mb": 21.98,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/04ff18908aa31ccf.pdf",
-   "id": "pdf-f9230f86",
    "kind": "pdf_ocr"
   },
   {
@@ -352,17 +176,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "العهد-الجديد-قبطي-عربي-دار-الكتاب-المقدسpdf",
-   "title": "العهد_الجديد_قبطي_عربي_دار_الكتاب_المقدس",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 770,
-   "size_mb": 24.65,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/1c2c7c6f56d3712c.pdf",
-   "id": "pdf-74d3c9b1",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "المؤامرة-الكبرىpdf",
    "title": "المؤامرة الكبرى",
    "library": "زهدي جمال الدين محمد",
@@ -382,61 +195,6 @@
    "size_mb": 14.67,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/b4804a23bbfb023e.pdf",
    "id": "pdf-57db3a4c",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "إزائية-الأناجيل-الأربعةpdf",
-   "title": "إزائية-الأناجيل-الأربعة",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 751,
-   "size_mb": 13.41,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/46184a1d84375f93.pdf",
-   "id": "pdf-9b4f7fd0",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "Codex-Bazae-NT-Coloredpdf",
-   "title": "Codex-Bazae-NT-Colored",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 745,
-   "size_mb": 500.31,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/09516762a221826d.pdf",
-   "id": "Codex-Bazae-NT-Coloredpdf-4bd4df8b",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "الأناجيل-الأربعة-لابن-العسالpdf",
-   "title": "الأناجيل_الأربعة_لابن_العسال",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 724,
-   "size_mb": 25.17,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/389d6e378825415f.pdf",
-   "id": "pdf-78ca3bc7",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "فاندايك-العهد-الجديد-مع-حواش-وشواهد-جمعية-الكراريس-البريطانيةpdf",
-   "title": "فاندايك_العهد_الجديد_مع_حواش_وشواهد_جمعية_الكراريس_البريطانية",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 699,
-   "size_mb": 30.32,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/5685e25fcb5a0ff0.pdf",
-   "id": "pdf-e65e3920",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "04-الإنجيل-حسب-القديس-يوحنا-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
-   "title": "04_الإنجيل_حسب_القديس_يوحنا_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 693,
-   "size_mb": 21.01,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/86820ed8efd7d8d5.pdf",
-   "id": "04--------------------pdf-b052e59d",
    "kind": "pdf_ocr"
   },
   {
@@ -632,17 +390,6 @@
    "size_mb": 26.53,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/c1efe51a07765b94.pdf",
    "id": "pdf-f67c7c52",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "Codex-Vaticanus-OTpdf",
-   "title": "Codex-Vaticanus-OT",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 630,
-   "size_mb": 1347.19,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/5fca994f9130ad01.pdf",
-   "id": "Codex-Vaticanus-OTpdf-3ff400a9",
    "kind": "pdf_ocr"
   },
   {
@@ -852,17 +599,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "03-الإنجيل-حسب-القديس-لوقا-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
-   "title": "03_الإنجيل_حسب_القديس_لوقا_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 543,
-   "size_mb": 19.56,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/ca7f00a311ce6619.pdf",
-   "id": "03--------------------pdf-6c0e584d",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "إنك-على-الحق-المبينpdf",
    "title": "إنك على الحق المبين",
    "library": "كتب متنوعة",
@@ -937,17 +673,6 @@
    "size_mb": 7.44,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/bd9029ef582ae584.pdf",
    "id": "pdf-78f3eaa7",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "المخطوطة-السينائية-العهد-القديم-ليك-1921-جزء2من2pdf",
-   "title": "المخطوطة-السينائية-العهد-القديم-ليك-1921-جزء2من2",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 527,
-   "size_mb": 2982.04,
-   "url": "https://archive.org/download/per_the-ancient-biblical-manuscripts_codex-sinaiticus-the-ol_helen-and-kirsopp-lake/per_the-ancient-biblical-manuscripts_codex-sinaiticus-the-ol_helen-and-kirsopp-lake.pdf",
-   "id": "1921--2-2pdf-f63fca42",
    "kind": "pdf_ocr"
   },
   {
@@ -1157,17 +882,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "الأناجيل-الأربعة-قبطي-عربيpdf",
-   "title": "الأناجيل-الأربعة-قبطي-عربي",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 474,
-   "size_mb": 35.71,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/cc0e99104dee144a.pdf",
-   "id": "pdf-60c7bdbf",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "العائدون-إلى-الفطرة-pdf",
    "title": "العائدون إلى الفطرة",
    "library": "كتب متنوعة",
@@ -1289,28 +1003,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "Codex-Ephræmi-Tischendorfpdf",
-   "title": "Codex-Ephræmi-Tischendorf",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 439,
-   "size_mb": 127.06,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/bdf4c20e275aaba9.pdf",
-   "id": "Codex-Ephr-mi-Tischendorfpdf-350c1848",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "العهد-الجديد-مطرانية-بورسعيد-الطبعة-الأولىpdf",
-   "title": "العهد_الجديد_مطرانية_بورسعيد_الطبعة_الأولى",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 434,
-   "size_mb": 40.11,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/07c218a8bcd39cae.pdf",
-   "id": "pdf-96a00334",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "اقتباسات-كتاب-الأناجيل-من-التوراةpdf",
    "title": "اقتباسات_كتاب_الأناجيل_من_التوراة",
    "library": "أحمد حجازي السقا",
@@ -1399,17 +1091,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "العهد-الجديد-مطرانية-بورسعيد-الطبعة-الثانيةpdf",
-   "title": "العهد_الجديد_مطرانية_بورسعيد_الطبعة_الثانية",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 416,
-   "size_mb": 9.95,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/41f0e42ab9f19d92.pdf",
-   "id": "pdf-f7ef1c4b",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "الميزان-في-مقارنة-الأديان-حقائق-ووثائقpdf",
    "title": "الميزان في مقارنة الأديان حقائق ووثائق",
    "library": "محمد عزت الطهطاوي",
@@ -1419,36 +1100,6 @@
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/55fa3d536ca3e279.pdf",
    "id": "pdf-0c114279",
    "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "إزائية-الأناجيل-الأربعة-صبحي-حموي-اليسوعيpdf",
-   "title": "إزائية_الأناجيل_الأربعة_صبحي_حموي_اليسوعي",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 415,
-   "size_mb": 35.99,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/cb97a07faee551b3.pdf",
-   "id": "pdf-f3f60ce3",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "التوراة-السامرية-مع-مقارنة-بالتوراة-العبرية-أحمد-حجازي-السقاpdf",
-   "title": "التوراة_السامرية_مع_مقارنة_بالتوراة_العبرية_أحمد_حجازي_السقا",
-   "library": "أحمد حجازي السقا",
-   "format": "pdf",
-   "pages": 414,
-   "size_mb": 13.6,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/44420322aa2b182e.pdf",
-   "id": "pdf-c84afa8f",
-   "kind": "pdf_ocr",
-   "catalog_ids": [
-    "التوراة-السامرية-مع-مقارنة-بالتوراة-العبرية-أحمد-حجازي-السقاpdf",
-    "التوراة-السامرية-مع-مقارنة-بالتوراة-العبرية-أحمد-حجازي-السقاpdf"
-   ],
-   "libraries": [
-    "أحمد حجازي السقا",
-    "أهم النسخ والترجمات العربية للكتاب المقدس"
-   ]
   },
   {
    "catalog_id": "نقد-التوراة---أحمد-حجازي-السقاpdf",
@@ -1517,17 +1168,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "الأسفار-القانونية-الثانية-دار-الكتاب-المقدسpdf",
-   "title": "الأسفار_القانونية_الثانية_دار_الكتاب_المقدس",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 402,
-   "size_mb": 5.26,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/e3b7fb1eeb2d4224.pdf",
-   "id": "pdf-833b8ac4",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "شرح-كتاب-تحريف-أقوال-يسوع-تأليف-بارت-إيرمانpdf",
    "title": "شرح_كتاب_تحريف_أقوال_يسوع_تأليف_بارت_إيرمان",
    "library": "التاعب (أبو المنتصر شاهين)",
@@ -1569,17 +1209,6 @@
    "size_mb": 11.49,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/51395bb169ec652f.pdf",
    "id": "pdf-573651f3",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "Codex-Washingtonensis-NT-CSNTMpdf",
-   "title": "Codex-Washingtonensis-NT-CSNTM",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 388,
-   "size_mb": 541.1,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/c579504f476c3005.pdf",
-   "id": "Codex-Washingtonensis-NT-CSNTMpdf-c2d38457",
    "kind": "pdf_ocr"
   },
   {
@@ -1698,17 +1327,6 @@
    "size_mb": 9.27,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/5dd8d0155800db7e.pdf",
    "id": "pdf-dc6bb52e",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "السبعينية-سفر-التكوين-يوناني-عربي-إبيفانيوس-المقاريpdf",
-   "title": "السبعينية_سفر_التكوين_يوناني_عربي_إبيفانيوس_المقاري",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 367,
-   "size_mb": 5.35,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/a3a1397c70620692.pdf",
-   "id": "pdf-10ff94ad",
    "kind": "pdf_ocr"
   },
   {
@@ -1888,17 +1506,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "الأسفار-القانونية-التي-حذفها-البروتستانت-من-الكتاب-المقدسpdf",
-   "title": "الأسفار_القانونية_التي_حذفها_البروتستانت_من_الكتاب_المقدس",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 349,
-   "size_mb": 7.28,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/99bd689629379c82.pdf",
-   "id": "pdf-89c99688",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "جمع-القرآن---دراسة-تحليلية-لمروياته---أكرم-الدليميpdf",
    "title": "جمع القرآن - دراسة تحليلية لمروياته - أكرم الدليمي",
    "library": "كتب متنوعة",
@@ -1973,17 +1580,6 @@
    "size_mb": 5.39,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/ca5e824f06e632de.pdf",
    "id": "pdf-cfc1d124",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "المخطوطة-السينائية-العهد-الجديد-ليك-1911-جزء1من2pdf",
-   "title": "المخطوطة-السينائية-العهد-الجديد-ليك-1911-جزء1من2",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 337,
-   "size_mb": 1522.19,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/492fc59a9f2ddf18.pdf.part1",
-   "id": "1911--1-2pdf-2de6e994",
    "kind": "pdf_ocr"
   },
   {
@@ -2082,17 +1678,6 @@
    "size_mb": 5.26,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v3/756ac196c764c700.pdf",
    "id": "pdf-e5668762",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "Codex-Sinaiticus-CSNTMpdf",
-   "title": "Codex Sinaiticus CSNTM",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 329,
-   "size_mb": 346.52,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/ded2c9af288f8311.pdf",
-   "id": "Codex-Sinaiticus-CSNTMpdf-78c52299",
    "kind": "pdf_ocr"
   },
   {
@@ -2258,17 +1843,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "Codex-Vaticanus-NT-CSNTM-1pdf",
-   "title": "Codex-Vaticanus-NT-CSNTM (1)",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 308,
-   "size_mb": 176.73,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/7ff974054988d04c.pdf",
-   "id": "Codex-Vaticanus-NT-CSNTM-1pdf-abe846ef",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "النبوة-والأنبياء-في-اليهودية-والمسيحية-والإسلامpdf",
    "title": "النبوة والأنبياء في اليهودية والمسيحية والإسلام",
    "library": "أحمد عبد الوهاب",
@@ -2302,28 +1876,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "01-الإنجيل-حسب-القديس-متى-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
-   "title": "01_الإنجيل_حسب_القديس_متى_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 305,
-   "size_mb": 10.99,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/035cd3aa52d4ab76.pdf",
-   "id": "01--------------------pdf-f364a7ff",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "السبعينية-سفر-الخروج-يوناني-عربي-إبيفانيوس-المقاريpdf",
-   "title": "السبعينية_سفر_الخروج_يوناني_عربي_إبيفانيوس_المقاري",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 305,
-   "size_mb": 4.38,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/dc35407af2bbea0d.pdf",
-   "id": "pdf-427f8584",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "تيه-العرب-وتيه-بني-اسرائيل-د-محمد-علي-البارpdf",
    "title": "تيه_العرب_وتيه_بني_اسرائيل_د_محمد_علي_البار",
    "library": "محمد علي البار",
@@ -2354,17 +1906,6 @@
    "size_mb": 6.33,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/f7ec51dc8d770df3.pdf",
    "id": "pdf-fe2aa528",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "Codex-Vaticanus-NT-color-1968pdf",
-   "title": "Codex-Vaticanus-NT-color-1968",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 304,
-   "size_mb": 171.49,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/50a38fc82ce21b04.pdf",
-   "id": "Codex-Vaticanus-NT-color-1968pdf-b8bbf257",
    "kind": "pdf_ocr"
   },
   {
@@ -2442,28 +1983,6 @@
    "size_mb": 13.92,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/00869c971ff81bef.pdf",
    "id": "pdf-4a61848f",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "المخطوطة-ابيض-واسودpdf",
-   "title": "المخطوطة ابيض واسود",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 295,
-   "size_mb": 28.77,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/6df5026630eb2e5b.pdf",
-   "id": "pdf-4d6cb36e",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "المخطوطةpdf",
-   "title": "المخطوطة",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 294,
-   "size_mb": 376.65,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/794a177a82472bea.pdf",
-   "id": "pdf-3aeb0cbb",
    "kind": "pdf_ocr"
   },
   {
@@ -2662,17 +2181,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "مفرغةpdf",
-   "title": "مفرغة",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 275,
-   "size_mb": 21.15,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/f00640c5b2401571.pdf",
-   "id": "pdf-20551c6d",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "عبدة-الشيطان-الاصدار-الاخيرpdf",
    "title": "عبدة الشيطان - الإصدار الأخير",
    "library": "زهدي جمال الدين محمد",
@@ -2838,17 +2346,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "العهد-الجديد-القمص-قزمان-البراموسيpdf",
-   "title": "العهد_الجديد_القمص_قزمان_البراموسي",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 263,
-   "size_mb": 20.92,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/351d8008e6b765fd.pdf",
-   "id": "pdf-2c0527d7",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "سر-المسيح؛-في-دور-التكوين-هل-كان-أسينيا؟-حسني-الأطيرpdf",
    "title": "سر_المسيح؛_في_دور_التكوين_هل_كان_أسينيا؟_حسني_الأطير",
    "library": "حسني يوسف الأطير",
@@ -2868,17 +2365,6 @@
    "size_mb": 10.09,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/9cc7754bbbb28881.pdf",
    "id": "pdf-a9a8aa87",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "02-الإنجيل-حسب-القديس-مرقس-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
-   "title": "02_الإنجيل_حسب_القديس_مرقس_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 260,
-   "size_mb": 16.72,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/b49a47388cff3c4d.pdf",
-   "id": "02--------------------pdf-69dc89c1",
    "kind": "pdf_ocr"
   },
   {
@@ -3345,17 +2831,6 @@
    "size_mb": 4.05,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/0850152eece72b13.pdf",
    "id": "pdf-500ef992",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "Bodmer-P74pdf",
-   "title": "Bodmer_P74",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 236,
-   "size_mb": 36.57,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/d290ad485fd45f0b.pdf",
-   "id": "Bodmer-P74pdf-0ff5b528",
    "kind": "pdf_ocr"
   },
   {
@@ -4375,28 +3850,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "Chester-Beatty-P46-LQpdf",
-   "title": "Chester_Beatty_P46_LQ",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 172,
-   "size_mb": 21.81,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/50bb2cf8c691a8ba.pdf",
-   "id": "Chester-Beatty-P46-LQpdf-67e32922",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "Chester-Beatty-P46-HQpdf",
-   "title": "Chester-Beatty-P46-HQ",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 171,
-   "size_mb": 118.18,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/5848485239088567.pdf",
-   "id": "Chester-Beatty-P46-HQpdf-86d9428c",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "الإلحاد-يهزم-نفسهpdf",
    "title": "الإلحاد يهزم نفسه",
    "library": "سامي عامري",
@@ -4427,17 +3880,6 @@
    "size_mb": 8.59,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2788f8568fd605c1.pdf",
    "id": "pdf-6a5e2a44",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "NT-Papyruspdf",
-   "title": "NT-Papyrus",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 169,
-   "size_mb": 27.12,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/23cfee4cebf5ad78.pdf",
-   "id": "NT-Papyruspdf-dc4731ac",
    "kind": "pdf_ocr"
   },
   {
@@ -4743,17 +4185,6 @@
    "size_mb": 12.59,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/cec6b13d5cc99a5d.pdf",
    "id": "pdf-d697809f",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "Chester-Beatty-P66pdf",
-   "title": "Chester_Beatty_P66",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 154,
-   "size_mb": 36.22,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/133d51507bd4e2f2.pdf",
-   "id": "Chester-Beatty-P66pdf-349dfeb8",
    "kind": "pdf_ocr"
   },
   {
@@ -5914,17 +5345,6 @@
    "size_mb": 1.37,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/641e3fec78793df3.pdf",
    "id": "pdf-0676a32f",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "Vatican-P75pdf",
-   "title": "Vatican_P75",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 98,
-   "size_mb": 15.71,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/fd6f62de77099700.pdf",
-   "id": "Vatican-P75pdf-8232f756",
    "kind": "pdf_ocr"
   },
   {
@@ -7418,17 +6838,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "ملحق-العهد-الجديد-الفاندايكpdf",
-   "title": "ملحق_العهد_الجديد_الفاندايك",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 39,
-   "size_mb": 1.86,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/7a37e469c6c86375.pdf",
-   "id": "pdf-77e6bcd5",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "الكِتَابُ-المُقَدَّسُ-كِتَابٌ-غَرِيبٌ-وَمُحَيِّرٌpdf",
    "title": "الكِتَابُ_المُقَدَّسُ_كِتَابٌ_غَرِيبٌ_وَمُحَيِّرٌ",
    "library": "التاعب (أبو المنتصر شاهين)",
@@ -7937,17 +7346,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "Bodmer-P72pdf",
-   "title": "Bodmer_P72",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 26,
-   "size_mb": 5.55,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/d549adb66e868035.pdf",
-   "id": "Bodmer-P72pdf-3c41f6ba",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "قانون-الكتاب-المقدس-عند-يوسابيوس-وأثناسيوسpdf",
    "title": "قانون_الكتاب_المقدس_عند_يوسابيوس_وأثناسيوس",
    "library": "التاعب (أبو المنتصر شاهين)",
@@ -7956,17 +7354,6 @@
    "size_mb": 0.43,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/abd4cd0e6e495281.pdf",
    "id": "pdf-0ec448dc",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "Codex-Bazae-NT-BW-Indexpdf",
-   "title": "Codex_Bazae_NT_BW_Index",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 25,
-   "size_mb": 0.58,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/dc872067102a6e38.pdf",
-   "id": "Codex-Bazae-NT-BW-Indexpdf-8f5b606c",
    "kind": "pdf_ocr"
   },
   {
@@ -8418,17 +7805,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "Codex-Vaticanus-NT-CSNTM-Index-1pdf",
-   "title": "Codex-Vaticanus-NT-CSNTM-Index (1)",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 17,
-   "size_mb": 1.19,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/30906cd3b183bf4f.pdf",
-   "id": "Codex-Vaticanus-NT-CSNTM-Index-1pdf-bf930b52",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "مولد-النورpdf",
    "title": "مولد النور",
    "library": "سلسلة حياة النبي ﷺ (السيرة مبسطة)",
@@ -8876,17 +8252,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "الفهرستpdf",
-   "title": "الفهرست",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 12,
-   "size_mb": 0.81,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/88ef6d872cfdae87.pdf",
-   "id": "pdf-dbdf4462",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "الفاصلة-اليوحناوية-أم-سلامات-بولس-يوحنا-الأولى-5-7-نظرات-في-الترجماتpdf",
    "title": "الفاصلة_اليوحناوية_أم_سلامات_بولس_يوحنا_الأولى_5_7_نظرات_في_الترجمات",
    "library": "معاذ عليان",
@@ -9129,17 +8494,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "Codex-Washingtonensis-NT-CSNTM-Indexpdf",
-   "title": "Codex_Washingtonensis_NT_CSNTM_Index",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 9,
-   "size_mb": 0.11,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/15471a1da83fc543.pdf",
-   "id": "Codex-Washingtonensis-NT-CSNTM-Indexpdf-84075b5c",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "أوصاف-الله-في-الكتاب-المقدسpdf",
    "title": "أوصاف الله في الكتاب المقدس",
    "library": "التاعب (أبو المنتصر شاهين)",
@@ -9239,17 +8593,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "Osloensis-P62pdf",
-   "title": "Osloensis_P62",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 8,
-   "size_mb": 3.98,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/162a023d1a0ff5af.pdf",
-   "id": "Osloensis-P62pdf-2ab9757d",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "المخطوطة-السكندريةpdf",
    "title": "المخطوطة السكندرية",
    "library": "التاعب (أبو المنتصر شاهين)",
@@ -9335,17 +8678,6 @@
    "size_mb": 0.13,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/408cc3951381519c.pdf",
    "id": "pdf-cc54af13",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "فهرست-المخطوطةpdf",
-   "title": "فهرست المخطوطة",
-   "library": "أهم مخطوطات الكتاب المقدس",
-   "format": "pdf",
-   "pages": 7,
-   "size_mb": 0.09,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/a4c550dc62b7c903.pdf",
-   "id": "pdf-0239c92f",
    "kind": "pdf_ocr"
   },
   {
@@ -12504,16 +11836,388 @@
    "id": "مصحف-ورش-نافعطريق-الأصبهانيpdf",
    "title": "مصحف ورش-نافع...طريق الأصبهاني",
    "library": "المصاحف المطبوعة"
+  },
+  {
+   "id": "Bodmer-P72pdf",
+   "title": "Bodmer_P72",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Bodmer-P74pdf",
+   "title": "Bodmer_P74",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Chester-Beatty-P46-HQpdf",
+   "title": "Chester-Beatty-P46-HQ",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Chester-Beatty-P46-LQpdf",
+   "title": "Chester_Beatty_P46_LQ",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Chester-Beatty-P66pdf",
+   "title": "Chester_Beatty_P66",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Codex-Sinaiticus-CSNTMpdf",
+   "title": "Codex Sinaiticus CSNTM",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Codex-Bazae-NT-BWpdf",
+   "title": "Codex-Bazae-NT-BW",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Codex-Bazae-NT-Coloredpdf",
+   "title": "Codex-Bazae-NT-Colored",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Codex-Ephræmi-Tischendorfpdf",
+   "title": "Codex-Ephræmi-Tischendorf",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Codex-Vaticanus-NT-CSNTM-1pdf",
+   "title": "Codex-Vaticanus-NT-CSNTM (1)",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Codex-Vaticanus-NT-CSNTM-Index-1pdf",
+   "title": "Codex-Vaticanus-NT-CSNTM-Index (1)",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Codex-Vaticanus-NT-color-1968pdf",
+   "title": "Codex-Vaticanus-NT-color-1968",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Codex-Vaticanus-OTpdf",
+   "title": "Codex-Vaticanus-OT",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Codex-Washingtonensis-NT-CSNTMpdf",
+   "title": "Codex-Washingtonensis-NT-CSNTM",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Codex-Bazae-NT-BW-Indexpdf",
+   "title": "Codex_Bazae_NT_BW_Index",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Codex-Washingtonensis-NT-CSNTM-Indexpdf",
+   "title": "Codex_Washingtonensis_NT_CSNTM_Index",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "NT-Papyruspdf",
+   "title": "NT-Papyrus",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Osloensis-P62pdf",
+   "title": "Osloensis_P62",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "Vatican-P75pdf",
+   "title": "Vatican_P75",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "الفهرستpdf",
+   "title": "الفهرست",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "المخطوطةpdf",
+   "title": "المخطوطة",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "المخطوطة-ابيض-واسودpdf",
+   "title": "المخطوطة ابيض واسود",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "المخطوطة-مفهرسةpdf",
+   "title": "المخطوطة مفهرسة",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "جودة-عاليةpdf",
+   "title": "جودة عالية",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "فهرست-المخطوطةpdf",
+   "title": "فهرست المخطوطة",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "مفرغةpdf",
+   "title": "مفرغة",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "المخطوطة-السينائية-العهد-الجديد-ليك-1911-جزء1من2pdf",
+   "title": "المخطوطة-السينائية-العهد-الجديد-ليك-1911-جزء1من2",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "المخطوطة-السينائية-العهد-القديم-ليك-1921-جزء2من2pdf",
+   "title": "المخطوطة-السينائية-العهد-القديم-ليك-1921-جزء2من2",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "المخطوطة-السكندرية-كاملة-طبعة-المتحف-البريطاني-1883pdf",
+   "title": "المخطوطة-السكندرية-كاملة-طبعة-المتحف-البريطاني-1883",
+   "library": "أهم مخطوطات الكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "01-الإنجيل-حسب-القديس-متى-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
+   "title": "01_الإنجيل_حسب_القديس_متى_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "02-الإنجيل-حسب-القديس-مرقس-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
+   "title": "02_الإنجيل_حسب_القديس_مرقس_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "03-الإنجيل-حسب-القديس-لوقا-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
+   "title": "03_الإنجيل_حسب_القديس_لوقا_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "04-الإنجيل-حسب-القديس-يوحنا-ترجمة-لجنة-قداسة-البابا-كيرلس-السادسpdf",
+   "title": "04_الإنجيل_حسب_القديس_يوحنا_ترجمة_لجنة_قداسة_البابا_كيرلس_السادس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "إزائية-الأناجيل-الأربعةpdf",
+   "title": "إزائية-الأناجيل-الأربعة",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "إزائية-الأناجيل-الأربعة-صبحي-حموي-اليسوعيpdf",
+   "title": "إزائية_الأناجيل_الأربعة_صبحي_حموي_اليسوعي",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "الآباء-الدومنكان-العهدينpdf",
+   "title": "الآباء_الدومنكان_العهدين",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "الأسفار-القانونية-التي-حذفها-البروتستانت-من-الكتاب-المقدسpdf",
+   "title": "الأسفار_القانونية_التي_حذفها_البروتستانت_من_الكتاب_المقدس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "الأسفار-القانونية-الثانية-دار-الكتاب-المقدسpdf",
+   "title": "الأسفار_القانونية_الثانية_دار_الكتاب_المقدس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "الأناجيل-الأربعة-قبطي-عربيpdf",
+   "title": "الأناجيل-الأربعة-قبطي-عربي",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "الأناجيل-الأربعة-لابن-العسالpdf",
+   "title": "الأناجيل_الأربعة_لابن_العسال",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "الترجمة-البولسية-جورج-فاخوري-البولسيpdf",
+   "title": "الترجمة_البولسية_جورج_فاخوري_البولسي",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "الترجمة-العربية-المبسطةpdf",
+   "title": "الترجمة_العربية_المبسطة",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "التوراة-السامرية-مع-مقارنة-بالتوراة-العبرية-أحمد-حجازي-السقاpdf",
+   "title": "التوراة_السامرية_مع_مقارنة_بالتوراة_العبرية_أحمد_حجازي_السقا",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "السبعينية-سفر-التكوين-يوناني-عربي-إبيفانيوس-المقاريpdf",
+   "title": "السبعينية_سفر_التكوين_يوناني_عربي_إبيفانيوس_المقاري",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "السبعينية-سفر-الخروج-يوناني-عربي-إبيفانيوس-المقاريpdf",
+   "title": "السبعينية_سفر_الخروج_يوناني_عربي_إبيفانيوس_المقاري",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "العربية-المشتركة-العهدين-القديم-والجديدpdf",
+   "title": "العربية_المشتركة_العهدين_القديم_والجديد",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "العهد-الجديد-القمص-قزمان-البراموسيpdf",
+   "title": "العهد_الجديد_القمص_قزمان_البراموسي",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "العهد-الجديد-قبطي-عربي-دار-الكتاب-المقدسpdf",
+   "title": "العهد_الجديد_قبطي_عربي_دار_الكتاب_المقدس",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "العهد-الجديد-مطرانية-بورسعيد-الطبعة-الأولىpdf",
+   "title": "العهد_الجديد_مطرانية_بورسعيد_الطبعة_الأولى",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "العهد-الجديد-مطرانية-بورسعيد-الطبعة-الثانيةpdf",
+   "title": "العهد_الجديد_مطرانية_بورسعيد_الطبعة_الثانية",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "العهد-الجديد-يوناني-عربي-بين-السطورpdf",
+   "title": "العهد_الجديد_يوناني_عربي_بين_السطور",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "العهد-القديم-عبري-عربي-بين-السطورpdf",
+   "title": "العهد_القديم_عبري_عربي_بين_السطور",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "العهد-القديم-لزماننا-الحاضرpdf",
+   "title": "العهد_القديم_لزماننا_الحاضر",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "الفاندايك-العهدين-القديم-والجديدpdf",
+   "title": "الفاندايك_العهدين_القديم_والجديد",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "الكاثوليكية-العهد-القديمpdf",
+   "title": "الكاثوليكية_العهد_القديم",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "الكتاب-الشريف-العهدين-القديم-والجديدpdf",
+   "title": "الكتاب_الشريف_العهدين_القديم_والجديد",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "الكتاب-المقدس-ترجمة-العالم-الجديد-شهود-يهوهpdf",
+   "title": "الكتاب_المقدس_ترجمة_العالم_الجديد_شهود_يهوه",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "الكتاب-المقدس-ترجمة-العالم-الجديد-شهود-يهوه-طبعة-جديدة-منقحةpdf",
+   "title": "الكتاب_المقدس_ترجمة_العالم_الجديد_شهود_يهوه_طبعة_جديدة_منقحة",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "اليسوعية-العهدين-القديم-والجديدpdf",
+   "title": "اليسوعية_العهدين_القديم_والجديد",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "ترجمة-كتاب-الحياةpdf",
+   "title": "ترجمة-كتاب-الحياة",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "فاندايك-العهد-الجديد-مع-حواش-وشواهد-جمعية-الكراريس-البريطانيةpdf",
+   "title": "فاندايك_العهد_الجديد_مع_حواش_وشواهد_جمعية_الكراريس_البريطانية",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
+  },
+  {
+   "id": "ملحق-العهد-الجديد-الفاندايكpdf",
+   "title": "ملحق_العهد_الجديد_الفاندايك",
+   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
+   "reason": "owner asked to drop manuscripts and bible editions from OCR"
   }
  ],
  "counts": {
-  "ocr_jobs": 1079,
-  "ocr_pages": 192183,
+  "ocr_jobs": 1019,
+  "ocr_pages": 153169,
   "skipped": {
    "no_public_link": 4,
    "windows_executable_no_text": 4,
    "compiled_help_needs_extract": 1
   },
-  "excluded": 51
+  "excluded": 113
  }
 }
