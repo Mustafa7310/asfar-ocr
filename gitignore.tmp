@@ -1,0 +1,6 @@
+work/
+dist/
+shards/
+*.pdf
+*.part
+__pycache__/
