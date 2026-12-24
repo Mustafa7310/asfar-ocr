@@ -22,20 +22,31 @@ if ! gh release view "$TAG" >/dev/null 2>&1; then
     || gh release view "$TAG" >/dev/null   # lost a race with another job: fine
 fi
 
-# 2. This shard's own progress file (per-shard, so 20 jobs never fight over one file).
-DONE_FILE="done.txt"; : > "$DONE_FILE"
-if gh release download "$TAG" -p "shard-$(printf '%02d' "$SHARD").status.json" -O prev-status.json --clobber 2>/dev/null; then
-  python - "$DONE_FILE" <<'PY'
-import json, sys
-try:
-    data = json.load(open("prev-status.json", encoding="utf-8"))
-except Exception:
-    data = {}
-ids = data.get("books_done") or []
-open(sys.argv[1], "w", encoding="utf-8").write("\n".join(ids))
-print(f"resume: {len(ids)} books already done in this shard")
-PY
-fi
+# 2. Done list — GLOBAL, not per shard: a book already published must be skipped even when a new
+#    manifest puts it in a different shard. Two sources:
+#      a) every published <id>.jsonl.gz across all releases of this tag family
+#      b) books_done recorded in any shard status file (covers permanently skipped books)
+REPO="${GITHUB_REPOSITORY:-Mustafa7310/asfar-ocr}"
+DONE_FILE="done.txt"
+mkdir -p .done-status
+gh api "repos/$REPO/releases?per_page=100" --paginate --jq '.[].assets[].name' 2>/dev/null \
+  | grep -E '\.jsonl\.gz$' | sed 's/\.jsonl\.gz$//' | sort -u > "$DONE_FILE" || : > "$DONE_FILE"
+for t in $(gh release list --limit 200 --json tagName -q '.[].tagName' 2>/dev/null | grep "^${BASE_TAG}-s" || true); do
+  mkdir -p ".done-status/$t"
+  gh release download "$t" -p 'shard-*.status.json' -D ".done-status/$t" --clobber 2>/dev/null || true
+done
+python - "$DONE_FILE" <<'UNION9X'
+import json, pathlib, sys
+done = {ln.strip() for ln in pathlib.Path(sys.argv[1]).read_text(encoding="utf-8").splitlines() if ln.strip()}
+before = len(done)
+for f in pathlib.Path(".done-status").rglob("*.json"):
+    try:
+        done |= set(json.loads(f.read_text(encoding="utf-8")).get("books_done") or [])
+    except Exception:
+        pass
+pathlib.Path(sys.argv[1]).write_text("\n".join(sorted(done)), encoding="utf-8")
+print(f"done list: {len(done)} ids ({len(done) - before} from shard status files)")
+UNION9X
 
 # 3. Run.
 ARGS=(--shard "shards/shard-$(printf '%02d' "$SHARD").json" --work work --out dist

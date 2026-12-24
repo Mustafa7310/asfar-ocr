@@ -119,7 +119,7 @@ def main(argv=None) -> int:
     results = []
     for spec in args.book:
         book_id, url = spec.split("=", 1)
-        pdf = download(url, work / f"{book_id}.pdf")
+        pdf = Path(url) if Path(url).exists() else download(url, work / f"{book_id}.pdf")
         if book_id in local:
             jsonl = Path(local[book_id])
         else:
