@@ -165,7 +165,15 @@
    "size_mb": 7.15,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/a43ba6ff1c31a5e2.pdf",
    "id": "pdf-4a118656",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "صيحة-الحقpdf",
+    "up-a43ba6ff1c"
+   ],
+   "libraries": [
+    "زهدي جمال الدين محمد",
+    "زهدي جمال الدين محمد"
+   ]
   },
   {
    "catalog_id": "ترجمة-كتاب-الحياةpdf",
@@ -594,7 +602,15 @@
    "size_mb": 4.53,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/f5c68eb073780de1.pdf",
    "id": "pdf-18a6305b",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "زوال-إسرائيل-حقيقة-قرآنيةpdf",
+    "زوال-الدولة-العبرانية-حقيقة-قرآنيةpdf"
+   ],
+   "libraries": [
+    "زهدي جمال الدين محمد",
+    "زهدي جمال الدين محمد"
+   ]
   },
   {
    "catalog_id": "عنوان-المناظره-هو-اطروحات-حول-الرجاليون-والنصيون-pdf",
@@ -718,17 +734,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "Rodney-Stark-The-Triumph-of-Christianity-How-the-Jesus-movementpdf",
-   "title": "Rodney_Stark_The_Triumph_of_Christianity_How_the_Jesus_movement",
-   "library": "بارت إيرمان",
-   "format": "pdf",
-   "pages": 590,
-   "size_mb": 1.58,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/c7ec36fed5ca7def.pdf",
-   "id": "Rodney-Stark-The-Triumph-of-Christianity-How-the-Jesus-movem-f38562a4",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "تباشير-الإنجيل-والتوراة-بالإسلام-ورسوله-محمد-صلى-الله-عليه-وآلهpdf",
    "title": "تباشير_الإنجيل_والتوراة_بالإسلام_ورسوله_محمد_صلى_الله_عليه_وآله",
    "library": "البشارات بالنبي ﷺ في الكتب المقدسة",
@@ -759,17 +764,6 @@
    "size_mb": 17.97,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/342a843b00f8e2f5.pdf",
    "id": "pdf-6b10286f",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "زوال-الدولة-العبرانية-حقيقة-قرآنيةpdf",
-   "title": "زوال الدولة العبرانية حقيقة قرآنية",
-   "library": "زهدي جمال الدين محمد",
-   "format": "pdf",
-   "pages": 569,
-   "size_mb": 4.53,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/f5c68eb073780de1.pdf",
-   "id": "pdf-26cd5e4c",
    "kind": "pdf_ocr"
   },
   {
@@ -806,17 +800,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "تهافت-النصرانية-معدل-2025pdf",
-   "title": "تهافت النصرانية معدل 2025",
-   "library": "كتب متنوعة",
-   "format": "pdf",
-   "pages": 557,
-   "size_mb": 6.32,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/2aff525d8f72b815.pdf",
-   "id": "2025pdf-fcf263d7",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "الوجود-التاريخي-للانبياءpdf",
    "title": "الوجود التاريخي للانبياء",
    "library": "سامي عامري",
@@ -836,18 +819,15 @@
    "size_mb": 18.04,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/eab28d427c04fa53.pdf",
    "id": "pdf-df3fb9ef",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "البيان-شبهات-وردود-معاذ-ومحمود-عليان-ومحمد-شاهينpdf",
-   "title": "البيان_شبهات_وردود_معاذ_ومحمود_عليان_ومحمد_شاهين",
-   "library": "كتب في نقد المسيحية للمبتدئين",
-   "format": "pdf",
-   "pages": 554,
-   "size_mb": 7.67,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/eab28d427c04fa53.pdf",
-   "id": "pdf-df3fb9ef",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "البيان-شبهات-وردود-معاذ-ومحمود-عليان-ومحمد-شاهينpdf",
+    "البيان-شبهات-وردود-معاذ-ومحمود-عليان-ومحمد-شاهينpdf"
+   ],
+   "libraries": [
+    "معاذ عليان",
+    "كتب في نقد المسيحية للمبتدئين"
+   ]
   },
   {
    "catalog_id": "مكانة-الصحيحينpdf",
@@ -979,7 +959,15 @@
    "size_mb": 8.84,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2f4a50614b46c501.pdf",
    "id": "pdf-49c3b485",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "اللؤلؤ-المنثورpdf",
+    "up-6fe1bd3ffc"
+   ],
+   "libraries": [
+    "زهدي جمال الدين محمد",
+    "زهدي جمال الدين محمد"
+   ]
   },
   {
    "catalog_id": "محمد-والمسيح-عليهما-السلام-والبحث-عن-الحقيقة-دكتور-سامح-القلينيpdf",
@@ -1452,18 +1440,15 @@
    "size_mb": 13.6,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/44420322aa2b182e.pdf",
    "id": "pdf-c84afa8f",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "التوراة-السامرية-مع-مقارنة-بالتوراة-العبرية-أحمد-حجازي-السقاpdf",
-   "title": "التوراة_السامرية_مع_مقارنة_بالتوراة_العبرية_أحمد_حجازي_السقا",
-   "library": "أهم النسخ والترجمات العربية للكتاب المقدس",
-   "format": "pdf",
-   "pages": 414,
-   "size_mb": 13.59,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/44420322aa2b182e.pdf",
-   "id": "pdf-c84afa8f",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "التوراة-السامرية-مع-مقارنة-بالتوراة-العبرية-أحمد-حجازي-السقاpdf",
+    "التوراة-السامرية-مع-مقارنة-بالتوراة-العبرية-أحمد-حجازي-السقاpdf"
+   ],
+   "libraries": [
+    "أحمد حجازي السقا",
+    "أهم النسخ والترجمات العربية للكتاب المقدس"
+   ]
   },
   {
    "catalog_id": "نقد-التوراة---أحمد-حجازي-السقاpdf",
@@ -1661,7 +1646,15 @@
    "size_mb": 1.98,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/83ebe12d0fbc058f.pdf",
    "id": "pdf-a8e38ea2",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "مقدمات-في-حوار-النصرانياتpdf",
+    "مقدمات-في-حوار-النصرانيات-نسخة-exepdf"
+   ],
+   "libraries": [
+    "معاذ عليان",
+    "معاذ عليان"
+   ]
   },
   {
    "catalog_id": "مقدمات-في-حوار-النصرانيات-ـ-معاذ-عليانpdf",
@@ -2046,7 +2039,17 @@
    "size_mb": 1.46,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/71e761c868632352.pdf",
    "id": "pdf-fb7f35c6",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "طلائع-الرفضpdf",
+    "up-97884b7ec9",
+    "up-71e761c868"
+   ],
+   "libraries": [
+    "زهدي جمال الدين محمد",
+    "زهدي جمال الدين محمد",
+    "زهدي جمال الدين محمد"
+   ]
   },
   {
    "catalog_id": "حوار-مع-صديقي-جرجس-الكتاب-الأولهل-القرآن-الكريم-من-وحي-الله؟pdf",
@@ -2112,7 +2115,15 @@
    "size_mb": 1.28,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/7c034b1f8c73ea7f.pdf",
    "id": "pdf-6b8c4f32",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "يوسف-عليه-السلام-بين-التوراة-والقرآن-الكريمpdf",
+    "up-143376221b"
+   ],
+   "libraries": [
+    "زهدي جمال الدين محمد",
+    "زهدي جمال الدين محمد"
+   ]
   },
   {
    "catalog_id": "بشریة-المسیح-ونبوۃ-محمد-صلى-الله-عليه-وسلمpdf",
@@ -2508,7 +2519,15 @@
    "size_mb": 10.7,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/0702c344a73019e4.pdf",
    "id": "pdf-1cfbb6c7",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "المسيا-المنتظر-نبي-الإسلام-صلى-الله-عليه-وسلمpdf",
+    "المسيا-المنتظر-نبي-الإسلام-صلى-الله-عليه-وسلمpdf"
+   ],
+   "libraries": [
+    "أحمد حجازي السقا",
+    "البشارات بالنبي ﷺ في الكتب المقدسة"
+   ]
   },
   {
    "catalog_id": "موسوعة-الرد-على-الافتراءات-والشبهات10pdf",
@@ -2519,17 +2538,6 @@
    "size_mb": 7.47,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/dae9dea48f9c442a.pdf",
    "id": "10pdf-d7b3bf1d",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "المسيا-المنتظر-نبي-الإسلام-صلى-الله-عليه-وسلمpdf",
-   "title": "المسيا_المنتظر_نبي_الإسلام_صلى_الله_عليه_وسلم",
-   "library": "البشارات بالنبي ﷺ في الكتب المقدسة",
-   "format": "pdf",
-   "pages": 290,
-   "size_mb": 10.7,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/0702c344a73019e4.pdf",
-   "id": "pdf-1cfbb6c7",
    "kind": "pdf_ocr"
   },
   {
@@ -2915,18 +2923,15 @@
    "size_mb": 4.33,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/6796976bb5f1061e.pdf",
    "id": "1pdf-e3bb9058",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "الجريدة-النقدية-الإصدار-الأول-ـ-1pdf",
-   "title": "الجريدة النقدية الإصدار الأول ـ 1",
-   "library": "أيمن تركي",
-   "format": "pdf",
-   "pages": 257,
-   "size_mb": 4.33,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/6796976bb5f1061e.pdf",
-   "id": "1pdf-e3bb9058",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "الجريدة-النقدية-الإصدار-الأول-ـ-1pdf",
+    "الجريدة-النقدية-الإصدار-الأول-ـ-1pdf"
+   ],
+   "libraries": [
+    "حسام أبو البخاري",
+    "أيمن تركي"
+   ]
   },
   {
    "catalog_id": "ولكن-شبه-لهمpdf",
@@ -2981,7 +2986,15 @@
    "size_mb": 3.78,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/6db806af01c526fb.pdf",
    "id": "pdf-bc89769f",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "هل-العهد-الجديد-كلمة-الله؟pdf",
+    "هل-العهد-الجديد-كلمة-الله؟pdf"
+   ],
+   "libraries": [
+    "منقذ السقار",
+    "كتب في نقد المسيحية للمبتدئين"
+   ]
   },
   {
    "catalog_id": "موسوعة-الرد-على-الافتراءات-والشبهات11pdf",
@@ -2992,17 +3005,6 @@
    "size_mb": 6.38,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/fa005b1ae968de84.pdf",
    "id": "11pdf-59936d0b",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "هل-العهد-الجديد-كلمة-الله؟pdf",
-   "title": "هل العهد الجديد كلمة الله؟",
-   "library": "كتب في نقد المسيحية للمبتدئين",
-   "format": "pdf",
-   "pages": 253,
-   "size_mb": 3.78,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/6db806af01c526fb.pdf",
-   "id": "pdf-bc89769f",
    "kind": "pdf_ocr"
   },
   {
@@ -3047,18 +3049,15 @@
    "size_mb": 1.93,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/9268c796775600c6.pdf",
    "id": "pdf-c96221b6",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "إعداد-محاور---الكابتن-أحمدpdf",
-   "title": "إعداد محاور - الكابتن أحمد",
-   "library": "كتب في نقد المسيحية للمبتدئين",
-   "format": "pdf",
-   "pages": 249,
-   "size_mb": 1.93,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/9268c796775600c6.pdf",
-   "id": "pdf-c96221b6",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "إعداد-محاور---الكابتن-أحمدpdf",
+    "إعداد-محاور---الكابتن-أحمدpdf"
+   ],
+   "libraries": [
+    "كتب متنوعة",
+    "كتب في نقد المسيحية للمبتدئين"
+   ]
   },
   {
    "catalog_id": "المسلمون-في-إنجيل-متى-الدكتور-ممدوح-جادpdf",
@@ -3080,18 +3079,15 @@
    "size_mb": 3.86,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/5bb7c35f214bfe3d.pdf",
    "id": "pdf-85d79df6",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "هل-افتدانا-المسيح-على-الصليب؟pdf",
-   "title": "هل افتدانا المسيح على الصليب؟",
-   "library": "كتب في نقد المسيحية للمبتدئين",
-   "format": "pdf",
-   "pages": 248,
-   "size_mb": 3.86,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/5bb7c35f214bfe3d.pdf",
-   "id": "pdf-85d79df6",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "هل-افتدانا-المسيح-على-الصليب؟pdf",
+    "هل-افتدانا-المسيح-على-الصليب؟pdf"
+   ],
+   "libraries": [
+    "منقذ السقار",
+    "كتب في نقد المسيحية للمبتدئين"
+   ]
   },
   {
    "catalog_id": "شهادات-علماء-المسيحية-في-من-كتب-أسفار-الكتاب-المقدسpdf",
@@ -3102,7 +3098,15 @@
    "size_mb": 18.64,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/bd2bec380fd0ffce.pdf",
    "id": "pdf-83dfdc32",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "شهادات-علماء-المسيحية-في-من-كتب-أسفار-الكتاب-المقدسpdf",
+    "up-9acca9bd3d"
+   ],
+   "libraries": [
+    "معاذ عليان",
+    "معاذ عليان"
+   ]
   },
   {
    "catalog_id": "التطور-الموجه-بين-العلم-والدين-هشام-عزميpdf",
@@ -3146,17 +3150,6 @@
    "size_mb": 3.15,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/d80c178d789aa651.pdf",
    "id": "pdf-9974eb99",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "مقدمات-في-حوار-النصرانيات-نسخة-exepdf",
-   "title": "مقدمات في حوار النصرانيات",
-   "library": "معاذ عليان",
-   "format": "pdf",
-   "pages": 245,
-   "size_mb": 1.98,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/83ebe12d0fbc058f.pdf",
-   "id": "exepdf-6b8addb9",
    "kind": "pdf_ocr"
   },
   {
@@ -3311,7 +3304,15 @@
    "size_mb": 3.55,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/adfa65a15dd47678.pdf",
    "id": "pdf-a66f6d35",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "الله-جل-جلاله-واحد-أم-ثلاثة؟pdf",
+    "الله-جل-جلاله-واحد-أم-ثلاثة؟pdf"
+   ],
+   "libraries": [
+    "منقذ السقار",
+    "كتب في نقد المسيحية للمبتدئين"
+   ]
   },
   {
    "catalog_id": "المنشقونpdf",
@@ -3333,17 +3334,6 @@
    "size_mb": 5.95,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/097c9d8658e5330d.pdf",
    "id": "17pdf-03bd76ee",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "الله-جل-جلاله-واحد-أم-ثلاثة؟pdf",
-   "title": "الله جل جلاله واحد أم ثلاثة؟",
-   "library": "كتب في نقد المسيحية للمبتدئين",
-   "format": "pdf",
-   "pages": 237,
-   "size_mb": 3.55,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/adfa65a15dd47678.pdf",
-   "id": "pdf-a66f6d35",
    "kind": "pdf_ocr"
   },
   {
@@ -3476,7 +3466,15 @@
    "size_mb": 1.06,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/742c14c747faa229.pdf",
    "id": "pdf-e28e07fd",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "يهوديات-pdf",
+    "up-5d560e4f7b"
+   ],
+   "libraries": [
+    "زهدي جمال الدين محمد",
+    "زهدي جمال الدين محمد"
+   ]
   },
   {
    "catalog_id": "العلموية-الادلجة-الالحادية-للعلم-في-الميزانpdf",
@@ -3498,7 +3496,15 @@
    "size_mb": 3.26,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/a73b53718d7c42dd.pdf",
    "id": "pdf-e2a742b1",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "هل-العهد-القديم-كلمة-الله؟pdf",
+    "هل-العهد-القديم-كلمة-الله؟pdf"
+   ],
+   "libraries": [
+    "منقذ السقار",
+    "كتب في نقد المسيحية للمبتدئين"
+   ]
   },
   {
    "catalog_id": "تثبيت-حجية-خبر-الواحد-أحمد-الغريبpdf",
@@ -3509,17 +3515,6 @@
    "size_mb": 3.49,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/521455b0bc47bbe5.pdf",
    "id": "pdf-2125fe49",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "هل-العهد-القديم-كلمة-الله؟pdf",
-   "title": "هل العهد القديم كلمة الله؟",
-   "library": "كتب في نقد المسيحية للمبتدئين",
-   "format": "pdf",
-   "pages": 224,
-   "size_mb": 3.26,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/a73b53718d7c42dd.pdf",
-   "id": "pdf-e2a742b1",
    "kind": "pdf_ocr"
   },
   {
@@ -3553,17 +3548,6 @@
    "size_mb": 3.32,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/82dc7add2aa3ecbd.pdf",
    "id": "pdf-e4df6899",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "معالم-ومناراتpdf",
-   "title": "معالم ومنارات",
-   "library": "عبد الله بن صالح العجيري",
-   "format": "pdf",
-   "pages": 223,
-   "size_mb": 5.65,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/371d3c4dfde85a80.pdf",
-   "id": "pdf-633df4ab",
    "kind": "pdf_ocr"
   },
   {
@@ -3938,7 +3922,15 @@
    "size_mb": 0.69,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/7bd8cf98b0129c26.pdf",
    "id": "pdf-ae326cd6",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "الصوفية-الوجه-الآخرpdf",
+    "up-0ffa69f1c8"
+   ],
+   "libraries": [
+    "زهدي جمال الدين محمد",
+    "زهدي جمال الدين محمد"
+   ]
   },
   {
    "catalog_id": "موسوعة-الرد-على-الافتراءات-والشبهات18pdf",
@@ -4125,18 +4117,15 @@
    "size_mb": 2.41,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/269ccfdd857b8d4c.pdf",
    "id": "pdf-64e004a3",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "موثوقية-السنة-عقلا-حجية-النقل-الشفوي-فلسفيا-وأنثروبولوجيا-،-رضاpdf",
-   "title": "موثوقية_السنة_عقلا_حجية_النقل_الشفوي_فلسفيا_وأنثروبولوجيا_،_رضا",
-   "library": "كتب للرد على الشبهات حول السنة والسيرة النبوية",
-   "format": "pdf",
-   "pages": 184,
-   "size_mb": 2.41,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/269ccfdd857b8d4c.pdf",
-   "id": "pdf-64e004a3",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "موثوقية-السنة-عقلا-حجية-النقل-الشفوي-فلسفيا-وأنثروبولوجيا-،-رضاpdf",
+    "موثوقية-السنة-عقلا-حجية-النقل-الشفوي-فلسفيا-وأنثروبولوجيا-،-رضاpdf"
+   ],
+   "libraries": [
+    "كتب متنوعة",
+    "كتب للرد على الشبهات حول السنة والسيرة النبوية"
+   ]
   },
   {
    "catalog_id": "نبوءات-الكتب-المقدسة-في-ضوء-اعترافات-اليهود-والنصارى-ـ-عصام-الخزرجيpdf",
@@ -4235,7 +4224,15 @@
    "size_mb": 4.21,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/902c6e2de0513cf7.pdf",
    "id": "pdf-17bc9447",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "تقزيم-القضية-الفلسطينيةpdf",
+    "up-064ca12e72"
+   ],
+   "libraries": [
+    "زهدي جمال الدين محمد",
+    "زهدي جمال الدين محمد"
+   ]
   },
   {
    "catalog_id": "دروس-في-الإسراء-والمعراجpdf",
@@ -4246,7 +4243,15 @@
    "size_mb": 1.2,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/c3b8474744445b6c.pdf",
    "id": "pdf-b6ae9c0f",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "دروس-في-الإسراء-والمعراجpdf",
+    "up-b3fd478227"
+   ],
+   "libraries": [
+    "زهدي جمال الدين محمد",
+    "زهدي جمال الدين محمد"
+   ]
   },
   {
    "catalog_id": "السيرة-النبوية-وأوهام-المستشرقين-عبدالمتعال-محمد-الجبرىpdf",
@@ -4686,7 +4691,15 @@
    "size_mb": 19.29,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/20cdeebded13d36d.pdf",
    "id": "pdf-209fda96",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "ما-لا-تعرف-عن-المسيحية---محمد-عنانpdf",
+    "ما-لا-تعرف-عن-المسيحية---محمد-عنانpdf"
+   ],
+   "libraries": [
+    "محمد عنان",
+    "كتب في نقد المسيحية للمبتدئين"
+   ]
   },
   {
    "catalog_id": "موسوعة-الرد-على-الافتراءات-والشبهات24pdf",
@@ -4697,17 +4710,6 @@
    "size_mb": 4.25,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/9f4b391f333fd76d.pdf",
    "id": "24pdf-ed4c56e0",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "ما-لا-تعرف-عن-المسيحية---محمد-عنانpdf",
-   "title": "ما لا تعرف عن المسيحية - محمد عنان",
-   "library": "كتب في نقد المسيحية للمبتدئين",
-   "format": "pdf",
-   "pages": 157,
-   "size_mb": 17.44,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/20cdeebded13d36d.pdf",
-   "id": "pdf-209fda96",
    "kind": "pdf_ocr"
   },
   {
@@ -4851,7 +4853,15 @@
    "size_mb": 2.18,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/ab6b8d440d944ff4.pdf",
    "id": "pdf-6d2d1346",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "هل-بشر-الكتاب-المقدس-بمحمد-صلى-الله-عليه-وسلمpdf",
+    "هل-بشر-الكتاب-المقدس-بمحمد-صلى-الله-عليه-وسلمpdf"
+   ],
+   "libraries": [
+    "منقذ السقار",
+    "كتب في نقد المسيحية للمبتدئين"
+   ]
   },
   {
    "catalog_id": "عذراً--الجلسة-سريةpdf",
@@ -4873,17 +4883,6 @@
    "size_mb": 1.58,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/3c108c409a5a9803.pdf",
    "id": "pdf-f9239c82",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "هل-بشر-الكتاب-المقدس-بمحمد-صلى-الله-عليه-وسلمpdf",
-   "title": "هل_بشر_الكتاب_المقدس_بمحمد_صلى_الله_عليه_وسلم",
-   "library": "كتب في نقد المسيحية للمبتدئين",
-   "format": "pdf",
-   "pages": 148,
-   "size_mb": 2.18,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/ab6b8d440d944ff4.pdf",
-   "id": "pdf-6d2d1346",
    "kind": "pdf_ocr"
   },
   {
@@ -5555,7 +5554,15 @@
    "size_mb": 0.72,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/761eed33901992b0.pdf",
    "id": "pdf-4525b428",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "ما-يجب-أن-يعرفه-المسلم-عن-الكتاب-المقدس-الدكتور-علاء-أبو-بكرpdf",
+    "ما-يجب-أن-يعرفه-المسلم-عن-الكتاب-المقدس-الدكتور-علاء-أبو-بكرpdf"
+   ],
+   "libraries": [
+    "علاء أبو بكر",
+    "كتب في نقد المسيحية للمبتدئين"
+   ]
   },
   {
    "catalog_id": "Great-courses-DVD-Ehrman-Bart-D-Dunton-Tom-Aigret-Jaimée-M-Frompdf",
@@ -5566,17 +5573,6 @@
    "size_mb": 1.28,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/c358967843eed0fe.pdf",
    "id": "Great-courses-DVD-Ehrman-Bart-D-Dunton-Tom-Aigret-Jaim-e-M-F-360d4a0d",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "ما-يجب-أن-يعرفه-المسلم-عن-الكتاب-المقدس-الدكتور-علاء-أبو-بكرpdf",
-   "title": "ما_يجب_أن_يعرفه_المسلم_عن_الكتاب_المقدس_الدكتور_علاء_أبو_بكر",
-   "library": "كتب في نقد المسيحية للمبتدئين",
-   "format": "pdf",
-   "pages": 109,
-   "size_mb": 0.72,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/761eed33901992b0.pdf",
-   "id": "pdf-4525b428",
    "kind": "pdf_ocr"
   },
   {
@@ -6127,18 +6123,15 @@
    "size_mb": 1.26,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2aff32f15418b53e.pdf",
    "id": "3pdf-3e08318a",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "الجريدة-النقدية-الإصدار-الثالث-ــ-3pdf",
-   "title": "الجريدة_النقدية_الإصدار_الثالث_ــ_3",
-   "library": "أيمن تركي",
-   "format": "pdf",
-   "pages": 90,
-   "size_mb": 1.26,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2aff32f15418b53e.pdf",
-   "id": "3pdf-3e08318a",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "الجريدة-النقدية-الإصدار-الثالث-ــ-3pdf",
+    "الجريدة-النقدية-الإصدار-الثالث-ــ-3pdf"
+   ],
+   "libraries": [
+    "حسام أبو البخاري",
+    "أيمن تركي"
+   ]
   },
   {
    "catalog_id": "تطبيع-المثليةpdf",
@@ -6314,18 +6307,15 @@
    "size_mb": 1.04,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/61e70d885e1a7e16.pdf",
    "id": "pdf-c67cc888",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "حفظ-الصحابة-للسنةpdf",
-   "title": "حفظ الصحابة للسنة",
-   "library": "كتب للرد على الشبهات حول السنة والسيرة النبوية",
-   "format": "pdf",
-   "pages": 82,
-   "size_mb": 1.04,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/61e70d885e1a7e16.pdf",
-   "id": "pdf-c67cc888",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "حفظ-الصحابة-للسنةpdf",
+    "حفظ-الصحابة-للسنةpdf"
+   ],
+   "libraries": [
+    "كتب متنوعة",
+    "كتب للرد على الشبهات حول السنة والسيرة النبوية"
+   ]
   },
   {
    "catalog_id": "هل-القرآن-كلام-الله-ام-الانجيل؟pdf",
@@ -6347,18 +6337,17 @@
    "size_mb": 2.78,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/45e71e69f739a0eb.pdf",
    "id": "pdf-9d09cec7",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "ملزمة-تأليه-المسيح-بين-الإسلام-والمسيحيةpdf",
-   "title": "ملزمة_تأليه_المسيح_بين_الإسلام_والمسيحية",
-   "library": "محمود داود",
-   "format": "pdf",
-   "pages": 81,
-   "size_mb": 2.78,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/45e71e69f739a0eb.pdf",
-   "id": "pdf-9d09cec7",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "ملزمة-تأليه-المسيح-بين-الإسلام-والمسيحيةpdf",
+    "ملزمة-تأليه-المسيح-بين-الإسلام-والمسيحيةpdf",
+    "ملزمة-تأليه-المسيح-بين-الإسلام-والمسيحيةpdf"
+   ],
+   "libraries": [
+    "التاعب (أبو المنتصر شاهين)",
+    "محمود داود",
+    "محمود عليان"
+   ]
   },
   {
    "catalog_id": "مخطوطات-البخاري-ومنهجه-ورواته-أحمد-الشاميpdf",
@@ -6369,7 +6358,15 @@
    "size_mb": 1.76,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/935bb35e1f7f4772.pdf",
    "id": "pdf-04e02721",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "مخطوطات-البخاري-ومنهجه-ورواته-أحمد-الشاميpdf",
+    "مخطوطات-البخاري-ومنهجه-ورواته-أحمد-الشاميdocx"
+   ],
+   "libraries": [
+    "أحمد الشامي",
+    "أحمد الشامي"
+   ]
   },
   {
    "catalog_id": "أسماء-الله-الحسنى-ويسوع-تطابق-أن-تنافر-ـ-علاء-أبوبكرpdf",
@@ -6380,17 +6377,6 @@
    "size_mb": 1.15,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/bbc3010e204a3fb5.pdf",
    "id": "pdf-33380994",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "ملزمة-تأليه-المسيح-بين-الإسلام-والمسيحيةpdf",
-   "title": "ملزمة_تأليه_المسيح_بين_الإسلام_والمسيحية",
-   "library": "محمود عليان",
-   "format": "pdf",
-   "pages": 81,
-   "size_mb": 2.78,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/45e71e69f739a0eb.pdf",
-   "id": "pdf-9d09cec7",
    "kind": "pdf_ocr"
   },
   {
@@ -6875,18 +6861,15 @@
    "size_mb": 2.64,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/b25f59e6e430bf37.pdf",
    "id": "pdf-18c442c7",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "المؤيد-القرآني-حل-لغز-البارقليط-والمؤيد-شهادة-النبوة-المحمدية-فىpdf",
-   "title": "المؤيد_القرآني_حل_لغز_البارقليط_والمؤيد_شهادة_النبوة_المحمدية_فى",
-   "library": "البشارات بالنبي ﷺ في الكتب المقدسة",
-   "format": "pdf",
-   "pages": 59,
-   "size_mb": 2.64,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/b25f59e6e430bf37.pdf",
-   "id": "pdf-18c442c7",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "المؤيد-القرآني-حل-لغز-البارقليط-والمؤيد-شهادة-النبوة-المحمدية-فىpdf",
+    "المؤيد-القرآني-حل-لغز-البارقليط-والمؤيد-شهادة-النبوة-المحمدية-فىpdf"
+   ],
+   "libraries": [
+    "جمال الدين الشرقاوي",
+    "البشارات بالنبي ﷺ في الكتب المقدسة"
+   ]
   },
   {
    "catalog_id": "أكتشف-التحريف-بنفسكpdf",
@@ -7029,18 +7012,17 @@
    "size_mb": 1.12,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/68279f7fbe3b477c.pdf",
    "id": "pdf-40f88c22",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "ملزمة-انتشار-الإسلام-العظيمpdf",
-   "title": "ملزمة انتشار الإسلام العظيم",
-   "library": "محمود داود",
-   "format": "pdf",
-   "pages": 53,
-   "size_mb": 1.12,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/68279f7fbe3b477c.pdf",
-   "id": "pdf-40f88c22",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "ملزمة-انتشار-الإسلام-العظيمpdf",
+    "ملزمة-انتشار-الإسلام-العظيمpdf",
+    "ملزمة-انتشار-الإسلام-العظيمpdf"
+   ],
+   "libraries": [
+    "التاعب (أبو المنتصر شاهين)",
+    "محمود داود",
+    "محمود عليان"
+   ]
   },
   {
    "catalog_id": "المخطوطة-الآشورية-الخبورس-القصة-الكاملة-للشائعةpdf",
@@ -7051,17 +7033,6 @@
    "size_mb": 4.21,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/512549d6f903713a.pdf",
    "id": "pdf-b4dc5672",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "ملزمة-انتشار-الإسلام-العظيمpdf",
-   "title": "ملزمة انتشار الإسلام العظيم",
-   "library": "محمود عليان",
-   "format": "pdf",
-   "pages": 53,
-   "size_mb": 1.12,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/68279f7fbe3b477c.pdf",
-   "id": "pdf-40f88c22",
    "kind": "pdf_ocr"
   },
   {
@@ -7139,7 +7110,15 @@
    "size_mb": 0.32,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/dfde44310dc9c42c.pdf",
    "id": "pdf-7fd424a0",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "التعليق-على-كتاب-خطأ-التاريخ-الميلاديpdf",
+    "التعليق-على-كتاب-خطأ-التاريخ-الميلاديdocx"
+   ],
+   "libraries": [
+    "أبو عمار الأثري",
+    "أبو عمار الأثري"
+   ]
   },
   {
    "catalog_id": "حباط-تدليس-أعمى-البصيرة-صاحب-قصة-إفك-العصر-الحديثpdf",
@@ -7524,7 +7503,15 @@
    "size_mb": 0.98,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/21f51e76047a91f5.pdf",
    "id": "pdf-bd19b70b",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "التخريف-بأكل-الرب-في-الرغيفpdf",
+    "up-a0bb8b8f60"
+   ],
+   "libraries": [
+    "ياسر جبر",
+    "ياسر جبر"
+   ]
   },
   {
    "catalog_id": "مشكلة-النص-الابتدائيpdf",
@@ -7821,7 +7808,15 @@
    "size_mb": 1.08,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/995b37668c78880c.pdf",
    "id": "pdf-e6153904",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "ملزمة-الخطية-الأصلية-بين-الإسلام-والمسيحيةpdf",
+    "ملزمة-الخطية-الأصلية-بين-الإسلام-والمسيحيةpdf"
+   ],
+   "libraries": [
+    "التاعب (أبو المنتصر شاهين)",
+    "محمود داود"
+   ]
   },
   {
    "catalog_id": "طيران-الجبل-بين-العقل-والهبلpdf",
@@ -7832,18 +7827,15 @@
    "size_mb": 0.53,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/60646c6f19567244.pdf",
    "id": "pdf-1909005b",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "ملزمة-الخطية-الأصلية-بين-الإسلام-والمسيحيةpdf",
-   "title": "ملزمة_الخطية_الأصلية_بين_الإسلام_والمسيحية",
-   "library": "محمود داود",
-   "format": "pdf",
-   "pages": 28,
-   "size_mb": 1.08,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/995b37668c78880c.pdf",
-   "id": "pdf-e6153904",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "طيران-الجبل-بين-العقل-والهبلpdf",
+    "up-eeff2a5163"
+   ],
+   "libraries": [
+    "ياسر جبر",
+    "ياسر جبر"
+   ]
   },
   {
    "catalog_id": "الدياطسرون-طبعة-بولاق-جزء3من3pdf",
@@ -8041,7 +8033,15 @@
    "size_mb": 5.59,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/532faa9c3e19560c.pdf",
    "id": "TR-MT-CTpdf-7fdcb124",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "TR-MT-CTpdf",
+    "up-d7d7f04591"
+   ],
+   "libraries": [
+    "أحمد الشامي",
+    "أحمد الشامي"
+   ]
   },
   {
    "catalog_id": "موسوعة-الرد-على-الافتراءات-والشبهات44pdf",
@@ -8470,7 +8470,17 @@
    "size_mb": 0.08,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/4e4246c5a3ce06fd.pdf",
    "id": "pdf-522c74ae",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "ظهورات-العذراءpdf",
+    "up-438037530a",
+    "up-4e4246c5a3"
+   ],
+   "libraries": [
+    "ياسر جبر",
+    "ياسر جبر",
+    "ياسر جبر"
+   ]
   },
   {
    "catalog_id": "هل-آمن-أريوس-بلاهوت-يسوع-؟-رداً-علي-القس-بسيط-مراجع-عربية-مصورةpdf",
@@ -8690,18 +8700,15 @@
    "size_mb": 0.28,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/6b19dd39fba5f051.pdf",
    "id": "2pdf-4dd02b73",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "الجريدة-النقدية-الإصدار-الثاني-ــ-2pdf",
-   "title": "الجريدة_النقدية_الإصدار_الثاني_ــ_2",
-   "library": "أيمن تركي",
-   "format": "pdf",
-   "pages": 14,
-   "size_mb": 0.28,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/6b19dd39fba5f051.pdf",
-   "id": "2pdf-4dd02b73",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "الجريدة-النقدية-الإصدار-الثاني-ــ-2pdf",
+    "الجريدة-النقدية-الإصدار-الثاني-ــ-2pdf"
+   ],
+   "libraries": [
+    "حسام أبو البخاري",
+    "أيمن تركي"
+   ]
   },
   {
    "catalog_id": "الجزيةpdf",
@@ -10505,7 +10512,15 @@
    "size_mb": 5.92,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/371d3c4dfde85a80.pdf",
    "id": "up-371d3c4dfd-81a484fd",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "up-371d3c4dfd",
+    "معالم-ومناراتpdf"
+   ],
+   "libraries": [
+    "أحمد ديدات",
+    "عبد الله بن صالح العجيري"
+   ]
   },
   {
    "catalog_id": "الحوار-الثاني---أدلة-صدق-القرآنdoc",
@@ -10585,50 +10600,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "up-a0bb8b8f60",
-   "title": "التخريف بأكل الرب في الرغيف",
-   "library": "ياسر جبر",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 0.98,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/21f51e76047a91f5.pdf",
-   "id": "up-a0bb8b8f60-def3859f",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-eeff2a5163",
-   "title": "طيران الجبل بين العقل والهبل",
-   "library": "ياسر جبر",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 0.53,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/60646c6f19567244.pdf",
-   "id": "up-eeff2a5163-7af34809",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-438037530a",
-   "title": "ظهورات العذراء",
-   "library": "ياسر جبر",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 0.08,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/4e4246c5a3ce06fd.pdf",
-   "id": "up-438037530a-3938a5c6",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-4e4246c5a3",
-   "title": "ظهورات العذراء",
-   "library": "ياسر جبر",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 0.08,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/4e4246c5a3ce06fd.pdf",
-   "id": "up-4e4246c5a3-6b14f6ea",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "up-430ae3db99",
    "title": "كل شئ عن المسيحيه",
    "library": "ياسر جبر",
@@ -10648,17 +10619,6 @@
    "size_mb": 0.88,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/b6e09ad883656213.pdf",
    "id": "up-b6e09ad883-4218a1e1",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-9acca9bd3d",
-   "title": "شهادات_علماء_المسيحية_في_من_كتب_أسفار_الكتاب_المقدس",
-   "library": "معاذ عليان",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 18.64,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/bd2bec380fd0ffce.pdf",
-   "id": "up-9acca9bd3d-5578c9ee",
    "kind": "pdf_ocr"
   },
   {
@@ -10695,28 +10655,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "مخطوطات-البخاري-ومنهجه-ورواته-أحمد-الشاميdocx",
-   "title": "مخطوطات_البخاري_ومنهجه_ورواته,_أحمد_الشامي",
-   "library": "أحمد الشامي",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 1.76,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/935bb35e1f7f4772.pdf",
-   "id": "docx-d93de33b",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-d7d7f04591",
-   "title": "TR-MT-CT",
-   "library": "أحمد الشامي",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 5.59,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/532faa9c3e19560c.pdf",
-   "id": "up-d7d7f04591-cd9235fd",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "up-0965d711f9",
    "title": "عدد_ايات_سور_القران_الكريم_ومجموعها",
    "library": "أحمد الشامي",
@@ -10725,17 +10663,6 @@
    "size_mb": 0.14,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/b1cb1acfa2ab4b71.pdf",
    "id": "up-0965d711f9-fa80599c",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "التعليق-على-كتاب-خطأ-التاريخ-الميلاديdocx",
-   "title": "التعليق_على_كتاب_خطأ_التاريخ_الميلادي",
-   "library": "أبو عمار الأثري",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 0.32,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/dfde44310dc9c42c.pdf",
-   "id": "docx-ecfe591b",
    "kind": "pdf_ocr"
   },
   {
@@ -10750,39 +10677,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "up-6fe1bd3ffc",
-   "title": "اللؤلؤ المنثور",
-   "library": "زهدي جمال الدين محمد",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 8.84,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2f4a50614b46c501.pdf",
-   "id": "up-6fe1bd3ffc-ea2ddcbd",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-143376221b",
-   "title": "يوسف_عليه_السلام_بين_التوراة_والقرآن_الكريم",
-   "library": "زهدي جمال الدين محمد",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 1.28,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/7c034b1f8c73ea7f.pdf",
-   "id": "up-143376221b-6bb2d170",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-064ca12e72",
-   "title": "تقزيم القضية الفلسطينية",
-   "library": "زهدي جمال الدين محمد",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 4.21,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/902c6e2de0513cf7.pdf",
-   "id": "up-064ca12e72-3ba10b74",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "up-28152bce5d",
    "title": "زوال إسرائيل حقيقة قرآنية",
    "library": "زهدي جمال الدين محمد",
@@ -10791,7 +10685,15 @@
    "size_mb": 7.0,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/609ced9c6281f73e.pdf",
    "id": "up-28152bce5d-2b6cf583",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "up-28152bce5d",
+    "up-609ced9c62"
+   ],
+   "libraries": [
+    "زهدي جمال الدين محمد",
+    "زهدي جمال الدين محمد"
+   ]
   },
   {
    "catalog_id": "up-b005ba06ba",
@@ -10802,29 +10704,15 @@
    "size_mb": 5.84,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/d44c7b29e86ea392.pdf",
    "id": "up-b005ba06ba-70de4c60",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-b3fd478227",
-   "title": "دروس في الإسراء والمعراج",
-   "library": "زهدي جمال الدين محمد",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 1.2,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/c3b8474744445b6c.pdf",
-   "id": "up-b3fd478227-353386a6",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-97884b7ec9",
-   "title": "طلائع الرفض",
-   "library": "زهدي جمال الدين محمد",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 1.46,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/71e761c868632352.pdf",
-   "id": "up-97884b7ec9-28829af1",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "up-b005ba06ba",
+    "up-d44c7b29e8"
+   ],
+   "libraries": [
+    "زهدي جمال الدين محمد",
+    "زهدي جمال الدين محمد"
+   ]
   },
   {
    "catalog_id": "up-c73d6bbea7",
@@ -10835,51 +10723,15 @@
    "size_mb": 2.55,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2d79a42002006ada.pdf",
    "id": "up-c73d6bbea7-ee15178b",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-5d560e4f7b",
-   "title": "يهوديات_",
-   "library": "زهدي جمال الدين محمد",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 1.06,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/742c14c747faa229.pdf",
-   "id": "up-5d560e4f7b-5c0a3cce",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-0ffa69f1c8",
-   "title": "الصوفية_الوجه_الآخر",
-   "library": "زهدي جمال الدين محمد",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 0.69,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/7bd8cf98b0129c26.pdf",
-   "id": "up-0ffa69f1c8-58c27d4f",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-a43ba6ff1c",
-   "title": "صيحة الحق",
-   "library": "زهدي جمال الدين محمد",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 7.49,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/a43ba6ff1c31a5e2.pdf",
-   "id": "up-a43ba6ff1c-de8d7643",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-d44c7b29e8",
-   "title": "1000 تناقض",
-   "library": "زهدي جمال الدين محمد",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 6.12,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/d44c7b29e86ea392.pdf",
-   "id": "up-d44c7b29e8-09729c1d",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "up-c73d6bbea7",
+    "up-2d79a42002"
+   ],
+   "libraries": [
+    "زهدي جمال الدين محمد",
+    "زهدي جمال الدين محمد"
+   ]
   },
   {
    "catalog_id": "up-19324508b7",
@@ -10904,17 +10756,6 @@
    "kind": "pdf_ocr"
   },
   {
-   "catalog_id": "up-609ced9c62",
-   "title": "زوال إسرائيل حقيقة قرآنية",
-   "library": "زهدي جمال الدين محمد",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 7.34,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/609ced9c6281f73e.pdf",
-   "id": "up-609ced9c62-be47c484",
-   "kind": "pdf_ocr"
-  },
-  {
    "catalog_id": "up-d4d2fcc341",
    "title": "زوال إميركا وإسرائيل",
    "library": "زهدي جمال الدين محمد",
@@ -10934,28 +10775,6 @@
    "size_mb": 4.12,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/a2ef1967611bd71e.pdf",
    "id": "up-a2ef196761-9a6eddd2",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-71e761c868",
-   "title": "طلائع الرفض",
-   "library": "زهدي جمال الدين محمد",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 1.53,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/71e761c868632352.pdf",
-   "id": "up-71e761c868-2a4e7f24",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-2d79a42002",
-   "title": "عذراً .. الجلسة سرية",
-   "library": "زهدي جمال الدين محمد",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 2.67,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/2d79a42002006ada.pdf",
-   "id": "up-2d79a42002-43b2153b",
    "kind": "pdf_ocr"
   },
   {
@@ -11000,7 +10819,15 @@
    "size_mb": 1.58,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/c7ec36fed5ca7def.pdf",
    "id": "Rodney-Stark-The-Triumph-of-Christianity-How-the-Jesus-movem-f4c2c980",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "Rodney-Stark-The-Triumph-of-Christianity-How-the-Jesus-movementepub",
+    "Rodney-Stark-The-Triumph-of-Christianity-How-the-Jesus-movementpdf"
+   ],
+   "libraries": [
+    "بارت إيرمان",
+    "بارت إيرمان"
+   ]
   },
   {
    "catalog_id": "تهافت-النصرانية-معدل-2025docx",
@@ -11011,7 +10838,15 @@
    "size_mb": 6.32,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v2/2aff525d8f72b815.pdf",
    "id": "2025docx-57e18c5c",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "تهافت-النصرانية-معدل-2025docx",
+    "تهافت-النصرانية-معدل-2025pdf"
+   ],
+   "libraries": [
+    "كتب متنوعة",
+    "كتب متنوعة"
+   ]
   },
   {
    "catalog_id": "up-ca6c5e2c07",
@@ -11022,18 +10857,15 @@
    "size_mb": 0.7,
    "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/b50aca02e363b78d.pdf",
    "id": "up-ca6c5e2c07-b06c5b83",
-   "kind": "pdf_ocr"
-  },
-  {
-   "catalog_id": "up-b50aca02e3",
-   "title": "وما قتلوه وما صلبوه",
-   "library": "كتب متنوعة",
-   "format": "pdf",
-   "pages": 0,
-   "size_mb": 0.73,
-   "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/b50aca02e363b78d.pdf",
-   "id": "up-b50aca02e3-85e12e76",
-   "kind": "pdf_ocr"
+   "kind": "pdf_ocr",
+   "catalog_ids": [
+    "up-ca6c5e2c07",
+    "up-b50aca02e3"
+   ],
+   "libraries": [
+    "كتب متنوعة",
+    "كتب متنوعة"
+   ]
   },
   {
    "catalog_id": "0الالوهية-والتثليث",
@@ -12675,8 +12507,8 @@
   }
  ],
  "counts": {
-  "ocr_jobs": 1127,
-  "ocr_pages": 198232,
+  "ocr_jobs": 1079,
+  "ocr_pages": 192183,
   "skipped": {
    "no_public_link": 4,
    "windows_executable_no_text": 4,
