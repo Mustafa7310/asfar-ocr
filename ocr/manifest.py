@@ -17,14 +17,20 @@ def slug(text: str, fallback: str = "book") -> str:
     return f"{base}-{h}"
 
 
-def from_catalog(catalog: dict) -> dict:
+def from_catalog(catalog: dict, exclude_libraries=(), exclude_title=None) -> dict:
     """Catalogue -> {books: [ocr jobs], skipped: {reason: [ids]}, counts}."""
     books = []
     for lib in catalog.get("libraries", []):
         for b in lib.get("books", []):
             books.append({**b, "_library": lib.get("name")})
-    jobs, skipped = [], {}
+    jobs, skipped, excluded = [], {}, []
+    import re as _re
+
+    title_re = _re.compile(exclude_title, _re.I) if exclude_title else None
     for b in books:
+        if b.get("_library") in exclude_libraries or (title_re and title_re.search(b.get("title") or "")):
+            excluded.append({"id": b.get("id"), "title": b.get("title"), "library": b.get("_library")})
+            continue
         link = (b.get("link") or "").strip()
         fmt = (b.get("format") or "").lower()
         rec = {
@@ -66,10 +72,12 @@ def from_catalog(catalog: dict) -> dict:
         "source": "catalog",
         "books": sorted(jobs, key=lambda j: -(j.get("pages") or 0)),
         "skipped": {k: v for k, v in skipped.items()},
+        "excluded": excluded,
         "counts": {
             "ocr_jobs": len(jobs),
             "ocr_pages": sum(j.get("pages") or 0 for j in jobs),
             "skipped": {k: len(v) for k, v in skipped.items()},
+            "excluded": len(excluded),
         },
     }
 

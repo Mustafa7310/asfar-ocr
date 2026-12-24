@@ -29,7 +29,9 @@ def cmd_manifest(args) -> int:
         links = json.loads(Path(args.links).read_text(encoding="utf-8"))
         man = from_links(links)
     else:
-        man = from_catalog(json.loads(Path(args.catalog).read_text(encoding="utf-8")))
+        man = from_catalog(json.loads(Path(args.catalog).read_text(encoding="utf-8")),
+                           exclude_libraries=args.exclude_library or (),
+                           exclude_title=args.exclude_title)
     write_json(Path(args.out), man)
     log(f"manifest: {man['counts']}")
     return 0
@@ -185,6 +187,9 @@ def main(argv=None) -> int:
     m = sub.add_parser("manifest", help="catalog/libraries.json -> manifest.json")
     m.add_argument("--catalog")
     m.add_argument("--links", help="JSON list of {url,title,pages} instead of the catalog")
+    m.add_argument("--exclude-library", action="append", default=[],
+                   help="Skip books in this library name (repeatable)")
+    m.add_argument("--exclude-title", default=None, help="Skip books whose title matches this regex")
     m.add_argument("--out", required=True)
     m.set_defaults(func=cmd_manifest)
 
