@@ -1,0 +1,15 @@
+{
+ "id": "HTML-book-001-zip-829ca960",
+ "title": "كتاب HTML مضغوط (book-001.zip)",
+ "catalog_id": null,
+ "url": "https://github.com/Mustafa7310/asfar-library-transfer/releases/download/books-split/book-001.zip",
+ "library": null,
+ "started_at": "2026-12-24T15:07:21Z",
+ "workers": 1,
+ "mode": "html_ready",
+ "sample_pages": 2,
+ "input_kind": "zip",
+ "input_bytes": 794214,
+ "zip_pdf_members": 0,
+ "note": "archive holds no PDF (HTML/text book): no OCR needed"
+}
