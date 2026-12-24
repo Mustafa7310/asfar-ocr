@@ -71,7 +71,9 @@ artifacts (artifact storage is capped at 500 MB).
 - Disk: a job holds one PDF at a time (largest in the catalogue: 542 MB) plus transient page
   images; page images are deleted per book, and the guard refuses a book when free space is under
   1.5 GB + 2.5 × the file size.
-- Output size: ≈ 0.8–1.5 KB per page compressed ⇒ the whole library (~230 k pages) ≈ 250–350 MB.
+- Output size: ≈ 0.8–1.5 KB per page compressed ⇒ the whole library (**1,079 books / 192,183 pages**) ≈ 150–290 MB.
+  (An earlier figure of 230,714 pages was the old catalogue: it still counted 51 mushafs the owner removed
+  and 48 duplicate entries of the same file. The current manifest is the number above.)
 
 ## Measured
 
