@@ -19,7 +19,9 @@
 | release_tag | `ocr-v1` |
 | use_text_layer | empty (OCR every page) |
 
-188 jobs: 43 PDFs (39 k pages) + 145 archives (HTML/text books, recorded as `html_ready`, no OCR).
+Current catalogue (2026-12-24): **1178 jobs** — 1054 PDFs + 124 EPUBs, 230,657 pages, all links on
+GitHub releases (`books-v1/v2/v3`, `books-epub`). Skipped with a reason: 4 exe, 1 chm, 4 with no link.
+20 shards, 11,723–11,724 cost each: ≈ 3.3 h per job at the measured 0.955 s/page.
 Largest shard ≈ 3.7 k pages ≈ 3.2 h at the measured 3 s/page.
 
 ## When muse sends the 872 links

@@ -1,0 +1,51 @@
+[
+ {
+  "method": "text_layer",
+  "pages": 1,
+  "recall": 0.636,
+  "cer": 0.295,
+  "rows": [
+   {
+    "page": 65,
+    "recall": 0.636,
+    "cer": 0.295,
+    "tokens": 216,
+    "short": 0.139,
+    "latin_inside": 0.0
+   }
+  ],
+  "book": "book-092fcbb1",
+  "url": "https://archive.org/download/ar-basaer_202312/ar-basaer%20%D8%A8%D8%B5%D8%A7%D8%A6%D8%B1.pdf"
+ },
+ {
+  "method": "two_readings",
+  "pages": 3,
+  "agreement": 0.636,
+  "short_tokens": 0.031,
+  "rows": [
+   {
+    "page": 27,
+    "agreement": 0.576,
+    "tokens": 278,
+    "short": 0.032,
+    "latin_inside": 0.0
+   },
+   {
+    "page": 136,
+    "agreement": 0.66,
+    "tokens": 368,
+    "short": 0.033,
+    "latin_inside": 0.0
+   },
+   {
+    "page": 244,
+    "agreement": 0.671,
+    "tokens": 324,
+    "short": 0.028,
+    "latin_inside": 0.0
+   }
+  ],
+  "book": "150dpi-26c69b53",
+  "url": "https://alta3b.com/wp-content/uploads/2019/03/%D8%A7%D9%84%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D8%B7%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%B7%D8%A8%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89.pdf"
+ }
+]
