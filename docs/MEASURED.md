@@ -35,6 +35,21 @@ nothing; it stays on for the digital PDFs that arrive later.
 So a runner is roughly **2× faster per page than the 1-vCPU box** used for the table above: expect
 **1.6–2.8 s/page** in production, not 3.0.
 
+
+## Quality per book type (measured 24 Dec, `scripts/quality_report.py`)
+
+| type | book | method | pages | number | note |
+|---|---|---|---|---|---|
+| مطبوع حديث (بصائر) | text_layer | 7 | recall 0.52 | 1 صفحة من 8 مشوّشة |
+| سكان 150dpi (بورسعيد) | two_readings | 3 | agreement 0.64 | صفحة 336x478 بكسل |
+| مصحف (المدينة الأزرق) | two_readings | 3 | agreement 0.73 | 3.06 ث/صفحة على نواة واحدة |
+| أعمدة متوازية (إزائية) | two_readings | 3 | agreement 0.92 | 18% كلمات قصيرة = أرقام آيات |
+| مخطوطة يونانية (Vaticanus) | — | — | unusable | الموديل عربي |
+
+`text_layer` = word recall against the PDF's own embedded text (a real accuracy figure).
+`two_readings` = agreement between two independent readings (200 dpi and 300 dpi) — a lower bound,
+not accuracy. Mushaf sample text came out readable and in the right order with letter-level errors.
+
 ## Capacity math
 
 - One core: **≈ 3.0 s/page**. A 4-vCPU runner with `--workers 4`: **1.6–2.8 s/page** (measured).

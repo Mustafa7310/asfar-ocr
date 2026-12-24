@@ -1,0 +1,33 @@
+[
+ {
+  "method": "two_readings",
+  "pages": 3,
+  "agreement": 0.67,
+  "short_tokens": 0.036,
+  "rows": [
+   {
+    "page": 1,
+    "agreement": 0.778,
+    "tokens": 9,
+    "short": 0.0,
+    "latin_inside": 0.0
+   },
+   {
+    "page": 202,
+    "agreement": 0.623,
+    "tokens": 114,
+    "short": 0.026,
+    "latin_inside": 0.0
+   },
+   {
+    "page": 403,
+    "agreement": 0.609,
+    "tokens": 109,
+    "short": 0.083,
+    "latin_inside": 0.0
+   }
+  ],
+  "book": "pdf-8062c7f9",
+  "url": "work/mushaf-q.pdf"
+ }
+]

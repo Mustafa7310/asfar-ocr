@@ -1,0 +1,33 @@
+[
+ {
+  "method": "two_readings",
+  "pages": 3,
+  "agreement": 0.731,
+  "short_tokens": 0.019,
+  "rows": [
+   {
+    "page": 80,
+    "agreement": 0.679,
+    "tokens": 106,
+    "short": 0.019,
+    "latin_inside": 0.0
+   },
+   {
+    "page": 240,
+    "agreement": 0.711,
+    "tokens": 130,
+    "short": 0.038,
+    "latin_inside": 0.0
+   },
+   {
+    "page": 401,
+    "agreement": 0.803,
+    "tokens": 117,
+    "short": 0.0,
+    "latin_inside": 0.0
+   }
+  ],
+  "book": "pdf-7a506322",
+  "url": "https://github.com/Mustafa7310/asfar-flutter/releases/download/books-v1/172a6bae4e67c6b8.pdf"
+ }
+]

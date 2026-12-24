@@ -19,7 +19,14 @@
 | release_tag | `ocr-v1` |
 | use_text_layer | empty (OCR every page) |
 
-Current catalogue (2026-12-24): **1178 jobs** — 1054 PDFs + 124 EPUBs, 230,657 pages, all links on
+Resume is **global, not per shard**: the done list is rebuilt from every published `<id>.jsonl.gz`
+across all `ocr-vX-sNN` releases plus the `books_done` of every shard status file. A book already
+published is skipped even when a new manifest puts it in a different shard.
+
+Mushafs are excluded by decision (owner, 24 Dec): library «المصاحف المطبوعة» (51 books, 32,943 pages)
+plus a `^مصحف` title guard. Books *about* the mushaf stay in.
+
+Current catalogue (2026-12-24): **1127 jobs** — 1054 PDFs + 124 EPUBs, 230,657 pages, all links on
 GitHub releases (`books-v1/v2/v3`, `books-epub`). Skipped with a reason: 4 exe, 1 chm, 4 with no link.
 20 shards, 11,723–11,724 cost each: ≈ 3.3 h per job at the measured 0.955 s/page.
 Largest shard ≈ 3.7 k pages ≈ 3.2 h at the measured 3 s/page.
