@@ -1,0 +1,23 @@
+{
+ "id": "book-092fcbb1",
+ "title": "بصائر هيثم طلعت (طباعة عربية حديثة)",
+ "catalog_id": null,
+ "url": "https://archive.org/download/ar-basaer_202312/ar-basaer%20%D8%A8%D8%B5%D8%A7%D8%A6%D8%B1.pdf",
+ "library": "هيثم طلعت",
+ "started_at": "2026-12-24T15:02:04Z",
+ "workers": 1,
+ "mode": "waraqa",
+ "sample_pages": 8,
+ "pdf_bytes": 47061942,
+ "pages_total": 1041,
+ "pages_requested": 8,
+ "ocr_seconds": 23.49,
+ "pages_written": 8,
+ "chars": 8544,
+ "chars_per_page": 1068.0,
+ "empty_pages": 1,
+ "output_bytes": 5937,
+ "total_seconds": 23.68,
+ "seconds_per_page": 2.936,
+ "finished_at": "2026-12-24T15:02:28Z"
+}

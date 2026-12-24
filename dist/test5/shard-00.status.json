@@ -1,0 +1,16 @@
+{
+ "shard": null,
+ "finished_at": "2026-12-24T15:05:20Z",
+ "elapsed_seconds": 57.3,
+ "books_done": [
+  "book-092fcbb1",
+  "150dpi-26c69b53",
+  "Codex-Vaticanus-4bb19351",
+  "book-f2724405",
+  "book-1b0d606b"
+ ],
+ "books_skipped": [],
+ "errors": [],
+ "pages_done": 16,
+ "chars": 20165
+}

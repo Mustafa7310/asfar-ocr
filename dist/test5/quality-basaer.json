@@ -1,0 +1,56 @@
+{
+ "pages_compared": 7,
+ "word_recall_mean": 0.522,
+ "cer_mean": 0.469,
+ "rows": [
+  {
+   "page": 65,
+   "recall": 0.636,
+   "cer": 0.295,
+   "ocr_chars": 1248,
+   "truth_chars": 1341
+  },
+  {
+   "page": 325,
+   "recall": 0.57,
+   "cer": 0.43,
+   "ocr_chars": 1225,
+   "truth_chars": 1240
+  },
+  {
+   "page": 455,
+   "recall": 0.305,
+   "cer": 0.64,
+   "ocr_chars": 1504,
+   "truth_chars": 1232
+  },
+  {
+   "page": 586,
+   "recall": 0.585,
+   "cer": 0.696,
+   "ocr_chars": 846,
+   "truth_chars": 760
+  },
+  {
+   "page": 716,
+   "recall": 0.557,
+   "cer": 0.379,
+   "ocr_chars": 1185,
+   "truth_chars": 1124
+  },
+  {
+   "page": 846,
+   "recall": 0.367,
+   "cer": 0.51,
+   "ocr_chars": 1367,
+   "truth_chars": 1393
+  },
+  {
+   "page": 976,
+   "recall": 0.631,
+   "cer": 0.33,
+   "ocr_chars": 1169,
+   "truth_chars": 1255
+  }
+ ]
+}

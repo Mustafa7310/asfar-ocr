@@ -1,0 +1,23 @@
+{
+ "id": "book-f2724405",
+ "title": "الأناجيل الأربعة قبطي عربي (أعمدة)",
+ "catalog_id": null,
+ "url": "https://alta3b.com/wp-content/uploads/2019/03/%D8%A7%D9%84%D8%A3%D9%86%D8%A7%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D9%82%D8%A8%D8%B7%D9%8A-%D8%B9%D8%B1%D8%A8%D9%8A.pdf",
+ "library": "ترجمات",
+ "started_at": "2026-12-24T15:04:23Z",
+ "workers": 1,
+ "mode": "waraqa",
+ "sample_pages": 8,
+ "pdf_bytes": 37440535,
+ "pages_total": 474,
+ "pages_requested": 8,
+ "ocr_seconds": 32.13,
+ "pages_written": 8,
+ "chars": 12783,
+ "chars_per_page": 1597.9,
+ "empty_pages": 0,
+ "output_bytes": 9367,
+ "total_seconds": 32.66,
+ "seconds_per_page": 4.016,
+ "finished_at": "2026-12-24T15:04:55Z"
+}

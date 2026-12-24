@@ -1,0 +1,23 @@
+{
+ "id": "150dpi-26c69b53",
+ "title": "العهد الجديد مطرانية بورسعيد (سكان 150dpi)",
+ "catalog_id": null,
+ "url": "https://alta3b.com/wp-content/uploads/2019/03/%D8%A7%D9%84%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D8%B7%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D9%88%D8%B1%D8%B3%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%B7%D8%A8%D8%B9%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89.pdf",
+ "library": "ترجمات",
+ "started_at": "2026-12-24T15:02:30Z",
+ "workers": 1,
+ "mode": "waraqa",
+ "sample_pages": 8,
+ "pdf_bytes": 42062607,
+ "pages_total": 434,
+ "pages_requested": 8,
+ "ocr_seconds": 24.18,
+ "pages_written": 8,
+ "chars": 18802,
+ "chars_per_page": 2350.2,
+ "empty_pages": 0,
+ "output_bytes": 11645,
+ "total_seconds": 24.59,
+ "seconds_per_page": 3.022,
+ "finished_at": "2026-12-24T15:02:55Z"
+}

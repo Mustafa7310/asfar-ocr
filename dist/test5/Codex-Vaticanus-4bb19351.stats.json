@@ -1,0 +1,23 @@
+{
+ "id": "Codex-Vaticanus-4bb19351",
+ "title": "Codex Vaticanus (مخطوطة يونانية)",
+ "catalog_id": null,
+ "url": "https://alta3b.com/wp-content/uploads/2019/03/Codex-Vaticanus-NT-color-1968.pdf",
+ "library": "مخطوطات",
+ "started_at": "2026-12-24T15:02:55Z",
+ "workers": 1,
+ "mode": "waraqa",
+ "sample_pages": 8,
+ "pdf_bytes": 179815117,
+ "pages_total": 304,
+ "pages_requested": 8,
+ "ocr_seconds": 63.11,
+ "pages_written": 8,
+ "chars": 21021,
+ "chars_per_page": 2627.6,
+ "empty_pages": 0,
+ "output_bytes": 17855,
+ "total_seconds": 66.62,
+ "seconds_per_page": 7.889,
+ "finished_at": "2026-12-24T15:04:02Z"
+}
