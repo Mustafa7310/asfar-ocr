@@ -39,6 +39,11 @@ Public API, no token needed:
 `https://api.github.com/repos/Mustafa7310/asfar-ocr/releases` → assets per tag `ocr-v1-sNN`.
 Each book adds `<id>.jsonl.gz` + `<id>.stats.json`; `index.json` on the base release aggregates them.
 
+## Book modes in `stats.json`
+`waraqa` (OCR, `{"p","t"}` per page), `html_text` (the book's own `page-NNN.html` files, same JSONL
+shape, no OCR), `html_ready` (archive with nothing readable — retried on the next run),
+`skipped_rar` / `skipped_unknown` (needs an unpacker, not OCR).
+
 ## Reading the output
 `<id>.jsonl.gz`, one JSON object per line: `{"p": 12, "t": "نص الصفحة"}` — page numbers are the
 PDF's own 1-based page numbers. `stats.json` has pages, chars, seconds per page, empty pages, mode.
