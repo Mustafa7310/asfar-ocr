@@ -135,7 +135,11 @@ def cmd_run(args) -> int:
     _upload(args.upload_cmd, out / f"shard-{shard.get('shard', 0):02d}.status.json")
     log(f"shard done: {len(done)} books, {status['pages_done']} pages, "
         f"{len(skipped)} skipped, {len(errors)} errors, {status['elapsed_seconds']/60:.0f} min")
-    return 0 if not errors else 1
+    # A book that fails is recorded in the status file and retried next run; the shard itself did its
+    # job, so the job must not be marked failed (51 good books are not a failed job).
+    if errors and args.fail_on_book_error:
+        return 1
+    return 0
 
 
 def cmd_report(args) -> int:
@@ -215,6 +219,8 @@ def main(argv=None) -> int:
     r.add_argument("--limit-books", type=int, default=None)
     r.add_argument("--done-list", default=None)
     r.add_argument("--upload-cmd", default=None, help="shell template run after each book, {file} replaced")
+    r.add_argument("--fail-on-book-error", action="store_true",
+                   help="exit non-zero if any single book failed (default: only a shard-level crash fails)")
     r.set_defaults(func=cmd_run)
 
     p = sub.add_parser("report", help="aggregate dist/*.stats.json")

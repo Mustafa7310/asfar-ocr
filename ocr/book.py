@@ -40,7 +40,7 @@ def prepare_input(job: dict, work: Path) -> Path:
     book_id = job["id"]
     parts = job.get("parts") or []
     target = work / f"{book_id}.bin"
-    if target.exists() and target.stat().st_size > 1024:
+    if target.exists() and target.stat().st_size > 0:  # downloads land atomically, so any file here is whole
         return target
     if parts:
         chunks = []
@@ -247,6 +247,17 @@ def process_book(
     kind = detect_kind(raw)
     stats["input_kind"] = kind
     stats["input_bytes"] = raw.stat().st_size
+    is_epub = False
+    if kind == "zip":
+        # an EPUB is a zip too: META-INF/container.xml tells them apart
+        try:
+            import zipfile
+
+            with zipfile.ZipFile(raw) as _z:
+                is_epub = "META-INF/container.xml" in _z.namelist()
+        except Exception:
+            is_epub = False
+        stats["epub"] = is_epub
     if kind in ("zip", "rar", "7z"):
         inner = _zip_pdfs(raw, work) if kind == "zip" else []
         stats["zip_pdf_members"] = len(inner)
@@ -288,7 +299,7 @@ def process_book(
                 (out / f"{book_id}.stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
                 if not keep_pdf:
                     raw.unlink(missing_ok=True)
-                log(f"  {book_id}: html_text {stats['pages_written']}p {stats['output_bytes']/1e3:.0f}KB")
+                log(f"  {book_id}: {stats['mode']} {stats['pages_written']}p {stats['output_bytes']/1e3:.0f}KB")
                 return stats
             imgs = collect_images(source, work, book_id)
             if len(imgs) >= 3:

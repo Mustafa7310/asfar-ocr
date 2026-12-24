@@ -67,6 +67,20 @@ def from_catalog(catalog: dict, exclude_libraries=(), exclude_title=None) -> dic
             skipped.setdefault("compiled_help_needs_extract", []).append(b.get("id"))
         else:
             skipped.setdefault(f"needs_unpack_{fmt or 'unknown'}", []).append(b.get("id"))
+    # one job per file: the catalogue lists some books twice (topic library + author library)
+    merged: dict[str, dict] = {}
+    for job in jobs:
+        key = job.get("url") or "|".join(job.get("parts") or [])
+        if key in merged:
+            merged[key].setdefault("catalog_ids", [merged[key].get("catalog_id")]).append(job.get("catalog_id"))
+            merged[key]["libraries"] = merged[key].get("libraries", [merged[key].get("library")]) + [job.get("library")]
+            continue
+        merged[key] = job
+    jobs = list(merged.values())
+    for job in jobs:
+        if "catalog_ids" in job:
+            job["catalog_ids"] = [c for c in job["catalog_ids"] if c]
+
     return {
         "schema": 1,
         "source": "catalog",
