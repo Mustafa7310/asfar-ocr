@@ -1,0 +1,41 @@
+# Measured on the real library (2026-12-24)
+
+Machine: 1 vCPU, 1 GB RAM, Ubuntu, Waraqa 0.1.2, `onnxruntime` CPU, `--workers 1`, 200 dpi,
+8 evenly spaced pages per book. Books come from the links the catalogue actually has today
+(43 PDFs / 34,646 pages; the 145 GitHub-linked items are 124 HTML zips + bundles, not OCR work).
+
+| Book | Case | Pages sampled | s/page | chars/page | Verdict |
+|---|---|---|---|---|---|
+| بصائر — هيثم طلعت | modern Arabic print, Word-made PDF | 8 | **2.94** | 1,068 | good text, diacritics kept; 1 of 8 pages garbled (ornate layout page) |
+| العهد الجديد — مطرانية بورسعيد | scanned print, 150 dpi JPEG2000 | 8 | **3.02** | 2,350 | good text |
+| إزائية الأناجيل — صبحي حموي | synopsis, parallel columns | 8 | **3.00** | 923 | good text, verse order preserved |
+| الأناجيل الأربعة قبطي عربي | Coptic + Arabic columns | 8 | **4.02** | 1,598 | Arabic column reads; Coptic column is noise |
+| Codex Vaticanus | Greek manuscript (4th c.) | 8 | **7.89** | 2,628 | unusable — Arabic model on Greek uncials |
+
+Quality (word recall against the PDF's own embedded text layer, order-insensitive, diacritics
+stripped): **52.2 % mean over 7 pages** of بصائر (0.31–0.64 per page). That matches the census
+figure of ~50 %. CER is not a fair number here: that PDF's text layer splits diacritics into
+their own runs, so its "truth" is itself out of order.
+
+Embedded text layers are not used: every page is OCR'd (owner's decision). For the record,
+**0 of 5** books would have passed the auto-accept test (بصائر's layer is fragmented,
+the rest are scans with no layer). So on this part of the library the text-layer fast path saves
+nothing; it stays on for the digital PDFs that arrive later.
+
+## Capacity math
+
+- Printed Arabic: **≈ 3.0 s/page** on one core; with `--workers 4` on a 4-vCPU runner the wall
+  clock per page stays ≈ 3 s.
+- 5 h 30 min budget = 19,800 s ⇒ **≈ 6,600 pages per job** (≈ 2,500 for manuscript-heavy books).
+- Available now: 34,646 pages ⇒ **6 jobs**, one wave, ~5.5 h at most.
+- Whole library: 230,714 pages ⇒ **≈ 35 job-runs** ⇒ **2 waves of 20 jobs** (~11 h wall clock).
+- This corrects the census estimate of 34,560 pages per 6 h job: that figure multiplied the
+  per-page time by the core count instead of dividing by it.
+
+## Not measured yet
+
+- A mushaf (Quran) page: no linked mushaf PDF exists today — all 51 printed mushafs are
+  `saved_no_link` in muse. The pipeline will handle them, but there is no number for them.
+- Multi-column reading order on a real mushaf with marginalia.
+- Anything on GitHub's runners: the workflow itself (install, cache, 20-way fan-out, release
+  upload, 14 GB disk behaviour) is written but has not been executed.
