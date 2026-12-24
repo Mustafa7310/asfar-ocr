@@ -13,6 +13,15 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+# Runners and cron shells are not always UTF-8; never let a log line kill a shard.
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
+URL_SAFE = ":/?#[]@!$&'()*+,;=%"
+
 ARABIC_RE = re.compile(r"[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]")
 LETTER_RE = re.compile(r"[^\W\d_]", re.UNICODE)
 PRESENTATION_RE = re.compile(r"[\uFB50-\uFDFF\uFE70-\uFEFF]")
@@ -57,7 +66,9 @@ def download(url: str, dest: Path, *, min_bytes: int = 1024, retries: int = 3, t
     for attempt in range(1, retries + 1):
         part = dest.with_suffix(dest.suffix + ".part")
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            # catalogue links sometimes carry raw Arabic or Latin-1 names: percent-encode them
+            safe_url = urllib.parse.quote(url, safe=URL_SAFE)
+            req = urllib.request.Request(safe_url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=timeout) as r, open(part, "wb") as f:
                 while True:
                     chunk = r.read(1 << 20)
