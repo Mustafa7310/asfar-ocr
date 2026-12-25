@@ -1,0 +1,126 @@
+name: quotes
+
+# OCR of the Asfar «اقتباساتي» images (asfar-flutter release quotes-v1) with Waraqa.
+# Output is an ARTIFACT for review — nothing is published to a release from here.
+# Free on public repos: ubuntu-latest = 4 vCPU / 16 GB, no card, no secrets beyond GITHUB_TOKEN.
+
+on:
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: "How many parallel jobs"
+        default: "8"
+      workers:
+        description: "Waraqa worker processes per job"
+        default: "2"
+      limit:
+        description: "Testing only: OCR the first K images"
+        default: ""
+      tag:
+        description: "Release tag that holds the images"
+        default: "quotes-v1"
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - name: Matrix
+        id: plan
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          n = int(os.environ.get("SHARDS") or 8)
+          print("matrix=" + json.dumps({"shard": list(range(n))}))
+          PY
+        env:
+          SHARDS: ${{ inputs.shards }}
+
+  ocr:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install Waraqa
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Cache Waraqa models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: waraqa-models-v1
+      - name: OCR shard ${{ matrix.shard }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.tag }}
+          WORKERS: ${{ inputs.workers }}
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          EXTRA=""
+          if [ -n "$LIMIT" ]; then EXTRA="--limit $LIMIT"; fi
+          python scripts/quotes_ocr.py \
+            --tag "$TAG" --shard-index "${{ matrix.shard }}" \
+            --shard-count "${{ inputs.shards }}" --workers "$WORKERS" \
+            --outdir out/quotes --workdir "/tmp/q${{ matrix.shard }}" $EXTRA
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: quotes-shard-${{ matrix.shard }}
+          path: out/quotes/
+          if-no-files-found: warn
+
+  merge:
+    needs: ocr
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install Pillow
+        run: python -m pip install --upgrade pip pillow
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: quotes-shard-*
+          path: out/quotes
+          merge-multiple: true
+      - name: Merge into quotes-text.json + hash-map.json
+        run: |
+          python scripts/quotes_ocr.py --merge --outdir out/quotes \
+            --out out/quotes-text.json --hash-map out/hash-map.json
+          echo "### quotes OCR" >> "$GITHUB_STEP_SUMMARY"
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json, os
+          p = "out/quotes-text.json"
+          if os.path.exists(p):
+              d = json.load(open(p, encoding="utf-8"))
+              from collections import Counter
+              print("| key | value |")
+              print("| --- | --- |")
+              print(f"| records | {len(d)} |")
+              for k, v in Counter(x["status"] for x in d.values()).items():
+                  print(f"| {k} | {v} |")
+              print(f"| total chars | {sum(x['chars'] for x in d.values())} |")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: quotes-text
+          path: |
+            out/quotes-text.json
+            out/hash-map.json
