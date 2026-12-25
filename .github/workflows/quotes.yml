@@ -19,6 +19,12 @@ on:
       tag:
         description: "Release tag that holds the images"
         default: "quotes-v1"
+      mode:
+        description: "v1 = quotes-v1 images, q2 = quotes2 zips (asfar-library-transfer)"
+        default: "v1"
+      known_url:
+        description: "Optional quotes-text.json to skip hashes already covered"
+        default: ""
 
 permissions:
   contents: read
@@ -68,12 +74,17 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAG: ${{ inputs.tag }}
+          MODE: ${{ inputs.mode }}
+          KNOWN_URL: ${{ inputs.known_url }}
           WORKERS: ${{ inputs.workers }}
           LIMIT: ${{ inputs.limit }}
         run: |
           EXTRA=""
           if [ -n "$LIMIT" ]; then EXTRA="--limit $LIMIT"; fi
-          python scripts/quotes_ocr.py \
+          if [ -n "$KNOWN_URL" ]; then
+            curl -fsSL "$KNOWN_URL" -o /tmp/known.json && EXTRA="$EXTRA --known /tmp/known.json"
+          fi
+          python scripts/quotes_ocr.py --mode "$MODE" \
             --tag "$TAG" --shard-index "${{ matrix.shard }}" \
             --shard-count "${{ inputs.shards }}" --workers "$WORKERS" \
             --outdir out/quotes --workdir "/tmp/q${{ matrix.shard }}" $EXTRA
