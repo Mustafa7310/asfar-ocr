@@ -1,0 +1,23 @@
+{
+ "note": "استعلامات اختبار على مفردات الـsmoke نفسها: تشكيل، همزات، صيغ مشتقة، عبارة.",
+ "queries": [
+  {"q": "التوبة", "kind": "plain"},
+  {"q": "التَّوْبَة", "kind": "tashkeel"},
+  {"q": "الحياة", "kind": "plain"},
+  {"q": "الْحَياة", "kind": "tashkeel"},
+  {"q": "زواج", "kind": "plain"},
+  {"q": "يتزوج", "kind": "derived"},
+  {"q": "المسيح", "kind": "plain"},
+  {"q": "إنجيل", "kind": "hamza"},
+  {"q": "الأناجيل", "kind": "hamza+plural"},
+  {"q": "الحُجَّة", "kind": "tashkeel"},
+  {"q": "إلحاد", "kind": "hamza"},
+  {"q": "الصلاة", "kind": "plain"},
+  {"q": "السماوات", "kind": "plural"},
+  {"q": "ابن الإنسان", "kind": "phrase"},
+  {"q": "ملحد", "kind": "plain"},
+  {"q": "ذبيحة", "kind": "plain"},
+  {"q": "الروح القدس", "kind": "phrase"},
+  {"q": "الناموس", "kind": "plain"}
+ ]
+}
