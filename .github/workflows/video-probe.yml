@@ -1,0 +1,61 @@
+name: video-probe
+
+# قياس أولي قبل بناء خط التفريغ: هل يوتيوب يسمح بسحب الترجمة أو الصوت من runner؟
+# مفيش رفع ولا نشر — artifact فقط.
+
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: "فيديو عربي بترجمة"
+        required: false
+        default: "KY21joKom5Y"
+      plain_video_id:
+        description: "فيديو عربي بلا ترجمة (لاختبار الصوت)"
+        required: false
+        default: "FcGeHPmpGG0"
+      model:
+        description: "نموذج faster-whisper"
+        required: false
+        default: "small"
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install -q -U "yt-dlp" "faster-whisper"
+          yt-dlp --version
+          nproc
+          free -m | head -2
+
+      - name: Probe captions and audio
+        env:
+          VID: ${{ inputs.video_id }}
+          PLAIN: ${{ inputs.plain_video_id }}
+          MODEL: ${{ inputs.model }}
+        run: python video/probe.py
+
+      - name: Summary
+        if: always()
+        run: cat out/SUMMARY.md >> "$GITHUB_STEP_SUMMARY" || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: video-probe
+          path: out/
+          if-no-files-found: warn
