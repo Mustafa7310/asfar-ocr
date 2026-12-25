@@ -105,6 +105,26 @@ def release_assets(repo: str, tag: str) -> list[dict]:
     return release_assets_api(repo, tag)
 
 
+def q2_assets(repo: str = "Mustafa7310/asfar-library-transfer", tag: str = "quotes2-large-files") -> list[dict]:
+    """The quotes2 zips (55 archives) — read from the public release page, no API."""
+    url = f"https://github.com/{repo}/releases/expanded_assets/{tag}"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (asfar-ocr)"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        html = r.read().decode("utf-8", "replace")
+    names = sorted(set(re.findall(r"/releases/download/" + re.escape(tag) + r"/([^\"'?#]+)", html)))
+    return [{"name": n, "url": f"https://github.com/{repo}/releases/download/{tag}/{n}"}
+            for n in names if n.lower().endswith(".zip")]
+
+
+def unzip(zip_path: Path, dest: Path) -> list[Path]:
+    import zipfile
+
+    dest.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(zip_path) as zf:
+        zf.extractall(dest)
+    return sorted(p for p in dest.rglob("*") if p.suffix.lower() in (".jpg", ".jpeg", ".png"))
+
+
 def parts(name: str) -> tuple[str, str]:
     stem = name.rsplit(".", 1)[0]
     bits = stem.split("-")
@@ -153,6 +173,35 @@ def grid72(path: Path) -> list[float]:
     return [round(float(v), 1) for v in g.reshape(-1)]
 
 
+TITLE_WORDS = ("تأليف", "المؤلف", "الجزء", "سلسلة", "دار النشر", "الطبعة", "ترجمة")
+VERSE = re.compile(r"\d+\s*[:\u0660-\u0669]\s*\d+|\u0660-\u0669]+\s*:\s*[\u0660-\u0669]+")
+
+
+def kind_of(text: str, w: int = 0, h: int = 0) -> str:
+    """page | cover | manuscript | blank | photo.
+
+    cover only when it is a title page: fewer than 15 words with no quoted sentence and
+    no verse reference, or fewer than 60 words that name a title-page field (تأليف، سلسلة،
+    الجزء، الطبعة، دار النشر، ترجمة). Quoted verses and full sentences are pages.
+    """
+    t = (text or "").strip()
+    toks = [x for x in re.split(r"\s+", t) if x]
+    lines = t.count("\n") + 1 if t else 0
+    mixed = sum(1 for x in toks if AR.search(x) and LAT.search(x)) / max(1, len(toks))
+    if mixed >= 0.04 and len(t) >= 100:
+        return "manuscript"
+    if not t:
+        return "blank"
+    quoted = any(q in t for q in ("«", "»", '"', "“", "”")) or bool(VERSE.search(t))
+    if len(toks) < 15 and lines < 6 and not quoted:
+        return "cover"
+    if len(toks) < 60 and any(wd in t for wd in TITLE_WORDS):
+        return "cover"
+    if len(t) < 60 and not quoted:
+        return "photo"
+    return "page"
+
+
 def classify(text: str) -> str:
     ar = len(AR.findall(text))
     if len(text) < 40:
@@ -192,7 +241,87 @@ def ocr_batch(paths: list[Path], outdir: Path, workers: int) -> dict[int, str]:
     return got
 
 
+def run_shard_q2(args) -> int:
+    """Process whole zips: download, unpack, skip images we already have, OCR the rest."""
+    known: set[str] = set()
+    if args.known:
+        with open(args.known, encoding="utf-8") as f:
+            known = set(json.load(f).keys())
+    zips = q2_assets()[args.shard_index :: args.shard_count]
+    log(f"shard {args.shard_index}: {len(zips)} zips, {len(known)} known hashes")
+    out = Path(args.outdir)
+    out.mkdir(parents=True, exist_ok=True)
+    target = out / f"q2-{args.shard_index:02d}.jsonl"
+    work = Path(args.workdir)
+    work.mkdir(parents=True, exist_ok=True)
+    for z in zips:
+        zp = work / z["name"]
+        if not (zp.exists() and zp.stat().st_size > 0):
+            with _get(z["url"], timeout=600) as r, open(zp, "wb") as f:
+                shutil.copyfileobj(r, f, 1 << 20)
+        files = unzip(zp, work / z["name"].replace(".zip", ""))
+        log(f"{z['name']}: {len(files)} images")
+        pending: list[Path] = []
+        for p in files:
+            h = hashlib.sha256(p.read_bytes()).hexdigest()
+            if h in known:
+                continue
+            pending.append(p)
+        for i in range(0, len(pending), args.batch):
+            chunk = pending[i : i + args.batch]
+            got: dict[str, str] = {}
+
+            def attempt(sub: list[Path]) -> None:
+                wq = work / "wq"
+                shutil.rmtree(wq, ignore_errors=True)
+                g = ocr_batch(sub, wq, args.workers)
+                if g:
+                    got.update(g)
+                    return
+                if len(sub) == 1:
+                    log(f"  {sub[0].name}: failed alone")
+                    return
+                mid = len(sub) // 2
+                attempt(sub[:mid])
+                attempt(sub[mid:])
+
+            attempt(chunk)
+            with open(target, "a", encoding="utf-8") as f:
+                for j, p in enumerate(chunk):
+                    text = (got.get(j) or "").strip()
+                    if j not in got:
+                        continue
+                    folder, name = parts(p.name)
+                    w = h2 = 0
+                    try:
+                        from PIL import Image
+
+                        with Image.open(p) as im:
+                            w, h2 = im.size
+                    except Exception:
+                        pass
+                    f.write(json.dumps({
+                        "asset": p.name,
+                        "sha256": hashlib.sha256(p.read_bytes()).hexdigest(),
+                        "grid": grid72(p),
+                        "w": w,
+                        "h": h2,
+                        "chars": len(text),
+                        "text": text,
+                        "status": classify(text),
+                        "kind": kind_of(text, w, h2),
+                        "folder": folder,
+                        "name": name,
+                        "source": "q2",
+                    }, ensure_ascii=False) + "\n")
+        shutil.rmtree(work / z["name"].replace(".zip", ""), ignore_errors=True)
+        zp.unlink(missing_ok=True)
+    return 0
+
+
 def run_shard(args) -> int:
+    if args.mode == "q2":
+        return run_shard_q2(args)
     if args.assets_file:
         raw = json.loads(Path(args.assets_file).read_text(encoding="utf-8"))
         if isinstance(raw, dict):
@@ -252,6 +381,7 @@ def run_shard(args) -> int:
                     "chars": len(text),
                     "text": text,
                     "status": classify(text),
+                    "kind": kind_of(text, w, h),
                     "folder": folder,
                     "name": name,
                 }, ensure_ascii=False) + "\n")
@@ -279,7 +409,9 @@ def run_merge(args) -> int:
     text_out = {}
     hash_out = {}
     for h, r in rows.items():
-        text_out[h] = {k: r[k] for k in ("sha256", "grid", "w", "h", "chars", "text", "status", "folder", "name")}
+        if "kind" not in r:
+            r["kind"] = kind_of(r.get("text") or "", r.get("w", 0), r.get("h", 0))
+        text_out[h] = {k: r[k] for k in ("sha256", "grid", "w", "h", "chars", "text", "status", "kind", "folder", "name")}
         hash_out[h] = {k: r[k] for k in ("asset", "folder", "name", "w", "h", "grid", "dup_assets")}
     Path(args.out).write_text(json.dumps(text_out, ensure_ascii=False, indent=0), encoding="utf-8")
     Path(args.hash_map).write_text(json.dumps(hash_out, ensure_ascii=False, indent=0), encoding="utf-8")
@@ -310,6 +442,8 @@ def main() -> int:
     ap.add_argument("--workdir", default="/tmp/quotes")
     ap.add_argument("--outdir", default="out/quotes")
     ap.add_argument("--assets-file", default="", help="local JSON of release assets (offline testing)")
+    ap.add_argument("--mode", default="v1", choices=("v1", "q2"), help="v1 = quotes-v1 images, q2 = quotes2 zips")
+    ap.add_argument("--known", default="", help="existing quotes-text.json: skip hashes already covered")
     ap.add_argument("--merge", action="store_true")
     ap.add_argument("--out", default="quotes-text.json")
     ap.add_argument("--hash-map", default="hash-map.json")
