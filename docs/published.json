@@ -1,100 +1,102 @@
 {
  "releases": 20,
- "books_processed": 400,
- "books_with_text": 376,
- "books_skipped": 13,
- "planned_books": 1079,
- "pages_written": 149160,
- "planned_pages": 192183,
- "coverage_pct": 77.61,
- "chars": 252901729,
- "mean_seconds_per_page": 2.217,
+ "books_processed": 1020,
+ "books_with_text": 1019,
+ "books_skipped": 0,
+ "planned_books": 1020,
+ "pages_written": 178177,
+ "planned_pages": 153583,
+ "coverage_pct": 116.01,
+ "chars": 467311219,
+ "mean_seconds_per_page": 1.881,
  "modes": {
-  "waraqa": 387,
-  "skipped_rar": 10,
-  "skipped_unknown": 3
+  "waraqa": 895,
+  "epub_text": 124,
+  "html_ready": 1
  },
  "per_shard": {
   "ocr-v1-s00": {
-   "books": 14,
-   "pages": 7894
+   "books": 62,
+   "pages": 9023
   },
   "ocr-v1-s01": {
-   "books": 6,
-   "pages": 5285
+   "books": 31,
+   "pages": 4834
   },
   "ocr-v1-s02": {
-   "books": 13,
-   "pages": 6887
+   "books": 46,
+   "pages": 7334
   },
   "ocr-v1-s03": {
-   "books": 49,
-   "pages": 10734
+   "books": 68,
+   "pages": 9311
   },
   "ocr-v1-s04": {
-   "books": 11,
-   "pages": 5985
+   "books": 42,
+   "pages": 7826
   },
   "ocr-v1-s05": {
-   "books": 19,
-   "pages": 8247
+   "books": 70,
+   "pages": 10082
   },
   "ocr-v1-s06": {
-   "books": 11,
-   "pages": 5986
+   "books": 46,
+   "pages": 8842
   },
   "ocr-v1-s07": {
-   "books": 8,
-   "pages": 4789
+   "books": 41,
+   "pages": 7047
   },
   "ocr-v1-s08": {
-   "books": 16,
-   "pages": 7225
+   "books": 53,
+   "pages": 8716
   },
   "ocr-v1-s09": {
-   "books": 12,
-   "pages": 6446
+   "books": 41,
+   "pages": 7275
   },
   "ocr-v1-s10": {
-   "books": 15,
-   "pages": 6938
+   "books": 48,
+   "pages": 17257
   },
   "ocr-v1-s11": {
-   "books": 52,
-   "pages": 11315
+   "books": 74,
+   "pages": 10932
   },
   "ocr-v1-s12": {
-   "books": 13,
-   "pages": 5824
+   "books": 40,
+   "pages": 6763
   },
   "ocr-v1-s13": {
-   "books": 17,
-   "pages": 7077
+   "books": 49,
+   "pages": 10368
   },
   "ocr-v1-s14": {
-   "books": 51,
-   "pages": 10164
+   "books": 69,
+   "pages": 10547
   },
   "ocr-v1-s15": {
-   "books": 8,
-   "pages": 5478
+   "books": 33,
+   "pages": 4126
   },
   "ocr-v1-s16": {
-   "books": 9,
-   "pages": 5776
+   "books": 41,
+   "pages": 8371
   },
   "ocr-v1-s17": {
-   "books": 22,
-   "pages": 9134
+   "books": 50,
+   "pages": 9966
   },
   "ocr-v1-s18": {
-   "books": 36,
-   "pages": 10676
+   "books": 72,
+   "pages": 9314
   },
   "ocr-v1-s19": {
-   "books": 18,
-   "pages": 7300
+   "books": 44,
+   "pages": 10243
   }
  },
- "remaining_books": 703
+ "remaining_books": 1,
+ "note": "one row per book (newest stats asset); restricted to the current manifest v3: 1020 books / 153583 planned pages. pages_written (178177) is what the OCR actually wrote: the catalogue's page counts are estimates and are 0 for uploaded files, so the written total is higher than planned. books_with_text=1019; the one book without text is pdf-1b490dc6 (archive holds no PDF, no readable HTML and fewer than 3 page images). The releases also hold 74 books from earlier manifests that are no longer planned.",
+ "books_with_text_pct": 99.9
 }
