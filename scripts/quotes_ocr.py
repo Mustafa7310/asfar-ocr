@@ -7,7 +7,7 @@ Merge every shard into the deliverable:
   python scripts/quotes_ocr.py --merge --outdir out/quotes --out quotes-text.json
 
 Output records are keyed by sha256 of the image bytes:
-  {sha256, dhash, w, h, chars, text, status, folder, name}
+  {sha256, grid, w, h, chars, text, status, folder, name}
 status: ok | suspect | non_arabic | empty  (pending when merged without text)
 """
 from __future__ import annotations
@@ -68,19 +68,44 @@ def parts(name: str) -> tuple[str, str]:
     return "", stem
 
 
-def dhash(path: Path) -> str:
-    """64-bit dHash, LSB-first: bit0 = top-left comparison, bit63 = bottom-right."""
-    from PIL import Image
+def grid72(path: Path) -> list[float]:
+    """9x8 area-weighted luminance grid, 1 decimal — the app's own fingerprint.
 
-    with Image.open(path) as im:
-        small = im.convert("L").resize((9, 8), Image.LANCZOS)
-        px = list(small.getdata())
-    bits = 0
-    for row in range(8):
-        for col in range(8):
-            if px[row * 9 + col] > px[row * 9 + col + 1]:
-                bits |= 1 << (row * 8 + col)
-    return f"{bits:016x}"
+    Mirrors the Android implementation exactly: raw float luminance (0.299/0.587/0.114),
+    fractional cell bounds, area weights, no PIL resize.
+    """
+    import math
+
+    import numpy as np
+    from PIL import Image, ImageOps
+
+    im = ImageOps.exif_transpose(Image.open(path))
+    w, h = im.size
+    if w * h > 12_000_000:
+        scale = math.sqrt(12_000_000 / (w * h))
+        im = im.resize((max(1, int(w * scale)), max(1, int(h * scale))), Image.BOX)
+        w, h = im.size
+    a = np.asarray(im.convert("RGBA"), dtype=np.float64)
+    lum = 0.299 * a[:, :, 0] + 0.587 * a[:, :, 1] + 0.114 * a[:, :, 2]
+    g = np.zeros((8, 9))
+    for gy in range(8):
+        y0, y1 = gy * h / 8, (gy + 1) * h / 8
+        ys = list(range(int(math.floor(y0)), int(math.ceil(y1))))
+        wy = np.array([min(y1, y + 1) - max(y0, y) for y in ys])
+        keep = wy > 0
+        ys = [y for y, k in zip(ys, keep) if k]
+        wy = wy[keep]
+        for gx in range(9):
+            x0, x1 = gx * w / 9, (gx + 1) * w / 9
+            xs = list(range(int(math.floor(x0)), int(math.ceil(x1))))
+            wx = np.array([min(x1, x + 1) - max(x0, x) for x in xs])
+            keepx = wx > 0
+            xs = [x for x, k in zip(xs, keepx) if k]
+            wx = wx[keepx]
+            if not ys or not xs:
+                continue
+            g[gy, gx] = (wy @ lum[np.ix_(ys, xs)] @ wx) / (wy.sum() * wx.sum())
+    return [round(float(v), 1) for v in g.reshape(-1)]
 
 
 def classify(text: str) -> str:
@@ -167,7 +192,7 @@ def run_shard(args) -> int:
                 folder, name = parts(a["name"])
                 w = h = 0
                 try:
-                    from PIL import Image
+                    from PIL import Image, ImageOps
 
                     with Image.open(p) as im:
                         w, h = im.size
@@ -176,7 +201,7 @@ def run_shard(args) -> int:
                 f.write(json.dumps({
                     "asset": a["name"],
                     "sha256": hashlib.sha256(p.read_bytes()).hexdigest(),
-                    "dhash": dhash(p),
+                    "grid": grid72(p),
                     "w": w,
                     "h": h,
                     "chars": len(text),
@@ -209,8 +234,8 @@ def run_merge(args) -> int:
     text_out = {}
     hash_out = {}
     for h, r in rows.items():
-        text_out[h] = {k: r[k] for k in ("sha256", "dhash", "w", "h", "chars", "text", "status", "folder", "name")}
-        hash_out[h] = {k: r[k] for k in ("asset", "folder", "name", "w", "h", "dhash", "dup_assets")}
+        text_out[h] = {k: r[k] for k in ("sha256", "grid", "w", "h", "chars", "text", "status", "folder", "name")}
+        hash_out[h] = {k: r[k] for k in ("asset", "folder", "name", "w", "h", "grid", "dup_assets")}
     Path(args.out).write_text(json.dumps(text_out, ensure_ascii=False, indent=0), encoding="utf-8")
     Path(args.hash_map).write_text(json.dumps(hash_out, ensure_ascii=False, indent=0), encoding="utf-8")
     from collections import Counter
