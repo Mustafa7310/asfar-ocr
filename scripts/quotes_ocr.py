@@ -21,6 +21,7 @@ import shutil
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -35,12 +36,31 @@ def log(msg: str) -> None:
     print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
 
 
-def _headers() -> dict[str, str]:
+def _headers(repo: str | None = None, auth: bool = True) -> dict[str, str]:
+    """Only send the token when it belongs to the repo we read.
+
+    A GITHUB_TOKEN is scoped to the workflow's own repository: sending it to another
+    repository turns a public 200 into a 403, so it is dropped for foreign repos.
+    """
     h = {"User-Agent": UA}
     tok = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
-    if tok:
+    here = os.environ.get("GITHUB_REPOSITORY")
+    if auth and tok and (not here or not repo or here.lower() == repo.lower()):
         h["Authorization"] = f"Bearer {tok}"
     return h
+
+
+def _get(url: str, repo: str | None = None, timeout: int = 60):
+    """GET with a token for our own repo, and a token-free retry on 403."""
+    try:
+        req = urllib.request.Request(url, headers=_headers(repo))
+        return urllib.request.urlopen(req, timeout=timeout)
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403) and "Authorization" in _headers(repo):
+            log(f"{e.code} with token, retrying without it: {url[:80]}")
+            req = urllib.request.Request(url, headers=_headers(repo, auth=False))
+            return urllib.request.urlopen(req, timeout=timeout)
+        raise
 
 
 def release_assets(repo: str, tag: str) -> list[dict]:
@@ -48,8 +68,7 @@ def release_assets(repo: str, tag: str) -> list[dict]:
     out: list[dict] = []
     page = 1
     while True:
-        req = urllib.request.Request(f"{url}?per_page=100&page={page}", headers=_headers())
-        with urllib.request.urlopen(req, timeout=60) as r:
+        with _get(f"{url}?per_page=100&page={page}", repo=repo) as r:
             d = json.load(r)
         assets = d.get("assets") or []
         out += [{"name": a["name"], "url": a["browser_download_url"], "bytes": a["size"]} for a in assets]
@@ -168,7 +187,7 @@ def run_shard(args) -> int:
         if p.exists() and p.stat().st_size == a["bytes"]:
             return
         tmp = p.with_suffix(p.suffix + ".part")
-        with urllib.request.urlopen(urllib.request.Request(a["url"], headers=_headers()), timeout=180) as r, open(tmp, "wb") as f:
+        with _get(a["url"], timeout=180) as r, open(tmp, "wb") as f:
             shutil.copyfileobj(r, f, 1 << 20)
         tmp.replace(p)
 
