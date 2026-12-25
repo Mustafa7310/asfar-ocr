@@ -1,0 +1,73 @@
+name: index
+
+# يبني فهرس البحث من نصوص OCR المنشورة وينشر الـartifact على Release.
+# لا يحتاج أي سر: GITHUB_TOKEN التلقائي يكفي لقراءة الإصدارات العامة والكتابة على إصدارات المستودع.
+#
+# المتطلبات في المستودع:
+#   asfar_search/            حزمة بايثون (من الـzip)
+#   github/index_build.py    السكربت
+#   manifest/manifest.json   مانيفست المكتبة (v3)
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "للتجربة: أول N كتاب فقط (0 = الكل)"
+        required: false
+        default: "0"
+      release_tag:
+        description: "وسم الإصدار الذي تُرفع عليه الحزم"
+        required: false
+        default: "index-v1"
+      chunk_pages:
+        description: "عدد الصفحات في الحزمة"
+        required: false
+        default: "16"
+      books_per_pack:
+        description: "عدد الكتب في الفهرس المجمّع (0 = بلا تجميع)"
+        required: false
+        default: "100"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: index-${{ github.event.inputs.release_tag }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build index
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python github/index_build.py \
+            --manifest manifest/manifest.json \
+            --out out \
+            --limit "${{ github.event.inputs.limit }}" \
+            --chunk-pages "${{ github.event.inputs.chunk_pages }}" \
+            --books-per-pack "${{ github.event.inputs.books_per_pack }}"
+
+      - name: Publish artifact
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.event.inputs.release_tag }}
+        run: |
+          set -e
+          gh release view "$TAG" >/dev/null 2>&1 || \
+            gh release create "$TAG" --title "Search index $TAG" \
+              --notes "فهرس البحث: حزم 16 صفحة، قاموس مصطلحات + postings. index.json يوصف كل كتاب."
+          gh release upload "$TAG" out/artifacts/*.tar.gz out/aggregates/*.pack \
+            out/index.json out/STATS.md --clobber
+
+      - name: Summary
+        run: cat out/STATS.md >> "$GITHUB_STEP_SUMMARY"
