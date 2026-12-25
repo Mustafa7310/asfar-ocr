@@ -1,0 +1,251 @@
+"""OCR the Asfar «اقتباساتي» images (one release of quote images) with Waraqa.
+
+One shard:
+  python scripts/quotes_ocr.py --shard-index 0 --shard-count 8 --outdir out/quotes
+
+Merge every shard into the deliverable:
+  python scripts/quotes_ocr.py --merge --outdir out/quotes --out quotes-text.json
+
+Output records are keyed by sha256 of the image bytes:
+  {sha256, dhash, w, h, chars, text, status, folder, name}
+status: ok | suspect | non_arabic | empty  (pending when merged without text)
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+AR = re.compile(r"[\u0621-\u064A]")
+DIAC = re.compile(r"[\u064B-\u0652]")
+LAT = re.compile(r"[A-Za-z]")
+UA = "asfar-ocr/0.1"
+
+
+def log(msg: str) -> None:
+    print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
+
+
+def _headers() -> dict[str, str]:
+    h = {"User-Agent": UA}
+    tok = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if tok:
+        h["Authorization"] = f"Bearer {tok}"
+    return h
+
+
+def release_assets(repo: str, tag: str) -> list[dict]:
+    url = f"https://api.github.com/repos/{repo}/releases/tags/{tag}"
+    out: list[dict] = []
+    page = 1
+    while True:
+        req = urllib.request.Request(f"{url}?per_page=100&page={page}", headers=_headers())
+        with urllib.request.urlopen(req, timeout=60) as r:
+            d = json.load(r)
+        assets = d.get("assets") or []
+        out += [{"name": a["name"], "url": a["browser_download_url"], "bytes": a["size"]} for a in assets]
+        if len(assets) < 100:
+            break
+        page += 1
+    out.sort(key=lambda a: a["name"])
+    return [a for a in out if a["name"].lower().endswith((".jpg", ".jpeg", ".png"))]
+
+
+def parts(name: str) -> tuple[str, str]:
+    stem = name.rsplit(".", 1)[0]
+    bits = stem.split("-")
+    if len(bits) >= 3:
+        return "-".join(bits[:2]), "-".join(bits[2:])
+    return "", stem
+
+
+def dhash(path: Path) -> str:
+    """64-bit dHash, LSB-first: bit0 = top-left comparison, bit63 = bottom-right."""
+    from PIL import Image
+
+    with Image.open(path) as im:
+        small = im.convert("L").resize((9, 8), Image.LANCZOS)
+        px = list(small.getdata())
+    bits = 0
+    for row in range(8):
+        for col in range(8):
+            if px[row * 9 + col] > px[row * 9 + col + 1]:
+                bits |= 1 << (row * 8 + col)
+    return f"{bits:016x}"
+
+
+def classify(text: str) -> str:
+    ar = len(AR.findall(text))
+    if len(text) < 40:
+        return "empty"
+    if ar < 40:
+        return "non_arabic"
+    toks = [t for t in re.split(r"\s+", text) if t]
+    heavy = sum(1 for t in toks if len(DIAC.findall(t)) >= 3)
+    onechar = sum(1 for t in toks if len(t) == 1)
+    mixed = sum(1 for t in toks if AR.search(t) and LAT.search(t))
+    if (heavy + onechar + mixed) / max(1, len(toks)) > 0.30:
+        return "suspect"
+    return "ok"
+
+
+def ocr_batch(paths: list[Path], outdir: Path, workers: int) -> dict[int, str]:
+    outdir.mkdir(parents=True, exist_ok=True)
+    cmd = [
+        sys.executable, "-c", "import sys; from waraqa.cli import main; sys.exit(main())",
+        *[str(p) for p in paths], "-o", str(outdir), "--workers", str(workers), "--page", "--page-breaks",
+    ]
+    env = dict(os.environ)
+    env.setdefault("OMP_NUM_THREADS", "1")
+    proc = subprocess.run(cmd, capture_output=True, text=True, env=env)
+    got: dict[int, str] = {}
+    jl = outdir / "book.jsonl"
+    if jl.exists():
+        with open(jl, encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                rec = json.loads(line)
+                got[int(rec["page"]) - 1] = rec.get("text") or ""
+    if proc.returncode != 0:
+        log(f"waraqa rc={proc.returncode}: {proc.stderr[-300:]}")
+    return got
+
+
+def run_shard(args) -> int:
+    if args.assets_file:
+        raw = json.loads(Path(args.assets_file).read_text(encoding="utf-8"))
+        if isinstance(raw, dict):
+            raw = raw.get("assets") or []
+        assets = sorted(({"name": a["name"], "url": a["browser_download_url"], "bytes": a["size"]} for a in raw),
+                        key=lambda a: a["name"])
+    else:
+        assets = release_assets(args.repo, args.tag)
+    if args.limit:
+        assets = assets[: args.limit]
+    mine = assets[args.shard_index :: args.shard_count]
+    log(f"{len(assets)} images total, shard {args.shard_index}/{args.shard_count} has {len(mine)}")
+    img = Path(args.workdir) / "img"
+    img.mkdir(parents=True, exist_ok=True)
+
+    def fetch(a: dict) -> None:
+        p = img / a["name"]
+        if p.exists() and p.stat().st_size == a["bytes"]:
+            return
+        tmp = p.with_suffix(p.suffix + ".part")
+        with urllib.request.urlopen(urllib.request.Request(a["url"], headers=_headers()), timeout=180) as r, open(tmp, "wb") as f:
+            shutil.copyfileobj(r, f, 1 << 20)
+        tmp.replace(p)
+
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        list(ex.map(fetch, mine))
+    log("downloads done")
+
+    out = Path(args.outdir)
+    out.mkdir(parents=True, exist_ok=True)
+    target = out / f"shard-{args.shard_index:02d}.jsonl"
+    t0 = time.time()
+    for i in range(0, len(mine), args.batch):
+        chunk = mine[i : i + args.batch]
+        work = Path(args.workdir) / f"wq-{args.shard_index}"
+        shutil.rmtree(work, ignore_errors=True)
+        got = ocr_batch([img / a["name"] for a in chunk], work, args.workers)
+        with open(target, "a", encoding="utf-8") as f:
+            for j, a in enumerate(chunk):
+                p = img / a["name"]
+                text = (got.get(j) or "").strip()
+                folder, name = parts(a["name"])
+                w = h = 0
+                try:
+                    from PIL import Image
+
+                    with Image.open(p) as im:
+                        w, h = im.size
+                except Exception:
+                    pass
+                f.write(json.dumps({
+                    "asset": a["name"],
+                    "sha256": hashlib.sha256(p.read_bytes()).hexdigest(),
+                    "dhash": dhash(p),
+                    "w": w,
+                    "h": h,
+                    "chars": len(text),
+                    "text": text,
+                    "status": classify(text),
+                    "folder": folder,
+                    "name": name,
+                }, ensure_ascii=False) + "\n")
+        shutil.rmtree(work, ignore_errors=True)
+        log(f"shard {args.shard_index}: {min(i + args.batch, len(mine))}/{len(mine)} ({(time.time() - t0) / (i + len(chunk)):.2f}s/img)")
+    return 0
+
+
+def run_merge(args) -> int:
+    out = Path(args.outdir)
+    rows: dict[str, dict] = {}
+    files = sorted(out.glob("shard-*.jsonl"))
+    for p in files:
+        with open(p, encoding="utf-8") as f:
+            for line in f:
+                if not line.strip():
+                    continue
+                r = json.loads(line)
+                h = r["sha256"]
+                if h in rows:  # identical bytes: count once
+                    rows[h].setdefault("dup_assets", []).append(r["asset"])
+                    continue
+                r["dup_assets"] = []
+                rows[h] = r
+    text_out = {}
+    hash_out = {}
+    for h, r in rows.items():
+        text_out[h] = {k: r[k] for k in ("sha256", "dhash", "w", "h", "chars", "text", "status", "folder", "name")}
+        hash_out[h] = {k: r[k] for k in ("asset", "folder", "name", "w", "h", "dhash", "dup_assets")}
+    Path(args.out).write_text(json.dumps(text_out, ensure_ascii=False, indent=0), encoding="utf-8")
+    Path(args.hash_map).write_text(json.dumps(hash_out, ensure_ascii=False, indent=0), encoding="utf-8")
+    from collections import Counter
+
+    summary = {
+        "shards": len(files),
+        "records": len(text_out),
+        "status": dict(Counter(v["status"] for v in text_out.values())),
+        "total_chars": sum(v["chars"] for v in text_out.values()),
+        "arabic_chars": sum(len(AR.findall(v["text"])) for v in text_out.values()),
+        "mean_chars": round(sum(v["chars"] for v in text_out.values()) / max(1, len(text_out))),
+    }
+    log(json.dumps(summary, ensure_ascii=False))
+    print("SUMMARY " + json.dumps(summary, ensure_ascii=False), flush=True)
+    return 0
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--repo", default="Mustafa7310/asfar-flutter")
+    ap.add_argument("--tag", default="quotes-v1")
+    ap.add_argument("--shard-index", type=int, default=0)
+    ap.add_argument("--shard-count", type=int, default=1)
+    ap.add_argument("--workers", type=int, default=2)
+    ap.add_argument("--batch", type=int, default=40)
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--workdir", default="/tmp/quotes")
+    ap.add_argument("--outdir", default="out/quotes")
+    ap.add_argument("--assets-file", default="", help="local JSON of release assets (offline testing)")
+    ap.add_argument("--merge", action="store_true")
+    ap.add_argument("--out", default="quotes-text.json")
+    ap.add_argument("--hash-map", default="hash-map.json")
+    args = ap.parse_args()
+    return run_merge(args) if args.merge else run_shard(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
