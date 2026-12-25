@@ -1,0 +1,52 @@
+name: video-coverage
+
+# عيّنة تغطية: ١٠ فيديوهات عربية متنوعة — كام واحد عنده ترجمة عربية، وإيه شكل النص.
+# مفيش رفع ولا نشر — artifact فقط.
+
+on:
+  workflow_dispatch:
+    inputs:
+      want:
+        description: "عدد الفيديوهات في العيّنة"
+        required: false
+        default: "10"
+      pace:
+        description: "ثواني بين كل فيديو (تجنّب 429)"
+        required: false
+        default: "8"
+
+permissions:
+  contents: read
+
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install yt-dlp
+        run: |
+          python -m pip install -q -U yt-dlp
+          yt-dlp --version
+
+      - name: Coverage sample
+        env:
+          WANT: ${{ inputs.want }}
+          PACE: ${{ inputs.pace }}
+        run: python video/coverage.py
+
+      - name: Summary
+        if: always()
+        run: cat out/COVERAGE.md >> "$GITHUB_STEP_SUMMARY" || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: video-coverage
+          path: out/
+          if-no-files-found: warn
