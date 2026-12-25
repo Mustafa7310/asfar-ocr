@@ -63,7 +63,22 @@ def _get(url: str, repo: str | None = None, timeout: int = 60):
         raise
 
 
-def release_assets(repo: str, tag: str) -> list[dict]:
+def release_assets_html(repo: str, tag: str) -> list[dict]:
+    """Read the public release page — no API, so no unauthenticated rate limit.
+
+    https://github.com/<repo>/releases/expanded_assets/<tag> lists every asset link.
+    """
+    url = f"https://github.com/{repo}/releases/expanded_assets/{tag}"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (asfar-ocr)"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        html = r.read().decode("utf-8", "replace")
+    names = sorted(set(re.findall(r"/releases/download/" + re.escape(tag) + r"/([^\"'?#]+)", html)))
+    out = [{"name": n, "url": f"https://github.com/{repo}/releases/download/{tag}/{n}", "bytes": 0} for n in names]
+    log(f"{len(out)} assets from the release page")
+    return out
+
+
+def release_assets_api(repo: str, tag: str) -> list[dict]:
     url = f"https://api.github.com/repos/{repo}/releases/tags/{tag}"
     out: list[dict] = []
     page = 1
@@ -75,8 +90,19 @@ def release_assets(repo: str, tag: str) -> list[dict]:
         if len(assets) < 100:
             break
         page += 1
-    out.sort(key=lambda a: a["name"])
-    return [a for a in out if a["name"].lower().endswith((".jpg", ".jpeg", ".png"))]
+    return out
+
+
+def release_assets(repo: str, tag: str) -> list[dict]:
+    """Release-page scraping first (no API quota), API only as a fallback."""
+    try:
+        assets = release_assets_html(repo, tag)
+        if assets:
+            return assets
+        log("release page returned nothing, falling back to the API")
+    except Exception as e:  # noqa: BLE001
+        log(f"release page failed ({e}), falling back to the API")
+    return release_assets_api(repo, tag)
 
 
 def parts(name: str) -> tuple[str, str]:
@@ -184,7 +210,7 @@ def run_shard(args) -> int:
 
     def fetch(a: dict) -> None:
         p = img / a["name"]
-        if p.exists() and p.stat().st_size == a["bytes"]:
+        if p.exists() and p.stat().st_size > 0 and (not a["bytes"] or p.stat().st_size == a["bytes"]):
             return
         tmp = p.with_suffix(p.suffix + ".part")
         with _get(a["url"], timeout=180) as r, open(tmp, "wb") as f:
