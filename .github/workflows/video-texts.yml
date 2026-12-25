@@ -1,0 +1,108 @@
+name: video-texts
+
+# تفريغ نصي لفيديوهات «فيديوهاتي»: الترجمة العربية → سجل لكل فيديو → video-texts.json
+# لا ينزّل صوت ولا يفرّغ. النشر على Release يحتاج publish=true (قرار المستخدم).
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "روابط أو معرّفات فيديوهات مفصولة بفاصلة (فاضي = data/videos.txt)"
+        required: false
+        default: ""
+      limit:
+        description: "أول N فيديو فقط (0 = الكل)"
+        required: false
+        default: "0"
+      publish:
+        description: "انشر video-texts.json على Release؟ (true/false)"
+        required: false
+        default: "false"
+      release_tag:
+        description: "وسم الإصدار"
+        required: false
+        default: "video-texts-v1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: video-texts-${{ github.event.inputs.release_tag }}
+  cancel-in-progress: false
+
+jobs:
+  texts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install yt-dlp
+        run: |
+          python -m pip install -q -U yt-dlp
+          yt-dlp --version
+
+      - name: Build ids file
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          mkdir -p data out work
+          if [ -n "$IDS" ]; then
+            printf '%s\n' "$IDS" | tr ',' '\n' | sed 's/^ *//; s/ *$//' | grep -v '^$' > data/videos.txt
+          fi
+          if [ ! -f data/videos.txt ]; then
+            echo "مفيش data/videos.txt ولا ids — مفيش حاجة تتشغل" >&2
+            exit 1
+          fi
+          wc -l data/videos.txt
+
+      - name: Extract texts
+        run: |
+          python video/texts.py \
+            --ids data/videos.txt \
+            --out out/video-texts.json \
+            --state out/texts-state.json \
+            --limit "${{ inputs.limit }}" \
+            --pause 3
+
+      - name: Summary
+        if: always()
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY" || true
+          import json, pathlib
+          p = pathlib.Path("out/video-texts.json")
+          if not p.exists():
+              print("مفيش خرج"); raise SystemExit
+          d = json.loads(p.read_text(encoding="utf-8"))
+          meta = d.get("_meta", {})
+          print("# video-texts")
+          print(f"- سجلات ناجحة: {meta.get('count')} · فاشلة: {meta.get('failed')}")
+          print("| videoId | الحالة | المصدر | حروف |")
+          print("|---|---|---|---|")
+          for k, v in d.items():
+              if k == "_meta": continue
+              print(f"| {k} | {v.get('status')} | {v.get('source')} | {v.get('chars', 0)} |")
+          PY
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: video-texts
+          path: out/
+          if-no-files-found: warn
+
+      - name: Publish to release
+        if: ${{ inputs.publish == 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ inputs.release_tag }}
+        run: |
+          set -e
+          gh release view "$TAG" >/dev/null 2>&1 || \
+            gh release create "$TAG" --title "Video texts $TAG" \
+              --notes "نصوص تفريغ فيديوهات «فيديوهاتي» (ترجمة يوتيوب العربية)."
+          gh release upload "$TAG" out/video-texts.json --clobber
